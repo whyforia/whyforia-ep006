@@ -1,0 +1,17 @@
+[
+  {
+    "id": "c10",
+    "text": "They had their own short commands. HOLD. VETO. STOP.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 91,
+        "ok": true,
+        "dur_s": 3.4,
+        "words_heard": 0.889,
+        "heard": "They had their own short commands, hold, feto, stop.",
+        "gen_s": 3.1
+      }
+    ]
+  }
+]

@@ -53,13 +53,18 @@ def alien_bg(c):
     c.new_path(); c.arc(0, 0, pr * 1.8, 0, 2 * math.pi); c.set_line_width(26); rgba(c, hexc("FFE03A"), 0.95); c.stroke()
     c.restore()
     c.new_path(); c.arc(1000, 110, 46, 0, 2 * math.pi); fillstroke(c, hexc("B8FFF0"), 8)
-    # alien hills, glowing edges
-    for k, (base, col) in enumerate(((880, hexc("2A0F6B")), (960, hexc("14063D")))):
-        c.new_path(); c.move_to(0, 1080); c.line_to(0, base)
-        for i in range(0, 1921, 120):
-            c.line_to(i, base - 70 * math.sin(i / 230 + k * 2) - 40 * math.sin(i / 90 + k))
-        c.line_to(1920, 1080); c.close_path(); rgba(c, col); c.fill_preserve()
-        c.set_line_width(8); rgba(c, hexc("3DFFB0"), 0.9); c.stroke()
+    # city blocks instead of hills: two rows of apartment buildings, lit windows, neon edges
+    for k, (base, col, hmin, hmax) in enumerate(((1080, hexc("2A0F6B"), 150, 230), (1080, hexc("14063D"), 80, 150))):
+        x = -40 + k * 70
+        while x < 1960:
+            w = rnd.uniform(120, 200); h = rnd.uniform(hmin, hmax)
+            c.rectangle(x, base - h, w, h); rgba(c, col); c.fill_preserve()
+            c.set_line_width(6); rgba(c, hexc("3DFFB0"), 0.85); c.stroke()
+            for wy in range(int(base - h + 24), base - 20, 40):
+                for wx in range(int(x + 18), int(x + w - 24), 34):
+                    if rnd.random() < 0.55:
+                        c.rectangle(wx, wy, 16, 20); rgba(c, (hexc("FFE03A"), hexc("3DFFE0"), hexc("FF8FE0"))[rnd.randrange(3)], 0.9); c.fill()
+            x += w + rnd.uniform(6, 30)
 
 
 def scene(c, year="2027"):

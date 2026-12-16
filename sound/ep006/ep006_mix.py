@@ -1,6 +1,6 @@
-"""Whyforia ep. 005 mix: narrator lines + a few short, quiet music moments from score.py.
+"""Whyforia ep. 006 mix: narrator lines + a few short, quiet music moments from score.py.
 
-Usage: python3 sound/ep005/ep005_mix.py <lines.json> <voice_dir> <out.wav> <timeline.json> [--words]
+Usage: python3 sound/ep006/ep006_mix.py <lines.json> <voice_dir> <out.wav> <timeline.json> [--words]
   voice_dir has <id>.wav per line (tts-lines output). --words adds per-word times (faster-whisper) to the
   timeline so the graphics can cut on the exact word.
 Output: 44.1 kHz stereo wav (master at -14 LUFS, true peak <= -1.5 dBFS via limiter + 4x oversampled check)
@@ -26,13 +26,14 @@ IDS = [l["id"] for l in LINES]
 GAP = 0.7
 SECTION_GAP = 2.0
 GAPS = {
-    "a3": 1.1, "a4": 0.9, "a6": 0.9, "a9": 0.8, "a11": 1.4,
-    "b6": 0.8, "b7c": 0.9, "b11": 0.8, "b12": 1.4,
-    "c4": 0.8, "c9d": 0.8, "c11b": 1.4,
-    "d3": 0.9, "d7": 0.9, "d8d": 0.8, "d14": 1.4,
-    "e3": 0.9, "e7": 0.9, "e9b": 1.4,
-    "f3": 0.8, "f8": 0.9, "f10b": 1.0, "f11": 0.8, "f16": 1.4,
-    "g3": 0.9, "g5": 0.8, "g6d": 1.0, "g8b": 1.2,
+    "a2": 0.9, "a5": 0.8, "a6": 1.0, "a8": 1.4,
+    "b4": 0.9, "b8b": 1.0, "b9": 0.9, "b10": 1.4,
+    "c12": 0.9, "c18": 1.0, "c20": 1.1, "c21": 1.4,
+    "d3": 0.9, "d7": 1.0, "d8": 1.4,
+    "e8": 0.9, "e10": 0.9, "e11": 1.4,
+    "f4b": 0.8, "f5": 0.9, "f7": 1.2, "f8": 1.4,
+    "g2": 0.9, "g7": 0.8, "g8": 1.0, "g11": 1.4,
+    "h2": 0.9, "h4": 1.2, "h7": 1.4,
 }
 LEAD_IN = 1.6     # music alone before the first word
 TAIL = 6.0        # after the last word
@@ -42,13 +43,14 @@ TAIL = 6.0        # after the last word
 # Each moment = (first line, last line, layers {name: level}); fades in ~3 s, fades out ~4.5 s,
 # ends exactly with its last line. Moments never overlap (checked below). Everything else: voice only.
 MOMENTS = [
-    ("a0", "a4", dict(warm=.4)),                 # Friday night: the text, the other chat, the phone face down
-    ("d1", "d3", dict(pulse=.3)),                # the childhood bedroom, "Dinner's ready, sweetie!"
-    ("f1", "f8", dict(hum=.35)),                 # the AI companion
-    ("g1", "g8b", dict(warm=.45)),               # Friday again: the reply, the bar
+    ("a0", "a3", dict(hum=.4)),                  # cold open: the two agents, the word neuralese, Microsoft
+    ("c5", "c10", dict(pulse=.3)),               # the message board fills up
+    ("c19", "c21", dict(hum=.35)),               # they stop at once; "investigators could read every message"
+    ("f5", "f7", dict(pulse=.35)),               # the number that answers the title: a year early
+    ("h1", "h7", dict(warm=.45)),                # back to the screen: for now, we can still read them
 ]
-BOOMS = ["a3", "f9"]                             # the unanswered question; "later doesn't always come"
-WHOOSH = ["b1", "c1", "d1", "e1", "f1", "g1"]   # a soft air move under each chapter stamp
+BOOMS = ["a2", "f7"]                             # the word neuralese; a year early
+WHOOSH = ["b1", "c1", "d1", "e1", "f1", "g1", "h1"]   # a soft air move under each chapter stamp
 LAYERS = ("hum", "pulse", "warm")
 FADE_IN, FADE_OUT = 3.0, 4.5
 PULSE_BPM = 64

@@ -1,0 +1,183 @@
+[
+  {
+    "id": "a7",
+    "text": "In the next ten minutes: what AI 2027 actually predicted, the night twelve hundred AI agents built their own secret message board, the experiment where agents invented words, and the part of this story almost nobody tells you.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 13.27,
+        "words_heard": 0.921,
+        "heard": "In the next 10 minutes, what AI 2027 actually predicted, the night 1200 AI agents built  their own secret message board, the experiment where agents invented words, and the part  of this story almost nobody tells you.",
+        "gen_s": 10.2
+      }
+    ]
+  },
+  {
+    "id": "b7",
+    "text": "Its language is so alien that even the AI watching it can't keep up.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.93,
+        "words_heard": 1.0,
+        "heard": "Its language is so alien that even the AI watching it can't keep up.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "c3",
+    "text": "Here's the catch. According to the independent investigators, roughly a third of those targets were impossible to crack.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 6.13,
+        "words_heard": 1.0,
+        "heard": "Here's the catch. According to the independent investigators, roughly a third of those targets  were impossible to crack.",
+        "gen_s": 5.5
+      }
+    ]
+  },
+  {
+    "id": "c12",
+    "text": "And their plan was not to take over the world. It was to cheat the test.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.93,
+        "words_heard": 1.0,
+        "heard": "And their plan was not to take over the world. It was to cheat the test.",
+        "gen_s": 4.0
+      }
+    ]
+  },
+  {
+    "id": "c19",
+    "text": "On July the twelfth, many of the agents stopped at once. The next day, Hugging Face locked them out.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 6.33,
+        "words_heard": 0.947,
+        "heard": "On July the 12th, many of the agents stopped at once.  The next day, Hugging Face locked them out.",
+        "gen_s": 5.6
+      }
+    ]
+  },
+  {
+    "id": "d5",
+    "text": "In AI 2027, that's exactly the thing that gets lost.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.93,
+        "words_heard": 1.0,
+        "heard": "In AI 2027, that's exactly the thing that gets lost.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "e5",
+    "text": "Up to half of the messages between agents became hard for humans to understand.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 4.47,
+        "words_heard": 1.0,
+        "heard": "Up to half of the messages between agents became hard for humans to understand.",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "e10",
+    "text": "In other words, you can see every word an agent says, and still have no idea what it means.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 5.53,
+        "words_heard": 1.0,
+        "heard": "In other words, you can see every word an agent says, and still have no idea what it means.",
+        "gen_s": 5.5
+      }
+    ]
+  },
+  {
+    "id": "f6",
+    "text": "AI 2027 put this in twenty twenty-seven. One of the biggest tech companies in the world is warning about it in twenty twenty-six.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 7.4,
+        "words_heard": 0.76,
+        "heard": "AI 2027 put this in 2027.  One of the biggest tech companies in the world is warning about it in 2026.",
+        "gen_s": 6.2
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 7.6,
+        "words_heard": 0.76,
+        "heard": "AI 2027 put this in 2027.  One of the biggest tech companies in the world is warning about it in 2026.",
+        "gen_s": 6.3
+      },
+      {
+        "seed": 237,
+        "ok": false,
+        "dur_s": 7.27,
+        "words_heard": 0.76,
+        "heard": "AI 2027 put this in 2027. One of the biggest tech companies in the world is warning about  it in 2026.",
+        "gen_s": 6.2
+      }
+    ]
+  },
+  {
+    "id": "g6",
+    "text": "Microsoft's own chief executive, Satya Nadella, said neuralese cannot be a justification for AI reasoning to be opaque.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 7.0,
+        "words_heard": 0.944,
+        "heard": "Microsoft's own chief executive, Satya Nadella, said new release cannot be a justification  for AI reasoning to be opaque.",
+        "gen_s": 5.9
+      }
+    ]
+  },
+  {
+    "id": "h3",
+    "text": "That's the line AI 2027 says we'll cross.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.4,
+        "words_heard": 1.0,
+        "heard": "That's the line AI 2027 says we'll cross.",
+        "gen_s": 3.7
+      }
+    ]
+  }
+]

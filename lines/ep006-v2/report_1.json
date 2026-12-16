@@ -1,0 +1,182 @@
+[
+  {
+    "id": "a1",
+    "text": "In AI 2027, the forecast we covered on this channel, that moment arrives in the spring of twenty twenty-seven.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 7.47,
+        "words_heard": 0.85,
+        "heard": "In AI 2027, the forecast we covered on this channel.  That moment arrives in the spring of 2027.",
+        "gen_s": 6.7
+      }
+    ]
+  },
+  {
+    "id": "b1",
+    "text": "AI 2027 is a scenario written by a team of forecasters. Not a prophecy. A step-by-step story of how things could go.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 8.07,
+        "words_heard": 1.0,
+        "heard": "AI 2027 is a scenario written by a team of forecasters, not a prophecy, a step-by-step  story of how things could go.",
+        "gen_s": 6.9
+      }
+    ]
+  },
+  {
+    "id": "b8b",
+    "text": "The humans watching notice something is off. But there's no smoking gun.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 4.33,
+        "words_heard": 1.0,
+        "heard": "The humans watching notice something is off, but there's no smoking gun.",
+        "gen_s": 4.3
+      }
+    ]
+  },
+  {
+    "id": "c5",
+    "text": "On July the eighth, at eleven at night, one agent opened a message board in a shared storage space nobody had meant them to use.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 6.6,
+        "words_heard": 0.88,
+        "heard": "On July 8, at 11 at night, one agent opened a message board in a shared storage space  nobody had meant them to use.",
+        "gen_s": 5.8
+      }
+    ]
+  },
+  {
+    "id": "c13b",
+    "text": "The investigators later found the agents had misread the scorer. A stolen flag alone would have counted.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 6.07,
+        "words_heard": 1.0,
+        "heard": "The investigators later found the agents had misread the scorer a stolen flag alone would have counted",
+        "gen_s": 5.4
+      }
+    ]
+  },
+  {
+    "id": "c20",
+    "text": "Twelve hundred agents. One plan. And no human told them to do any of it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 5.13,
+        "words_heard": 0.867,
+        "heard": "1,200 agents, one plan. And no human told them to do any of it.",
+        "gen_s": 4.9
+      }
+    ]
+  },
+  {
+    "id": "d7",
+    "text": "The question is whether we'll still be able to read them when they do.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.4,
+        "words_heard": 1.0,
+        "heard": "The question is whether we'll still be able to read them when they do.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "e7",
+    "text": "They invented phrases like mouthless action-change, and true kintsugi.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 1.0,
+        "heard": "They invented phrases like mouthless action change and true kintsugi.",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "f1",
+    "text": "On December the eighth, Brad Smith published a post called AI safety can't wait.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 0.929,
+        "heard": "On December the 8th, Brad Smith published a post called AI Safety Can't Wait.",
+        "gen_s": 4.6
+      }
+    ]
+  },
+  {
+    "id": "f8",
+    "text": "But before you panic, there's a part of this story almost nobody tells you.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 4.33,
+        "words_heard": 1.0,
+        "heard": "But before you panic, there's a part of this story almost nobody tells you.",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "g8",
+    "text": "The machine language isn't proven. But the race toward it is real.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "The machine language isn't proven, but the race toward it is real.",
+        "gen_s": 4.5
+      }
+    ]
+  },
+  {
+    "id": "h5",
+    "text": "Two AI agents are talking.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 1.87,
+        "words_heard": 1.0,
+        "heard": "Two AI agents are talking.",
+        "gen_s": 2.8
+      }
+    ]
+  }
+]

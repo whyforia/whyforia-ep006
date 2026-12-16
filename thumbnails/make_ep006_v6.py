@@ -31,25 +31,24 @@ def display(c, x, y, s, year="2027"):
     c.restore()
 
 
-def scene(c):
+def scene(c, year="2027"):
     burst(c, 1300, 640, hexc("FF2E4D"), hexc("1A0410"), hexc("FFB0B0"))
-    display(c, 1330, 690, 0.88)
+    display(c, 1330, 690, 0.88, year)
     bigc(c, NORA, 420, 2700, 3.8, facing=1, action="idle", look=(1, -0.1), mouth="open", brow="up", fear=0.9)
 
 
 SETS = [
-    ("H1_it_predicted_this", [("IT", WHITE), ("PREDICTED", WHITE), ("THIS.", YEL)]),
-    ("H2_already_here", [("IT'S", WHITE), ("ALREADY", WHITE), ("HERE.", YEL)]),
+    ("H3_2027_came_early", "2026", [("2027", YEL), ("CAME", WHITE), ("EARLY.", WHITE)]),
 ]
 if __name__ == "__main__":
     paths = []
-    for name, parts in SETS:
-        s, c = canvas(); scene(c); words(c, parts, 1230, 215, 220, 1180)
+    for name, year, parts in SETS:
+        s, c = canvas(); scene(c, year); words(c, parts, 1250, 235, 270, 1260)
         p = os.path.join(OUT, f"ep006_thumb_{name}.png"); s.write_to_png(p); paths.append(p)
-    prev = cairo.ImageSurface(cairo.FORMAT_RGB24, 2 * 650 + 10, 590)
+    prev = cairo.ImageSurface(cairo.FORMAT_RGB24, 650 + 10 + 330, 380)
     pc = cairo.Context(prev); pc.set_source_rgb(0.06, 0.06, 0.07); pc.paint()
     for i, p in enumerate(paths):
         im = cairo.ImageSurface.create_from_png(p)
         pc.save(); pc.translate(10 + i * 650, 10); pc.scale(0.5, 0.5); pc.set_source_surface(im, 0, 0); pc.paint(); pc.restore()
-        pc.save(); pc.translate(10 + i * 650, 390); pc.scale(0.25, 0.25); pc.set_source_surface(im, 0, 0); pc.paint(); pc.restore()
+        pc.save(); pc.translate(660, 10); pc.scale(0.25, 0.25); pc.set_source_surface(im, 0, 0); pc.paint(); pc.restore()
     prev.write_to_png(os.path.join(OUT, "preview.png"))

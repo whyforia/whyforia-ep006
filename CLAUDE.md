@@ -9,7 +9,8 @@ Regulile generale, vocea, uneltele și istoricul: `whyforia/whyforia-core`, `CLA
 | De ce | diagnostic ep. 003/004 + cererea și căutarea de acum: `research/ep006-topic.md` |
 | Fapte | `research/ep006-facts.md` (S1–S5, prima trecere) |
 | Titlu (ales de proprietar, 16 dec 2026, 10:50) | **AI 2027 Predicted This. It's Already Happening.** |
-| Thumbnail (ales, 10:50) | **A1 „WE CAN'T READ IT.”** (cercetătoarea din ep. 001 + doi agenți care vorbesc în simboluri); test A/B cu A2 „“IT'S HAPPENING.”” și B „700 AGENTS. ONE PLAN.” |
+| Thumbnail (final, proprietarul, 16 dec 2026, 20:55) | **„2027 / CAME EARLY.”** — Nora speriată, cer extraterestru, roboți umanoizi mari (`thumbnails/final/ep006_thumb_final_2027_came_early.png`, `make_ep006_v6.py`); un singur thumbnail, fără test A/B. (A1 „WE CAN'T READ IT.” respins: deja folosit de TheAIGRID) |
+| Publicare | **public în seara de 16 dec 2026** (proprietarul, 20:55), înaintea ep. 005; pachetul: `episodes/publish/006-youtube.md` |
 | Regulă de ambalaj | titlul pornește de la „AI 2027” (căutat acum), nu de la „neuralese” (căutarea s-a stins); thumbnail diferit clar de ep. 001 |
 
 ## Jurnal

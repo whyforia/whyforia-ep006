@@ -1,0 +1,230 @@
+[
+  {
+    "id": "a2",
+    "text": "It has a name. Neural-ese. A machine language humans can't follow.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 4.13,
+        "words_heard": 0.833,
+        "heard": "It has a name, Muralyse, a machine language humans can't follow.",
+        "gen_s": 2.6
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 4.27,
+        "words_heard": 0.833,
+        "heard": "It has a name, New Release, a machine language humans can't follow.",
+        "gen_s": 2.6
+      },
+      {
+        "seed": 237,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 0.917,
+        "heard": "It has a name neural ease a machine language humans can't follow",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "b2",
+    "text": "In its March twenty twenty-seven chapter, AI stops thinking in words.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 4.53,
+        "words_heard": 0.75,
+        "heard": "In its March 2027 chapter, AI stops thinking in words.",
+        "gen_s": 2.7
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 4.6,
+        "words_heard": 0.75,
+        "heard": "In its March 2027 chapter, AI stops thinking in words.",
+        "gen_s": 2.8
+      },
+      {
+        "seed": 237,
+        "ok": false,
+        "dur_s": 4.27,
+        "words_heard": 0.75,
+        "heard": "In its March 2027 chapter, AI stops thinking in words.",
+        "gen_s": 2.7
+      }
+    ]
+  },
+  {
+    "id": "b9",
+    "text": "When we made our first video, all of this was fiction.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.47,
+        "words_heard": 1.0,
+        "heard": "When we made our first video, all of this was fiction.",
+        "gen_s": 2.4
+      }
+    ]
+  },
+  {
+    "id": "c6",
+    "text": "Its name was Phase One.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 1.87,
+        "words_heard": 0.8,
+        "heard": "Its name was Phase 1.",
+        "gen_s": 1.8
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 2.07,
+        "words_heard": 0.8,
+        "heard": "Its name was Phase 1.",
+        "gen_s": 1.9
+      },
+      {
+        "seed": 237,
+        "ok": false,
+        "dur_s": 1.67,
+        "words_heard": 0.8,
+        "heard": "Its name was Phase 1.",
+        "gen_s": 1.7
+      }
+    ]
+  },
+  {
+    "id": "c14",
+    "text": "That trail led them outside OpenAI, to Hugging Face, one of the biggest sites in AI.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 5.13,
+        "words_heard": 1.0,
+        "heard": "That trail led them outside OpenAI to Hugging Face, one of the biggest sites in AI.",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "c21",
+    "text": "But here's the strangest detail. Investigators could read every single message.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "But here's the strangest detail. Investigators could read every single message.",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "d8",
+    "text": "And in September, an experiment suggested the answer might already be changing.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "And in September, an experiment suggested the answer might already be changing.",
+        "gen_s": 2.8
+      }
+    ]
+  },
+  {
+    "id": "e8",
+    "text": "Nobody had told them to invent a language. They just did.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.47,
+        "words_heard": 1.0,
+        "heard": "Nobody had told them to invent a language. They just did.",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "f2",
+    "text": "It opens with one line. AI must remain under human control.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.93,
+        "words_heard": 1.0,
+        "heard": "It opens with one line, AI must remain under human control.",
+        "gen_s": 2.6
+      }
+    ]
+  },
+  {
+    "id": "g1",
+    "text": "Microsoft's post doesn't name a single system that uses neuralese, or a single incident that proves it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 5.93,
+        "words_heard": 0.941,
+        "heard": "Microsoft's post doesn't name a single system that uses neural ease, or a single incident that proves it.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "g9",
+    "text": "Building AI that thinks in numbers instead of words could make it faster and cheaper.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 4.47,
+        "words_heard": 1.0,
+        "heard": "Building AI that thinks in numbers instead of words could make it faster and cheaper.",
+        "gen_s": 2.8
+      }
+    ]
+  },
+  {
+    "id": "h6",
+    "text": "For now, the researcher can still read every word.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "For now, the researcher can still read every word.",
+        "gen_s": 2.2
+      }
+    ]
+  }
+]

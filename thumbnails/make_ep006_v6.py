@@ -51,20 +51,6 @@ def alien_bg(c):
         if 700 < gx < 1820 and 300 < gy < 860:
             continue                                         # keep the text clean
         S.glyph(c, k % 5, gx, gy, rnd.uniform(10, 22), (hexc("3DFFB0"), hexc("FFE03A"), WHITE)[k % 3])
-    # the dawn of 2027 rising early over the robot army: a giant red-orange sun on the horizon
-    sx, sy, sr = 1230, 1010, 520
-    c.rectangle(0, 0, 1920, 1080); radial(c, sx, sy, sr * 1.9, [(0, hexc("FF8A3D"), 0.75), (0.6, hexc("FF3D8B"), 0.25), (1, hexc("FF3D8B"), 0)]); c.fill()
-    for k in range(24):
-        a = math.pi + k * math.pi / 23
-        c.new_path(); c.move_to(sx, sy)
-        c.line_to(sx + 2200 * math.cos(a - 0.03), sy + 2200 * math.sin(a - 0.03))
-        c.line_to(sx + 2200 * math.cos(a + 0.03), sy + 2200 * math.sin(a + 0.03)); c.close_path()
-        rgba(c, hexc("FFD36B"), 0.16); c.fill()
-    c.new_path(); c.arc(sx, sy, sr, math.pi, 2 * math.pi); c.close_path()
-    radial(c, sx, sy, sr, [(0, hexc("FFB347"), 1), (1, hexc("FF4F5E"), 1)]); c.fill()
-    for k in range(5):                                       # retro stripes through the sun
-        yy = sy - 60 - k * 70
-        c.rectangle(sx - sr, yy, 2 * sr, 10 + k * 3); rgba(c, hexc("C23CFF"), 0.55); c.fill()
     # the horizon: an army of humanoid robots standing shoulder to shoulder, eyes lit, looking up
     c.rectangle(0, 0, 1920, 1080); radial(c, 1100, 1080, 900, [(0, hexc("3DFFB0"), 0.45), (1, hexc("3DFFB0"), 0)]); c.fill()
     for row, (y, sz, gap, n) in enumerate(((1000, 0.3, 70, 30), (1060, 0.42, 96, 22), (1130, 0.55, 124, 17))):

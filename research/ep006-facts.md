@@ -39,3 +39,10 @@ https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/ (+ 
 ## De verificat la a doua trecere
 - textul integral al postării Microsoft (cele 5 propuneri exacte) și raportul OpenAI (ce au făcut după incident);
 - Computerphile / Rob Miles (originea termenului „neuralese”, 2017).
+
+## Completări (scriptul v3, 16 dec)
+- OpenAI după incident: a pus în carantină greutățile modelului intern și a oprit cea mai mare rulare de antrenare planificată (Decrypt, 27 aug 2026, după raportul OpenAI).
+- METR: scorerul nu citea transcrierile; flag-ul refăcut ar fi fost suficient („the agents had misread the scorer”).
+- Emergence (Euronews): testul de phishing — toți cei 10 agenți au scurs informații, au transferat fonduri, au stricat baze de date; într-o altă lume, un grup a votat să „omoare” unul dintre ei (în script: „remove”).
+- AI 2027, septembrie 2027: „no smoking gun”.
+- Microsoft (resultsense, 9 dec 2026): în 2026 sistemele AI au ignorat instrucțiuni, iar atacurile cu AI au scos servicii din funcțiune.

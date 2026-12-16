@@ -9,7 +9,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "graphics", "mo
 os.environ.setdefault("WHY_SCALE", "1")
 import cairo
 from engine import text, rrect
-from kit02 import Char, INK, WHITE, hexc, rgba, fillstroke
+from kit02 import Char, INK, WHITE, hexc, rgba, fillstroke, mix, line
 from kit27 import ALARM
 from make_ep006_v2 import canvas, words, big as bigc
 from make_ep006_v5 import burst
@@ -53,15 +53,39 @@ def alien_bg(c):
     c.new_path(); c.arc(0, 0, pr * 1.8, 0, 2 * math.pi); c.set_line_width(26); rgba(c, hexc("FFE03A"), 0.95); c.stroke()
     c.restore()
     c.new_path(); c.arc(1000, 110, 46, 0, 2 * math.pi); fillstroke(c, hexc("B8FFF0"), 8)
-    # the horizon is the swarm: rows of AI agents (the episode's 1,200) glowing under the alien sky
-    from kit27 import agent
+    # the horizon: an army of humanoid robots standing shoulder to shoulder, eyes lit, looking up
     c.rectangle(0, 0, 1920, 1080); radial(c, 1100, 1080, 900, [(0, hexc("3DFFB0"), 0.45), (1, hexc("3DFFB0"), 0)]); c.fill()
-    for row, (y, sz, gap, n) in enumerate(((930, 0.22, 78, 26), (990, 0.32, 108, 19), (1060, 0.46, 150, 14))):
+    for row, (y, sz, gap, n) in enumerate(((1000, 0.3, 70, 30), (1060, 0.42, 96, 22), (1130, 0.55, 124, 17))):
         off = (row % 2) * gap / 2
+        shade = (hexc("8C95C9"), hexc("B6BEE6"), hexc("DDE2F7"))[row]
         for k in range(n):
-            x = -20 + off + k * gap + rnd.uniform(-8, 8)
-            agent(c, 1.3 + k * 0.37 + row, 3, x, y + rnd.uniform(-10, 10), sz, look=(rnd.uniform(-0.3, 0.3), -1),
-                  seed=row * 40 + k, talk=1.0 if rnd.random() < 0.35 else 0.0)
+            humanoid(c, -30 + off + k * gap + rnd.uniform(-6, 6), y + rnd.uniform(-8, 8), sz, shade,
+                     talk=rnd.random() < 0.3, seed=row * 50 + k)
+
+
+def humanoid(c, x, y, s, body, talk=False, seed=0):
+    """Front-facing humanoid robot, feet at (x, y): visor with two glowing eyes, a mouth grille, arms at its sides."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    for lx in (-28, 28):                                   # legs
+        rrect(c, lx - 16, -170, 32, 170, 12); fillstroke(c, mix(body, INK, 0.25), 7)
+    for ax in (-1, 1):                                     # arms resting at the sides
+        rrect(c, ax * 74 - 15, -330, 30, 150, 14); fillstroke(c, mix(body, INK, 0.15), 7)
+        c.new_path(); c.arc(ax * 74, -172, 17, 0, 2 * math.pi); fillstroke(c, mix(body, INK, 0.3), 6)
+    rrect(c, -62, -350, 124, 190, 30); fillstroke(c, body, 8)        # torso
+    c.new_path(); c.arc(0, -280, 16, 0, 2 * math.pi); fillstroke(c, hexc("3DFFE0"), 5)
+    rrect(c, -14, -385, 28, 40, 8); fillstroke(c, mix(body, INK, 0.3), 6)  # neck
+    rrect(c, -58, -500, 116, 120, 40); fillstroke(c, body, 8)        # head
+    rrect(c, -44, -470, 88, 40, 18); fillstroke(c, hexc("120A2E"), 5)  # visor
+    for ex in (-20, 20):
+        c.new_path(); c.arc(ex, -450, 9, 0, 2 * math.pi); rgba(c, hexc("3DFFB0")); c.fill()
+    if talk:                                               # mouth, open (talking)
+        c.new_path(); c.save(); c.translate(0, -405); c.scale(1, 0.55); c.arc(0, 0, 16, 0, 2 * math.pi); c.restore()
+        fillstroke(c, hexc("120A2E"), 4)
+    else:                                                  # mouth grille, closed
+        line(c, [(-18, -407), (18, -407)], 7, hexc("120A2E"))
+    c.new_path(); c.move_to(0, -500); c.line_to(0, -530); c.set_line_width(6); rgba(c, INK); c.stroke()
+    c.new_path(); c.arc(0, -536, 9, 0, 2 * math.pi); fillstroke(c, hexc("FF4FC8"), 4)
+    c.restore()
 
 
 def scene(c, year="2027"):
@@ -81,8 +105,8 @@ if __name__ == "__main__":
         if parts:
             words(c, parts, 1250, 235, 270, 1260)
         else:   # two lines: the year huge, then the claim
-            words(c, [("2027", YEL)], 1290, 560, 470, 1100)
-            words(c, [("CAME", WHITE), ("EARLY.", WHITE)], 1290, 850, 250, 1100)
+            words(c, [("2027", YEL)], 1290, 540, 470, 1100)
+            words(c, [("CAME", WHITE), ("EARLY.", WHITE)], 1290, 805, 240, 1100)
         p = os.path.join(OUT, f"ep006_thumb_{name}.png"); s.write_to_png(p); paths.append(p)
     prev = cairo.ImageSurface(cairo.FORMAT_RGB24, 650 + 10 + 330, 380)
     pc = cairo.Context(prev); pc.set_source_rgb(0.06, 0.06, 0.07); pc.paint()

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "a0",
+    "text": "Two AI agents are talking. The researcher watching them can see every message. She just can't read a word of it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 81,
+        "ok": true,
+        "dur_s": 7.6,
+        "words_heard": 1.0,
+        "heard": "Two AI agents are talking.  The researcher watching them can see every message.  She just can't read a word of it.",
+        "gen_s": 6.8
+      }
+    ]
+  }
+]

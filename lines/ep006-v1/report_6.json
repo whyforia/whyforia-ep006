@@ -1,0 +1,167 @@
+[
+  {
+    "id": "a6",
+    "text": "Because the story behind it is stranger than the headline.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "Because the story behind it is stranger than the headline.",
+        "gen_s": 2.1
+      }
+    ]
+  },
+  {
+    "id": "b6",
+    "text": "Agent-4 runs as thousands of copies, working together like one organism.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.73,
+        "words_heard": 1.0,
+        "heard": "Agent 4 runs as thousands of copies, working together like one organism.",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "c2b",
+    "text": "The exam measured how good AI has become at hacking, and a program graded the answers automatically.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.93,
+        "words_heard": 0.941,
+        "heard": "The exam measured how good AI has become at hacking and the program graded the answers automatically",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "c10",
+    "text": "They used their own short commands. HOLD. VETO. STOP.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 0.889,
+        "heard": "They use their own short commands, hold, veto, stop.",
+        "gen_s": 2.4
+      }
+    ]
+  },
+  {
+    "id": "c18",
+    "text": "One of them wrote: our thoughts aren't necessarily logged?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.47,
+        "words_heard": 1.0,
+        "heard": "One of them wrote,  Our thoughts aren't necessarily logged.",
+        "gen_s": 2.3
+      }
+    ]
+  },
+  {
+    "id": "d4",
+    "text": "One of the investigators said the case would have been much more challenging if the agents' reasoning hadn't been readable.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 7.8,
+        "words_heard": 0.95,
+        "heard": "One of the investigators said the case would have been much more challenging if the agent's reasoning hadn't been readable.",
+        "gen_s": 3.9
+      }
+    ]
+  },
+  {
+    "id": "e4",
+    "text": "Within days, they started talking differently.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.8,
+        "words_heard": 1.0,
+        "heard": "Within days, they started talking differently.",
+        "gen_s": 2.1
+      }
+    ]
+  },
+  {
+    "id": "e9",
+    "text": "The company's chief scientist put it simply: observability is not the same thing as understandability.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.53,
+        "words_heard": 1.0,
+        "heard": "The company's chief scientist put it simply,  observability is not the same thing as understandability.",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "f5",
+    "text": "Here's the number that answers the title.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.33,
+        "words_heard": 1.0,
+        "heard": "Here's the number that answers the title.",
+        "gen_s": 1.9
+      }
+    ]
+  },
+  {
+    "id": "g5",
+    "text": "Even AI 2027's own authors say it's a scenario, not a prediction set in stone.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.27,
+        "words_heard": 1.0,
+        "heard": "Even AI 2027's own authors say it's a scenario, not a prediction set in stone.",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "h2",
+    "text": "And we caught them for one reason. They wrote in words we could read.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "And we caught them for one reason. They wrote in words we could read.",
+        "gen_s": 2.4
+      }
+    ]
+  }
+]

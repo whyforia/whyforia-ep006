@@ -53,18 +53,15 @@ def alien_bg(c):
     c.new_path(); c.arc(0, 0, pr * 1.8, 0, 2 * math.pi); c.set_line_width(26); rgba(c, hexc("FFE03A"), 0.95); c.stroke()
     c.restore()
     c.new_path(); c.arc(1000, 110, 46, 0, 2 * math.pi); fillstroke(c, hexc("B8FFF0"), 8)
-    # city blocks instead of hills: two rows of apartment buildings, lit windows, neon edges
-    for k, (base, col, hmin, hmax) in enumerate(((1080, hexc("2A0F6B"), 150, 230), (1080, hexc("14063D"), 80, 150))):
-        x = -40 + k * 70
-        while x < 1960:
-            w = rnd.uniform(120, 200); h = rnd.uniform(hmin, hmax)
-            c.rectangle(x, base - h, w, h); rgba(c, col); c.fill_preserve()
-            c.set_line_width(6); rgba(c, hexc("3DFFB0"), 0.85); c.stroke()
-            for wy in range(int(base - h + 24), base - 20, 40):
-                for wx in range(int(x + 18), int(x + w - 24), 34):
-                    if rnd.random() < 0.55:
-                        c.rectangle(wx, wy, 16, 20); rgba(c, (hexc("FFE03A"), hexc("3DFFE0"), hexc("FF8FE0"))[rnd.randrange(3)], 0.9); c.fill()
-            x += w + rnd.uniform(6, 30)
+    # the horizon is the swarm: rows of AI agents (the episode's 1,200) glowing under the alien sky
+    from kit27 import agent
+    c.rectangle(0, 0, 1920, 1080); radial(c, 1100, 1080, 900, [(0, hexc("3DFFB0"), 0.45), (1, hexc("3DFFB0"), 0)]); c.fill()
+    for row, (y, sz, gap, n) in enumerate(((930, 0.22, 78, 26), (990, 0.32, 108, 19), (1060, 0.46, 150, 14))):
+        off = (row % 2) * gap / 2
+        for k in range(n):
+            x = -20 + off + k * gap + rnd.uniform(-8, 8)
+            agent(c, 1.3 + k * 0.37 + row, 3, x, y + rnd.uniform(-10, 10), sz, look=(rnd.uniform(-0.3, 0.3), -1),
+                  seed=row * 40 + k, talk=1.0 if rnd.random() < 0.35 else 0.0)
 
 
 def scene(c, year="2027"):

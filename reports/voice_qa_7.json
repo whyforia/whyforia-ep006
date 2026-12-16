@@ -1,0 +1,19 @@
+[
+ {
+  "id": "a0",
+  "text": "Two AI agents are talking. The researcher watching them can see every message. She just can't read a word of it.",
+  "dur": 7.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.96,
+  "tail_cut": false,
+  "wps": 2.92,
+  "heard": {
+   "large-v3": "two ai agents are talking the researcher watching them can see every message she just can't read a word of it",
+   "medium.en": "two ai agents are talking the researcher watching them can see every message she just can't read a word of it"
+  },
+  "ok": true
+ }
+]

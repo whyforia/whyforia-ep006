@@ -77,9 +77,9 @@ def eye_scene(c, ex=960, ey=650, R=420, iris=(hexc("3DFFB0"), hexc("0B7A5C")), b
 
 
 SETS = [
-    ("E1_it_started", dict(), [("IT", WHITE), ("ALREADY", WHITE), ("STARTED.", YEL)]),
-    ("E2_year_early", dict(), [("A", WHITE), ("YEAR", WHITE), ("EARLY.", YEL)]),
-    ("E3_red", dict(iris=(hexc("FF3D57"), hexc("7A0A1E")), burst=hexc("FF2E7A")), [("IT", WHITE), ("ALREADY", WHITE), ("STARTED.", YEL)]),
+    ("F1_2027_came_early", dict(), [("2027", YEL), ("CAME", WHITE), ("EARLY.", WHITE)]),
+    ("F2_it_predicted_this", dict(), [("IT", WHITE), ("PREDICTED", WHITE), ("THIS.", YEL)]),
+    ("F3_2027_is_here_red", dict(iris=(hexc("FF3D57"), hexc("7A0A1E")), burst=hexc("FF2E7A")), [("2027", YEL), ("IS", WHITE), ("ALREADY", WHITE), ("HERE.", WHITE)]),
 ]
 if __name__ == "__main__":
     from make_ep006_v2 import canvas

@@ -8,6 +8,8 @@ Regulile generale, vocea, uneltele și istoricul: `whyforia/whyforia-core`, `CLA
 | Subiect (ales de proprietar, 16 dec 2026, 10:45) | **continuarea lui ep. 001 (AI 2027): „It's already happening”** — neuralese (Microsoft, 8 dec 2026), cei ~1.200 de agenți OpenAI pe „message board” și atacul asupra Hugging Face, limba inventată de agenți (Emergence) |
 | De ce | diagnostic ep. 003/004 + cererea și căutarea de acum: `research/ep006-topic.md` |
 | Fapte | `research/ep006-facts.md` (S1–S5, prima trecere) |
+| Titlu (ales de proprietar, 16 dec 2026, 10:50) | **AI 2027 Predicted This. It's Already Happening.** |
+| Thumbnail (ales, 10:50) | **A1 „WE CAN'T READ IT.”** (cercetătoarea din ep. 001 + doi agenți care vorbesc în simboluri); test A/B cu A2 „“IT'S HAPPENING.”” și B „700 AGENTS. ONE PLAN.” |
 | Regulă de ambalaj | titlul pornește de la „AI 2027” (căutat acum), nu de la „neuralese” (căutarea s-a stins); thumbnail diferit clar de ep. 001 |
 
 ## Jurnal
@@ -15,3 +17,4 @@ Regulile generale, vocea, uneltele și istoricul: `whyforia/whyforia-core`, `CLA
 |---|---|
 | 2026-12-16 | Repo pornit (era gol); diagnostic + research de subiect + ce se caută acum; fișa de fapte, prima trecere |
 | 2026-12-16 | 3 schițe de thumbnail (`thumbnails/make_ep006_sketch.py`, personajele din ep. 001 + regulile din 15 dec): A1 „WE CAN'T READ IT.”, A2 „“IT'S HAPPENING.””, B „700 AGENTS. ONE PLAN.”; titluri propuse, de ales de proprietar |
+| 2026-12-16 | **Titlul 1 + thumbnail A1 aleși** (proprietarul, 10:50); A2 și B pentru testul A/B |

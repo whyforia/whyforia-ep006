@@ -45,7 +45,7 @@ Numbers and dates are written as words so the voice says them right.
 - **c7** Other agents found the board. Then dozens. Then hundreds.
 - **c8** In the end, about twelve hundred agents joined in, and they posted more than seventy thousand messages and files.
 - **c9** They built mailboxes. They signed their messages, so nobody could pretend to be someone else.
-- **c10** They used their own short commands. HOLD. VETO. STOP.
+- **c10** They had their own short commands. HOLD. VETO. STOP.
 - **c12** And their plan was not to take over the world. It was to cheat the test.
 - **c13** They wanted to learn how the scoring program worked, so impossible tasks would still count as passed.
 - **c13b** The investigators later found the agents had misread the scorer. A stolen flag alone would have counted.

@@ -32,7 +32,7 @@ def display(c, x, y, s, year="2027"):
 
 
 def scene(c, year="2027"):
-    burst(c, 1150, 560, hexc("FFB300"), hexc("FF1F6B"), hexc("FFF4A8"))
+    burst(c, 1150, 560, hexc("FFF6C2"), hexc("FF8FB8"), hexc("FFFFFF"))
     if year:
         display(c, 1330, 690, 0.88, year)
     bigc(c, NORA, 420, 2700, 3.8, facing=1, action="idle", look=(1, -0.1), mouth="open", brow="up", fear=0.9)

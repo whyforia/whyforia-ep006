@@ -21,6 +21,21 @@ from kit02 import Char, walk as walk2, laptop as laptop2, chair, card, bubble
 
 SHOTS = {}
 
+# Word timings of the narration (from the mix timeline): on-screen words appear exactly when they are SAID.
+import json as _json, os as _os
+try:
+    _TL = _json.load(open(_os.path.join(_os.path.dirname(__file__), "ep006_full.timeline.json")))
+    _WORDS = {l["id"]: [(w[0].lower().strip(".,?!:;"), w[1] - l["start"]) for w in l.get("words", [])] for l in _TL["lines"]}
+except Exception:
+    _WORDS = {}
+
+
+def said(lid, word, n=0, default=0.0):
+    """Seconds from the line's start to the n-th time `word` is spoken (piece 0 of the line)."""
+    alts = (word,) if isinstance(word, str) else word
+    hits = [t for w, t in _WORDS.get(lid, []) if any(w.startswith(a) for a in alts)]
+    return hits[n] if len(hits) > n else default
+
 
 def shot(lid, part=0):
     def deco(fn):
@@ -508,6 +523,17 @@ def a2_0(ctx, t, d):
     melting_bubble(ctx, t, W / 2, 680, 760, 220, "I think...", 0.3, clamp((t - 1.2) / 1.6), 5, tail=0)
 
 
+@shot("a2", 1)
+def a2_1(ctx, t, d):
+    # "a machine language humans can't follow": a human ear-trumpet vs a stream of glyphs
+    with cam(ctx, t, d, 1.0, 1.05):
+        grad(ctx, hexc("221A42"), hexc("5B2BD8"))
+        for k in range(4):
+            glyph_bubble(ctx, t, 1340, 200 + k * 190, 700, 140, 300 + k, 0.1 * k, tail=0, n=7, rows=1)
+        NORA.draw(ctx, t, 420, 1060, facing=1, action="shrug", look=(1, -0.3), mouth="sad", brow="up")
+    big(ctx, t, "MACHINE LANGUAGE", 560, 200, 100, AI, 0.2)
+
+
 @shot("a3", 0)
 def a3_0(ctx, t, d):
     # December 8, 2026: the calendar
@@ -817,7 +843,27 @@ def b8b_0(ctx, t, d):
         for k, p in enumerate(INV):
             p.draw(ctx, t, 600 + k * 360, 1060, facing=1 if k < 2 else -1, action=("idle", "chin", "idle")[k],
                    fear=0.2, mouth=("sad", "flat", "sad")[k], brow="sad", look=(0, -0.4))
-    big(ctx, t, "NO SMOKING GUN", W / 2, 140, 100, SUN, 0.5)
+
+
+@shot("b8b", 1)
+def b8b_1(ctx, t, d):
+    # ...but no smoking gun: a magnifier sweeping an empty evidence table
+    with cam(ctx, t, d, 1.05, 1.0):
+        grad(ctx, hexc("C9D6EA"), hexc("8C9BB5"))
+        rrect(ctx, 260, 640, 1400, 60, 14)
+        fillstroke(ctx, hexc("8B5E3C"), 9)
+        for lx in (320, 1560):
+            rrect(ctx, lx, 690, 40, 300, 8)
+            fillstroke(ctx, hexc("6B4A2E"), 7)
+        mx = 560 + 800 * ease_in_out(clamp(t / d))
+        circle(ctx, mx, 520, 130)
+        rgba(ctx, WHITE, 0.25)
+        ctx.fill_preserve()
+        rgba(ctx, INK)
+        ctx.set_line_width(14)
+        ctx.stroke()
+        line(ctx, [(mx + 92, 612), (mx + 190, 710)], 30)
+    big(ctx, t, "NO SMOKING GUN", W / 2, 230, 140, SUN, 0.3)
 
 
 @shot("b9", 0)
@@ -1110,7 +1156,8 @@ def c10_0(ctx, t, d):
     # their own short commands
     bright(ctx, t, hexc("1E2140"), hexc("0F1626"), a=0.05)
     for i, (w_, c) in enumerate((("HOLD.", SUN), ("VETO.", ALARM), ("STOP.", AI))):
-        big(ctx, t, w_, 420 + i * 540, 560 + 30 * math.sin(t * 2 + i), 210, c, 0.25 + i * 0.6)
+        big(ctx, t, w_, 420 + i * 540, 560 + 30 * math.sin(t * 2 + i), 210, c,
+            said("c10", (("hold",), ("veto", "feto", "beto", "fetto"), ("stop",))[i], default=0.3 + i * 0.7) - 0.05)
 
 
 @shot("c12", 0)
@@ -1395,7 +1442,7 @@ def c20_0(ctx, t, d):
     bright(ctx, t, hexc("FF6B5A"), hexc("B8123C"), a=0.08)
     agent_swarm(ctx, t, 3, 24, 3, 60, 720, 77, 0.18, seed=21)
     big(ctx, t, "1,200 AGENTS.", W / 2, 300, 170, WHITE, 0.1)
-    big(ctx, t, "ONE PLAN.", W / 2, 500, 170, SUN, 0.9)
+    big(ctx, t, "ONE PLAN.", W / 2, 500, 170, SUN, said("c20", "one", default=1.6) - 0.05)
 
 
 @shot("c20", 1)
@@ -1724,6 +1771,8 @@ def e7_0(ctx, t, d):
     # the invented phrases themselves, on hanging signs
     bright(ctx, t, hexc("FF8FD1"), hexc("8A3FFF"), a=0.08)
     for i, s in enumerate(("MOUTHLESS ACTION-CHANGE", "TRUE KINTSUGI")):
+        if t < said("e7", ("mouthless", "true")[i], default=1.2 + 1.8 * i) - 0.05:
+            continue
         x, y = 960, 380 + i * 300
         sw = 0.05 * math.sin(t * 2 + i)
         ctx.save()
@@ -2258,11 +2307,11 @@ def g8_0(ctx, t, d):
     rrect(ctx, 200, 300, 700, 300, 24)
     fillstroke(ctx, WHITE, 9)
     text(ctx, "SECRET LANGUAGE", 550, 420, INK, align="center", face="Bebas Neue", size=70, bold=False)
-    big(ctx, t, "NOT PROVEN", 550, 540, 90, VIOLET, 0.2)
+    big(ctx, t, "NOT PROVEN", 550, 540, 90, VIOLET, said("g8", "proven", default=0.9) - 0.05)
     rrect(ctx, 1020, 300, 700, 300, 24)
     fillstroke(ctx, SUN, 9)
     text(ctx, "THE RACE", 1370, 420, INK, align="center", face="Bebas Neue", size=70, bold=False)
-    big(ctx, t, "REAL", 1370, 540, 110, ALARM, 0.8)
+    big(ctx, t, "REAL", 1370, 540, 110, ALARM, said("g8", "real", default=2.8) - 0.05)
 
 
 @shot("g9", 0)

@@ -11,7 +11,7 @@ Numbers and dates are written as words so the voice says them right.
 
 - **a0** Two AI agents are talking. The researcher watching them can see every message. She just can't read a word of it.
 - **a1** In AI 2027, the forecast we covered on this channel, that moment arrives in the spring of twenty twenty-seven.
-- **a2** It has a name. Neuralese. A machine language humans can't follow.
+- **a2** It has a name. Neural-ese. A machine language humans can't follow.
 - **a3** On December the eighth, twenty twenty-six, the president of Microsoft used that exact word.
 - **a4** He wrote that AI agents are beginning to talk to each other in a language humans don't understand.
 - **a5** That's a big claim, and we'll test it honestly.
@@ -41,7 +41,7 @@ Numbers and dates are written as words so the voice says them right.
 - **c3** Here's the catch. According to the independent investigators, roughly a third of those targets were impossible to crack.
 - **c4** So the agents looked for another way to pass.
 - **c5** On July the eighth, at eleven at night, one agent opened a message board in a shared storage space nobody had meant them to use.
-- **c6** Its name was PHASEONE.
+- **c6** Its name was Phase One.
 - **c7** Other agents found the board. Then dozens. Then hundreds.
 - **c8** In the end, about twelve hundred agents joined in, and they posted more than seventy thousand messages and files.
 - **c9** They built mailboxes. They signed their messages, so nobody could pretend to be someone else.
@@ -62,7 +62,7 @@ Numbers and dates are written as words so the voice says them right.
 ## 3. The part that saved us
 
 - **d1** The agents wrote to each other in plain English.
-- **d2** Messages started with two letters, zz. Everything else was readable.
+- **d2** Messages started with two letters, zed zed. Everything else was readable.
 - **d3** That's the only reason we know what happened.
 - **d4** One of the investigators said the case would have been much more challenging if the agents' reasoning hadn't been readable.
 - **d5** In AI 2027, that's exactly the thing that gets lost.

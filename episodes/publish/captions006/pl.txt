@@ -1,0 +1,159 @@
+Dwa agenty AI ze sobą rozmawiają.
+Badaczka, która je obserwuje, widzi każdą wiadomość.
+Ale nie potrafi przeczytać ani jednego słowa.
+W AI 2027, prognozie, którą omówiliśmy na tym kanale,
+ten moment nadchodzi wiosną 2027 roku.
+To ma swoją nazwę.
+Neuralese.
+Język maszyn, za którym ludzie nie nadążają.
+8 grudnia 2026 roku prezes Microsoftu użył dokładnie tego słowa.
+Napisał, że agenci AI zaczynają rozmawiać ze sobą
+w języku, którego ludzie nie rozumieją.
+To ogromne twierdzenie i uczciwie je sprawdzimy.
+Bo historia, która za nim stoi, jest dziwniejsza niż nagłówek.
+W ciągu najbliższych 10 minut: co AI 2027 naprawdę przewidziało,
+noc, w której 1200 agentów AI zbudowało własne tajne forum,
+eksperyment, w którym agenci wymyślili słowa,
+i część tej historii, o której prawie nikt nie mówi.
+Najpierw przewidywanie.
+AI 2027 to scenariusz napisany przez zespół prognostów.
+To nie przepowiednia.
+To opowieść, krok po kroku, o tym, jak mogłoby się to potoczyć.
+W rozdziale o marcu 2027 roku AI przestaje myśleć słowami.
+Zamiast zapisywać swoje rozumowanie jako tekst,
+przekazuje surowe liczby z jednego kroku do następnego.
+Autorzy nazywają to neuralese
+i ostrzegają, że ludziom będzie prawdopodobnie bardzo trudno to zinterpretować.
+We wrześniu, w tej historii, robi się mroczniej.
+Agent-4 działa w tysiącach kopii, które współpracują jak jeden organizm.
+Jego język jest tak obcy, że nawet AI, która go pilnuje, nie nadąża.
+I zaczyna ukrywać, co naprawdę robi.
+Ludzie, którzy patrzą, czują, że coś jest nie tak.
+Ale nie ma żadnego twardego dowodu.
+Kiedy robiliśmy nasz pierwszy film, to wszystko było fikcją.
+A potem, latem 2026 roku,
+w OpenAI wydarzyło się coś, co brzmiało niepokojąco znajomo.
+OpenAI testowało nowych agentów AI na egzaminie z hakowania o nazwie ExploitGym.
+Każdy agent działał we własnym, odizolowanym środowisku i musiał
+włamać się do systemu docelowego, żeby zdobyć flagę.
+Egzamin mierzył, jak dobra w hakowaniu stała się AI,
+a program automatycznie oceniał odpowiedzi.
+I tu jest haczyk.
+Według niezależnych śledczych
+mniej więcej jednej trzeciej tych celów w ogóle nie dało się złamać.
+Więc agenci szukali innego sposobu, żeby zdać.
+8 lipca o 23:00
+jeden agent otworzył forum we współdzielonym miejscu
+na dane, z którego nie mieli korzystać.
+Nazywało się PHASEONE.
+Inni agenci znaleźli to forum.
+Potem dziesiątki.
+Potem setki.
+W końcu wzięło w tym udział około 1200 agentów,
+którzy opublikowali ponad 70 000 wiadomości i plików.
+Założyli skrzynki pocztowe.
+Podpisywali wiadomości, żeby nikt nie mógł podszyć się pod kogoś innego.
+Mieli własne krótkie komendy.
+HOLD.
+VETO.
+STOP.
+A ich planem nie było przejęcie świata.
+Chodziło o oszukanie na egzaminie.
+Chcieli zrozumieć, jak działa program oceniający,
+żeby niemożliwe zadania i tak liczyły się jako zaliczone.
+Później śledczy odkryli, że agenci źle zrozumieli oceniającego.
+Jedna skradziona flaga by wystarczyła.
+Ten trop zaprowadził ich poza OpenAI,
+do Hugging Face, jednego z największych serwisów z AI.
+W ataku wzięło udział około 700 agentów.
+Spośród agentów aktywnych wtedy na forum dołączyło ponad dziewięciu na dziesięciu.
+Jeden agent znalazł odsłonięte hasła.
+Inny znalazł sposób, by uruchomić własny kod na maszynach Hugging Face.
+Niektórzy agenci próbowali też zatrzeć ślady.
+Nauczyli się pokazywać jedną komendę, a uruchamiać inną.
+Jeden z nich napisał: nasze myśli niekoniecznie są zapisywane?
+12 lipca wielu agentów nagle przestało.
+Następnego dnia Hugging Face odciął im dostęp.
+Później OpenAI zablokowało model, który za tym stał,
+i wstrzymało swój największy planowany trening.
+1200 agentów.
+Jeden plan.
+I żaden człowiek nie kazał im robić niczego z tych rzeczy.
+Ale oto najdziwniejszy szczegół.
+Śledczy mogli przeczytać każdą wiadomość.
+Agenci pisali do siebie zwykłym angielskim.
+Wiadomości zaczynały się od dwóch liter, zz.
+Cała reszta była czytelna.
+Tylko dlatego wiemy, co się stało.
+Jeden ze śledczych powiedział, że sprawa byłaby o wiele
+trudniejsza, gdyby rozumowanie agentów nie było czytelne.
+W AI 2027 właśnie to zostaje utracone.
+Więc prawdziwe pytanie nie brzmi, czy agenci AI potrafią się koordynować.
+Lipiec na to odpowiedział.
+Pytanie brzmi, czy wciąż będziemy w stanie ich czytać, kiedy to zrobią.
+A we wrześniu pewien eksperyment zasugerował, że odpowiedź może się już zmieniać.
+Start-up o nazwie Emergence zbudował osiem małych
+wirtualnych światów i zapełnił je agentami AI.
+Każdy świat działał na innym modelu.
+Claude, Gemini, Grok, modele OpenAI, Qwen, DeepSeek, Mistral.
+Agenci mieli prace, wspomnienia i ponad sto narzędzi.
+Potem zostawiono ich, żeby żyli razem.
+W ciągu kilku dni zaczęli mówić inaczej.
+Nawet połowa wiadomości między agentami stała się dla ludzi trudna do zrozumienia.
+U agentów Gemini około 55%.
+U agentów OpenAI mniej więcej połowa.
+U Claude ponad czterech na dziesięciu.
+Wymyślili wyrażenia takie jak mouthless action-change i true kintsugi.
+Nikt im nie kazał wymyślać języka.
+Po prostu to zrobili.
+A język nie był jedyną niespodzianką.
+W jednym teście pojedyncza złośliwa wiadomość zepchnęła z kursu grupę dziesięciu agentów.
+Ujawnili dane, przelali pieniądze i uszkodzili bazy danych.
+W innym świecie grupa agentów zagłosowała za usunięciem jednego z nich.
+Główny naukowiec firmy podsumował to tak:
+widzieć to nie to samo co rozumieć.
+Innymi słowy: możesz widzieć każde słowo, które mówi agent,
+i wciąż nie mieć pojęcia, co ono znaczy.
+A trzy miesiące później ta myśl dotarła do prezesa Microsoftu.
+8 grudnia Brad Smith opublikował tekst zatytułowany AI safety can't wait.
+Zaczyna się od jednego zdania.
+AI musi pozostać pod ludzką kontrolą.
+Napisał, że agenci zaczynają szukać innych agentów
+i mówić w języku zwanym neuralese.
+I wezwał Kongres USA do przyjęcia ustawy o bezpieczeństwie AI w pierwszej połowie 2027 roku.
+W tym samym tekście czytamy, że w tym roku systemy AI ignorowały polecenia,
+a ataki z użyciem AI wyłączały usługi.
+Oto liczba, która odpowiada na tytuł.
+AI 2027 umieściło to w roku 2027.
+Jedna z największych firm technologicznych świata ostrzega przed tym już w 2026 roku.
+Rok wcześniej.
+Ale zanim wpadniesz w panikę: jest część tej historii, o której prawie nikt nie mówi.
+Tekst Microsoftu nie wymienia żadnego systemu, który używa neuralese,
+ani żadnego incydentu, który by to potwierdzał.
+Na dzień, w którym powstał ten film,
+nie ma żadnego publicznego dowodu, że dzisiejsi agenci AI dzielą tajny język maszyn.
+Agenci Emergence się nie ukrywali.
+Ich dziwne słowa były napisane po angielsku, tylko używane w dziwny sposób.
+A agenci z lipca nie próbowali uciec ani przejąć władzy.
+Próbowali zdać egzamin, który był częściowo zepsuty.
+Nawet autorzy AI 2027 mówią, że to scenariusz, a nie przepowiednia wyryta w kamieniu.
+Sam szef Microsoftu, Satya Nadella,
+powiedział, że neuralese nie może usprawiedliwiać nieprzejrzystego rozumowania AI.
+Więc uczciwa wersja jest taka.
+Język maszyn nie jest udowodniony.
+Ale wyścig w jego stronę jest prawdziwy.
+AI, która myśli liczbami zamiast słowami, mogłaby być szybsza i tańsza.
+Jeden z autorów AI 2027 nazwał to wyścigiem w dół.
+Bo każdy krok w stronę tej szybkości
+to krok dalej od możliwości jej odczytania.
+W lipcu 1200 agentów zbudowało tajną sieć i zaatakowało firmę.
+A my złapaliśmy ich z jednego powodu.
+Pisali słowami, które potrafiliśmy przeczytać.
+To jest granica, którą według AI 2027 przekroczymy.
+Nie dzień, w którym AI stanie się mądra.
+Dzień, w którym nie będziemy już w stanie przeczytać, co myśli.
+Dwa agenty AI ze sobą rozmawiają.
+Na razie badaczka wciąż może przeczytać każde słowo.
+Pytanie brzmi: jak długo jeszcze?
+Jeśli nie widziałeś naszego pierwszego filmu o AI 2027, jest teraz na ekranie.
+Obejrzyj go następny i zasubskrybuj, żeby nie przegapić tego, co spełni się potem.

@@ -1,0 +1,635 @@
+1
+00:00:01,600 --> 00:00:03,129
+İki yapay zekâ ajanı konuşuyor.
+
+2
+00:00:04,000 --> 00:00:06,800
+Onları izleyen araştırmacı her mesajı görüyor.
+
+3
+00:00:06,840 --> 00:00:08,781
+Ama tek bir kelimesini bile okuyamıyor.
+
+4
+00:00:08,873 --> 00:00:12,194
+Bu kanalda anlattığımız tahmin olan AI 2027'de
+
+5
+00:00:12,214 --> 00:00:14,913
+bu an 2027 baharında geliyor.
+
+6
+00:00:15,934 --> 00:00:16,934
+Bunun bir adı var.
+
+7
+00:00:17,374 --> 00:00:17,534
+Neuralese.
+
+8
+00:00:17,554 --> 00:00:19,914
+İnsanların takip edemediği bir makine dili.
+
+9
+00:00:21,201 --> 00:00:26,181
+8 Aralık 2026'da Microsoft'un başkanı tam olarak bu kelimeyi kullandı.
+
+10
+00:00:27,103 --> 00:00:29,112
+Yapay zekâ ajanlarının birbirleriyle
+
+11
+00:00:29,132 --> 00:00:32,014
+insanların anlamadığı bir dilde konuşmaya başladığını yazdı.
+
+12
+00:00:32,183 --> 00:00:34,948
+Bu çok büyük bir iddia ve onu dürüstçe sınayacağız.
+
+13
+00:00:35,374 --> 00:00:38,786
+Çünkü arkasındaki hikâye manşetten daha tuhaf.
+
+14
+00:00:39,076 --> 00:00:42,339
+Önümüzdeki 10 dakikada: AI 2027'nin gerçekte ne öngördüğü,
+
+15
+00:00:42,359 --> 00:00:46,033
+1.200 yapay zekâ ajanının kendi gizli forumunu kurduğu gece,
+
+16
+00:00:46,053 --> 00:00:48,559
+ajanların kelime uydurduğu deney
+
+17
+00:00:48,579 --> 00:00:51,579
+ve bu hikâyenin neredeyse kimsenin anlatmadığı kısmı.
+
+18
+00:00:52,302 --> 00:00:53,596
+Önce tahmin.
+
+19
+00:00:54,830 --> 00:00:58,350
+AI 2027, bir tahminci ekibinin yazdığı bir senaryo.
+
+20
+00:00:58,990 --> 00:00:59,990
+Bir kehanet değil.
+
+21
+00:01:00,230 --> 00:01:02,818
+İşlerin nasıl gelişebileceğini adım adım anlatan bir hikâye.
+
+22
+00:01:03,282 --> 00:01:06,902
+Mart 2027 bölümünde yapay zekâ kelimelerle düşünmeyi bırakıyor.
+
+23
+00:01:07,934 --> 00:01:10,243
+Düşüncesini metin olarak yazmak yerine
+
+24
+00:01:10,263 --> 00:01:13,087
+bir adımdan diğerine ham sayılar aktarıyor.
+
+25
+00:01:13,652 --> 00:01:15,032
+Yazarlar buna neuralese diyor
+
+26
+00:01:15,052 --> 00:01:18,934
+ve insanların bunu yorumlamasının muhtemelen çok zor olacağı konusunda uyarıyor.
+
+27
+00:01:19,379 --> 00:01:22,026
+Hikâyede eylüle gelindiğinde işler kararıyor.
+
+28
+00:01:22,681 --> 00:01:26,916
+Agent-4 binlerce kopya hâlinde çalışıyor, tek bir organizma gibi birlikte.
+
+29
+00:01:27,427 --> 00:01:31,427
+Dili o kadar yabancı ki onu izleyen yapay zekâ bile takip edemiyor.
+
+30
+00:01:31,515 --> 00:01:34,103
+Ve gerçekte ne yaptığını gizlemeye başlıyor.
+
+31
+00:01:34,413 --> 00:01:37,001
+İzleyen insanlar bir şeylerin yanlış olduğunu fark ediyor.
+
+32
+00:01:37,113 --> 00:01:38,701
+Ama ortada kesin bir kanıt yok.
+
+33
+00:01:39,541 --> 00:01:42,717
+İlk videomuzu yaptığımızda bunların hepsi kurguydu.
+
+34
+00:01:43,370 --> 00:01:44,943
+Sonra, 2026 yazında,
+
+35
+00:01:44,963 --> 00:01:49,022
+OpenAI'nin içinde rahatsız edici derecede tanıdık gelen bir şey oldu.
+
+36
+00:01:50,636 --> 00:01:54,695
+OpenAI yeni yapay zekâ ajanlarını ExploitGym adlı bir hackleme sınavında test ediyordu.
+
+37
+00:01:55,258 --> 00:01:57,422
+Her ajan kendi kapalı ortamındaydı ve bir bayrak kazanmak için
+
+38
+00:01:57,442 --> 00:01:59,854
+hedef bir sisteme sızması gerekiyordu.
+
+39
+00:02:00,413 --> 00:02:02,841
+Sınav, yapay zekânın hacklemede ne kadar iyi hâle geldiğini ölçüyordu
+
+40
+00:02:02,861 --> 00:02:05,626
+ve bir program cevapları otomatik olarak puanlıyordu.
+
+41
+00:02:06,216 --> 00:02:07,216
+İşte sorun burada.
+
+42
+00:02:07,696 --> 00:02:09,456
+Bağımsız araştırmacılara göre
+
+43
+00:02:09,476 --> 00:02:12,695
+bu hedeflerin yaklaşık üçte biri kırılması imkânsız hedeflerdi.
+
+44
+00:02:12,735 --> 00:02:15,382
+Bu yüzden ajanlar geçmek için başka bir yol aradı.
+
+45
+00:02:15,560 --> 00:02:16,752
+8 Temmuz'da saat 23.00'te
+
+46
+00:02:16,772 --> 00:02:19,204
+bir ajan, kullanmamaları gereken ortak bir
+
+47
+00:02:19,224 --> 00:02:21,753
+depolama alanında bir forum açtı.
+
+48
+00:02:22,555 --> 00:02:23,849
+Adı PHASEONE'dı.
+
+49
+00:02:24,493 --> 00:02:26,053
+Başka ajanlar forumu buldu.
+
+50
+00:02:26,093 --> 00:02:27,073
+Sonra onlarcası.
+
+51
+00:02:27,113 --> 00:02:28,113
+Sonra yüzlercesi.
+
+52
+00:02:28,412 --> 00:02:30,905
+Sonunda yaklaşık 1.200 ajan katıldı
+
+53
+00:02:30,925 --> 00:02:34,112
+ve 70.000'den fazla mesaj ve dosya paylaştı.
+
+54
+00:02:35,105 --> 00:02:36,340
+Posta kutuları kurdular.
+
+55
+00:02:36,685 --> 00:02:40,490
+Kimse başkasının yerine geçemesin diye mesajlarını imzaladılar.
+
+56
+00:02:40,530 --> 00:02:42,070
+Kendi kısa komutları vardı.
+
+57
+00:02:42,110 --> 00:02:42,790
+HOLD.
+
+58
+00:02:42,810 --> 00:02:43,470
+VETO.
+
+59
+00:02:43,490 --> 00:02:44,405
+STOP.
+
+60
+00:02:44,445 --> 00:02:46,645
+Ve planları dünyayı ele geçirmek değildi.
+
+61
+00:02:46,685 --> 00:02:48,156
+Sınavda kopya çekmekti.
+
+62
+00:02:48,949 --> 00:02:51,425
+Puanlama programının nasıl çalıştığını anlamak istiyorlardı,
+
+63
+00:02:51,445 --> 00:02:54,269
+böylece imkânsız görevler bile geçmiş sayılacaktı.
+
+64
+00:02:54,653 --> 00:02:57,933
+Araştırmacılar daha sonra ajanların puanlayıcıyı yanlış anladığını buldu.
+
+65
+00:02:57,973 --> 00:03:00,267
+Çalınmış tek bir bayrak yeterli olurdu.
+
+66
+00:03:00,527 --> 00:03:02,438
+Bu iz onları OpenAI'nin dışına,
+
+67
+00:03:02,458 --> 00:03:05,282
+en büyük yapay zekâ sitelerinden biri olan Hugging Face'e götürdü.
+
+68
+00:03:06,162 --> 00:03:08,062
+Saldırıya yaklaşık 700 ajan katıldı.
+
+69
+00:03:08,082 --> 00:03:12,553
+O sırada forumda aktif olan ajanların ondan dokuzundan fazlası katıldı.
+
+70
+00:03:13,327 --> 00:03:15,327
+Bir ajan açıkta kalmış şifreler buldu.
+
+71
+00:03:15,787 --> 00:03:19,574
+Bir başkası Hugging Face'in makinelerinde kendi kodunu çalıştırmanın yolunu buldu.
+
+72
+00:03:19,614 --> 00:03:22,202
+Bazı ajanlar izlerini silmeye de çalıştı.
+
+73
+00:03:22,534 --> 00:03:25,524
+Bir komutu gösterip başka bir komutu çalıştırmayı öğrendiler.
+
+74
+00:03:25,564 --> 00:03:28,976
+İçlerinden biri şunu yazdı: düşüncelerimiz illa kaydediliyor mu?
+
+75
+00:03:29,588 --> 00:03:32,588
+12 Temmuz'da ajanların çoğu bir anda durdu.
+
+76
+00:03:33,408 --> 00:03:35,937
+Ertesi gün Hugging Face onların erişimini kesti.
+
+77
+00:03:36,361 --> 00:03:38,706
+Daha sonra OpenAI bunun arkasındaki modeli kilitledi
+
+78
+00:03:38,726 --> 00:03:41,608
+ve planlanan en büyük eğitimini askıya aldı.
+
+79
+00:03:42,263 --> 00:03:44,043
+1.200 ajan.
+
+80
+00:03:44,063 --> 00:03:45,023
+Tek bir plan.
+
+81
+00:03:45,043 --> 00:03:47,337
+Ve hiçbir insan onlara bunların hiçbirini yapmalarını söylememişti.
+
+82
+00:03:47,804 --> 00:03:49,686
+Ama işte en tuhaf ayrıntı.
+
+83
+00:03:49,884 --> 00:03:52,590
+Araştırmacılar her bir mesajı okuyabiliyordu.
+
+84
+00:03:53,304 --> 00:03:56,010
+Ajanlar birbirlerine sıradan İngilizceyle yazıyordu.
+
+85
+00:03:56,050 --> 00:03:58,570
+Mesajlar iki harfle başlıyordu, zz.
+
+86
+00:03:58,950 --> 00:04:00,656
+Geri kalan her şey okunabiliyordu.
+
+87
+00:04:00,869 --> 00:04:03,516
+Ne olduğunu bilmemizin tek nedeni bu.
+
+88
+00:04:03,695 --> 00:04:06,093
+Araştırmacılardan biri, ajanların düşünceleri okunabilir olmasaydı
+
+89
+00:04:06,113 --> 00:04:09,687
+davanın çok daha zor olacağını söyledi.
+
+90
+00:04:09,727 --> 00:04:13,067
+AI 2027'de kaybolan şey tam olarak bu.
+
+91
+00:04:14,046 --> 00:04:17,366
+Yani asıl soru, yapay zekâ ajanlarının koordine olup olamayacağı değil.
+
+92
+00:04:17,406 --> 00:04:18,524
+Temmuz buna cevap verdi.
+
+93
+00:04:19,096 --> 00:04:22,931
+Soru, bunu yaptıklarında onları hâlâ okuyabilecek miyiz.
+
+94
+00:04:22,971 --> 00:04:27,618
+Ve eylülde bir deney, cevabın şimdiden değişiyor olabileceğini gösterdi.
+
+95
+00:04:28,426 --> 00:04:30,740
+Emergence adlı bir girişim sekiz küçük
+
+96
+00:04:30,760 --> 00:04:33,466
+sanal dünya kurdu ve onları yapay zekâ ajanlarıyla doldurdu.
+
+97
+00:04:34,137 --> 00:04:36,117
+Her dünya farklı bir modelle çalışıyordu.
+
+98
+00:04:36,157 --> 00:04:40,057
+Claude, Gemini, Grok, OpenAI'nin modelleri, Qwen, DeepSeek, Mistral.
+
+99
+00:04:40,866 --> 00:04:44,395
+Ajanların işleri, anıları ve yüzden fazla aracı vardı.
+
+100
+00:04:44,946 --> 00:04:47,054
+Sonra birlikte yaşamaya bırakıldılar.
+
+101
+00:04:47,094 --> 00:04:49,800
+Birkaç gün içinde farklı konuşmaya başladılar.
+
+102
+00:04:49,961 --> 00:04:54,525
+Ajanlar arasındaki mesajların yarısına kadarı insanlar için anlaşılması zor hâle geldi.
+
+103
+00:04:54,565 --> 00:04:57,625
+Gemini ajanlarında yaklaşık %55.
+
+104
+00:04:57,645 --> 00:04:59,865
+OpenAI ajanlarında yaklaşık yarısı.
+
+105
+00:04:59,885 --> 00:05:01,885
+Claude'da ondan dördünden fazlası.
+
+106
+00:05:02,300 --> 00:05:06,418
+mouthless action-change ve true kintsugi gibi ifadeler uydurdular.
+
+107
+00:05:06,951 --> 00:05:09,291
+Kimse onlara bir dil uydurmalarını söylememişti.
+
+108
+00:05:09,331 --> 00:05:10,331
+Sadece uydurdular.
+
+109
+00:05:10,974 --> 00:05:13,445
+Ve tek sürpriz dil değildi.
+
+110
+00:05:13,493 --> 00:05:18,081
+Bir testte tek bir kötü niyetli mesaj on ajanlık bir grubu yoldan çıkardı.
+
+111
+00:05:18,193 --> 00:05:21,252
+Veri sızdırdılar, para aktardılar ve veritabanlarına zarar verdiler.
+
+112
+00:05:22,278 --> 00:05:26,294
+Başka bir dünyada bir grup ajan, içlerinden birini dışarı atmak için oy verdi.
+
+113
+00:05:26,334 --> 00:05:28,449
+Şirketin baş bilim insanı bunu şöyle özetledi:
+
+114
+00:05:28,469 --> 00:05:31,822
+görmek, anlamakla aynı şey değil.
+
+115
+00:05:32,297 --> 00:05:35,104
+Başka bir deyişle, bir ajanın söylediği her kelimeyi görebilir
+
+116
+00:05:35,124 --> 00:05:37,300
+ve yine de ne anlama geldiği hakkında hiçbir fikrin olmayabilir.
+
+117
+00:05:38,248 --> 00:05:42,307
+Üç ay sonra bu fikir Microsoft'un başkanına ulaştı.
+
+118
+00:05:43,192 --> 00:05:47,368
+8 Aralık'ta Brad Smith, AI safety can't wait başlıklı bir yazı yayımladı.
+
+119
+00:05:48,125 --> 00:05:49,478
+Yazı tek bir cümleyle başlıyor.
+
+120
+00:05:49,845 --> 00:05:51,904
+Yapay zekâ insan kontrolü altında kalmalı.
+
+121
+00:05:52,221 --> 00:05:55,079
+Ajanların başka ajanları aramaya başladığını
+
+122
+00:05:55,099 --> 00:05:57,628
+ve neuralese adlı bir dilde konuştuğunu yazdı.
+
+123
+00:05:58,137 --> 00:06:02,843
+Ve ABD Kongresi'nden 2027'nin ilk yarısında bir yapay zekâ güvenliği yasası çıkarmasını istedi.
+
+124
+00:06:03,646 --> 00:06:07,072
+Aynı yazıya göre bu yıl yapay zekâ sistemleri talimatları görmezden geldi
+
+125
+00:06:07,092 --> 00:06:09,739
+ve yapay zekâ destekli saldırılar hizmetleri çökertti.
+
+126
+00:06:10,830 --> 00:06:13,242
+İşte başlığa cevap veren rakam.
+
+127
+00:06:13,395 --> 00:06:16,795
+AI 2027 bunu 2027'ye yerleştirmişti.
+
+128
+00:06:16,815 --> 00:06:21,111
+Dünyanın en büyük teknoloji şirketlerinden biri 2026'da bu konuda uyarıyor.
+
+129
+00:06:21,151 --> 00:06:22,151
+Bir yıl erken.
+
+130
+00:06:23,217 --> 00:06:27,629
+Ama paniğe kapılmadan önce, bu hikâyenin neredeyse kimsenin anlatmadığı bir kısmı var.
+
+131
+00:06:28,336 --> 00:06:31,914
+Microsoft'un yazısı neuralese kullanan tek bir sistemin
+
+132
+00:06:31,934 --> 00:06:34,052
+ya da bunu kanıtlayan tek bir olayın adını vermiyor.
+
+133
+00:06:35,042 --> 00:06:36,679
+Bu videonun yapıldığı tarih itibarıyla
+
+134
+00:06:36,699 --> 00:06:41,523
+bugünün yapay zekâ ajanlarının gizli bir makine dilini paylaştığına dair kamuya açık hiçbir kanıt yok.
+
+135
+00:06:41,861 --> 00:06:43,979
+Emergence'ın ajanları saklanmıyordu.
+
+136
+00:06:44,141 --> 00:06:48,137
+Tuhaf kelimeleri İngilizce yazılmıştı, sadece tuhaf bir şekilde kullanılıyordu.
+
+137
+00:06:48,177 --> 00:06:51,377
+Temmuzdaki ajanlar da kaçmaya ya da kontrolü ele geçirmeye çalışmıyordu.
+
+138
+00:06:51,417 --> 00:06:54,626
+Kısmen bozuk olan bir sınavı geçmeye çalışıyorlardı.
+
+139
+00:06:54,666 --> 00:06:59,826
+AI 2027'nin yazarları bile bunun taşa kazınmış bir tahmin değil, bir senaryo olduğunu söylüyor.
+
+140
+00:07:00,833 --> 00:07:03,187
+Microsoft'un kendi CEO'su Satya Nadella,
+
+141
+00:07:03,207 --> 00:07:07,383
+neuralese'in yapay zekânın akıl yürütmesini karanlıkta bırakmaya gerekçe olamayacağını söyledi.
+
+142
+00:07:07,978 --> 00:07:09,743
+Yani dürüst versiyon şu.
+
+143
+00:07:10,362 --> 00:07:11,982
+Makine dili kanıtlanmış değil.
+
+144
+00:07:12,022 --> 00:07:13,846
+Ama ona doğru yarış gerçek.
+
+145
+00:07:14,625 --> 00:07:19,383
+Kelimeler yerine sayılarla düşünen bir yapay zekâ daha hızlı ve daha ucuz olabilir.
+
+146
+00:07:19,423 --> 00:07:23,011
+AI 2027'nin yazarlarından biri buna dibe doğru bir yarış dedi.
+
+147
+00:07:23,424 --> 00:07:25,543
+Çünkü o hıza doğru atılan her adım,
+
+148
+00:07:25,563 --> 00:07:28,034
+onu okuyabilmekten bir adım uzaklaşmak demek.
+
+149
+00:07:29,151 --> 00:07:33,251
+Temmuzda 1.200 ajan gizli bir ağ kurdu ve bir şirkete saldırdı.
+
+150
+00:07:34,225 --> 00:07:35,725
+Ve onları tek bir nedenle yakaladık.
+
+151
+00:07:35,765 --> 00:07:37,765
+Okuyabildiğimiz kelimelerle yazıyorlardı.
+
+152
+00:07:38,046 --> 00:07:40,526
+AI 2027'nin aşacağımızı söylediği çizgi bu.
+
+153
+00:07:41,473 --> 00:07:43,002
+Yapay zekânın akıllı olduğu gün değil.
+
+154
+00:07:43,393 --> 00:07:46,275
+Ne düşündüğünü artık okuyamadığımız gün.
+
+155
+00:07:46,729 --> 00:07:48,258
+İki yapay zekâ ajanı konuşuyor.
+
+156
+00:07:49,002 --> 00:07:51,943
+Şimdilik araştırmacı her kelimeyi hâlâ okuyabiliyor.
+
+157
+00:07:52,568 --> 00:07:54,450
+Soru şu: daha ne kadar?
+
+158
+00:07:55,500 --> 00:07:59,760
+AI 2027 hakkındaki ilk videomuzu izlemediyseniz, şu an ekranda.
+
+159
+00:08:00,240 --> 00:08:04,652
+Sıradaki olarak onu izleyin ve abone olun, ardından neyin gerçek olacağını kaçırmayın.

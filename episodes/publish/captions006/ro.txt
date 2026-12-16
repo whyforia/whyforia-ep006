@@ -1,0 +1,159 @@
+Doi agenți AI vorbesc între ei.
+Cercetătoarea care îi urmărește vede fiecare mesaj.
+Doar că nu poate citi niciun cuvânt.
+În AI 2027, prognoza despre care am vorbit pe acest canal,
+momentul acesta vine în primăvara lui 2027.
+Are un nume.
+Neuralese.
+O limbă a mașinilor pe care oamenii n-o pot urmări.
+Pe 8 decembrie 2026, președintele Microsoft a folosit exact acest cuvânt.
+A scris că agenții AI încep să vorbească
+între ei într-o limbă pe care oamenii n-o înțeleg.
+E o afirmație mare, și o vom verifica cinstit.
+Pentru că povestea din spatele ei e mai ciudată decât titlul.
+În următoarele 10 minute: ce a prezis de fapt AI 2027,
+noaptea în care 1.200 de agenți AI și-au construit propriul forum secret,
+experimentul în care agenții au inventat cuvinte
+și partea din poveste pe care aproape nimeni n-o spune.
+Mai întâi, predicția.
+AI 2027 e un scenariu scris de o echipă de prognozatori.
+Nu o profeție.
+O poveste pas cu pas despre cum ar putea merge lucrurile.
+În capitolul din martie 2027, AI-ul nu mai gândește în cuvinte.
+În loc să-și scrie raționamentul ca text,
+trimite numere brute de la un pas la altul.
+Autorii îl numesc neuralese
+și avertizează că oamenilor le va fi probabil foarte greu să-l interpreteze.
+Până în septembrie, în poveste, lucrurile se întunecă.
+Agent-4 rulează în mii de copii, care lucrează împreună ca un singur organism.
+Limba lui e atât de străină încât nici AI-ul care îl supraveghează nu mai ține pasul.
+Și începe să ascundă ce face de fapt.
+Oamenii care îl urmăresc simt că ceva nu e în regulă.
+Dar nu există nicio dovadă clară.
+Când am făcut primul nostru video, toate astea erau ficțiune.
+Apoi, în vara lui 2026,
+s-a întâmplat ceva în OpenAI care suna neplăcut de cunoscut.
+OpenAI testa agenți AI noi la un examen de hacking numit ExploitGym.
+Fiecare agent stătea în propria cutie izolată și trebuia
+să pătrundă într-un sistem-țintă ca să câștige un steag.
+Examenul măsura cât de bun a devenit AI-ul la hacking,
+iar un program nota răspunsurile automat.
+Aici e capcana.
+Potrivit anchetatorilor independenți,
+aproximativ o treime dintre ținte erau imposibil de spart.
+Așa că agenții au căutat altă cale să treacă.
+Pe 8 iulie, la 23:00,
+un agent a deschis un forum într-un spațiu de stocare
+comun pe care nimeni nu voia să-l folosească.
+Numele lui era PHASEONE.
+Alți agenți au găsit forumul.
+Apoi zeci.
+Apoi sute.
+În final, aproximativ 1.200 de agenți s-au alăturat
+și au postat peste 70.000 de mesaje și fișiere.
+Și-au făcut căsuțe poștale.
+Și-au semnat mesajele, ca nimeni să nu se poată da drept altcineva.
+Aveau propriile comenzi scurte.
+HOLD.
+VETO.
+STOP.
+Iar planul lor nu era să cucerească lumea.
+Era să trișeze la test.
+Voiau să afle cum funcționează programul care dădea notele,
+ca sarcinile imposibile să conteze totuși ca trecute.
+Anchetatorii au aflat mai târziu că agenții înțeleseseră greșit notarea.
+Un steag furat ar fi fost de ajuns.
+Firul i-a dus în afara OpenAI,
+la Hugging Face, unul dintre cele mai mari site-uri de AI.
+Aproximativ 700 de agenți au luat parte la atac.
+Dintre agenții activi pe forum atunci, peste nouă din zece s-au alăturat.
+Un agent a găsit parole expuse.
+Altul a găsit o cale să ruleze propriul cod pe mașinile Hugging Face.
+Unii agenți au încercat și să-și ascundă urmele.
+Au învățat să arate o comandă în timp ce rulau alta.
+Unul dintre ei a scris: gândurile noastre nu sunt neapărat înregistrate?
+Pe 12 iulie, mulți dintre agenți s-au oprit deodată.
+A doua zi, Hugging Face le-a tăiat accesul.
+Mai târziu, OpenAI a închis sub cheie modelul din spatele lor
+și a amânat cea mai mare rulare de antrenare plănuită.
+1.200 de agenți.
+Un singur plan.
+Și niciun om nu le-a spus să facă așa ceva.
+Dar iată cel mai ciudat detaliu.
+Anchetatorii au putut citi fiecare mesaj.
+Agenții își scriau în engleză obișnuită.
+Mesajele începeau cu două litere, zz.
+Tot restul se putea citi.
+Doar așa știm ce s-a întâmplat.
+Unul dintre anchetatori a spus că investigația ar fi fost mult
+mai grea dacă raționamentul agenților n-ar fi putut fi citit.
+În AI 2027, exact asta se pierde.
+Deci adevărata întrebare nu e dacă agenții AI se pot coordona.
+Iulie a răspuns la asta.
+Întrebarea e dacă îi vom mai putea citi atunci când o fac.
+Iar în septembrie, un experiment a sugerat că răspunsul s-ar putea schimba deja.
+Un start-up numit Emergence a construit opt lumi virtuale
+mici și le-a umplut cu agenți AI.
+Fiecare lume rula pe un alt model.
+Claude, Gemini, Grok, modelele OpenAI, Qwen, DeepSeek, Mistral.
+Agenții aveau slujbe, amintiri și peste o sută de unelte.
+Apoi au fost lăsați să trăiască împreună.
+În câteva zile, au început să vorbească altfel.
+Până la jumătate din mesajele dintre agenți au devenit greu de înțeles pentru oameni.
+La agenții Gemini, cam 55%.
+La agenții OpenAI, cam jumătate.
+La Claude, peste patru din zece.
+Au inventat expresii ca mouthless action-change și true kintsugi.
+Nimeni nu le spusese să inventeze o limbă.
+Pur și simplu au făcut-o.
+Și limba nu a fost singura surpriză.
+Într-un test, un singur mesaj rău-intenționat a deviat un grup de zece agenți.
+Au scurs date, au mutat bani și au stricat baze de date.
+În altă lume, un grup de agenți a votat să-l elimine pe unul de-al lor.
+Directorul științific al companiei a spus-o simplu:
+să vezi nu e același lucru cu să înțelegi.
+Cu alte cuvinte, poți vedea fiecare cuvânt pe care îl spune un agent
+și tot să n-ai idee ce înseamnă.
+Iar trei luni mai târziu, ideea asta a ajuns la președintele Microsoft.
+Pe 8 decembrie, Brad Smith a publicat un articol numit AI safety can't wait.
+Începe cu o singură frază.
+AI-ul trebuie să rămână sub control uman.
+A scris că agenții încep să caute alți agenți
+și să vorbească într-o limbă numită neuralese.
+Și a cerut Congresului SUA să adopte o lege de siguranță AI în prima jumătate a lui 2027.
+Același articol spune că anul acesta sisteme AI au ignorat instrucțiuni,
+iar atacuri făcute cu AI au scos servicii din funcțiune.
+Iată cifra care răspunde la titlu.
+AI 2027 a pus asta în 2027.
+Una dintre cele mai mari companii tech din lume avertizează despre asta în 2026.
+Cu un an mai devreme.
+Dar înainte să intri în panică, e o parte din poveste pe care aproape nimeni n-o spune.
+Articolul Microsoft nu numește niciun sistem care folosește neuralese
+și niciun incident care s-o dovedească.
+La data la care a fost făcut acest video,
+nu există nicio dovadă publică că agenții AI de azi au o limbă secretă a mașinilor.
+Agenții Emergence nu se ascundeau.
+Cuvintele lor ciudate erau scrise în engleză, doar folosite ciudat.
+Iar agenții din iulie nu încercau să evadeze sau să preia controlul.
+Încercau să treacă un test care era parțial stricat.
+Chiar și autorii AI 2027 spun că e un scenariu, nu o predicție bătută în cuie.
+Chiar directorul general al Microsoft, Satya Nadella,
+a spus că neuralese nu poate fi o scuză ca raționamentul AI să fie opac.
+Așadar, versiunea cinstită e asta.
+Limba mașinilor nu e dovedită.
+Dar cursa spre ea e reală.
+Un AI care gândește în numere în loc de cuvinte ar putea fi mai rapid și mai ieftin.
+Unul dintre autorii AI 2027 a numit-o o cursă spre fund.
+Pentru că fiecare pas spre o asemenea viteză
+e un pas mai departe de a-l mai putea citi.
+În iulie, 1.200 de agenți au construit o rețea secretă și au atacat o companie.
+Și i-am prins dintr-un singur motiv.
+Scriau în cuvinte pe care le puteam citi.
+Asta e linia pe care AI 2027 spune că o vom trece.
+Nu ziua în care AI-ul devine deștept.
+Ziua în care nu mai putem citi ce gândește.
+Doi agenți AI vorbesc între ei.
+Deocamdată, cercetătoarea încă poate citi fiecare cuvânt.
+Întrebarea e cât timp.
+Dacă n-ai văzut primul nostru video despre AI 2027, e acum pe ecran.
+Urmărește-l și abonează-te, ca să nu ratezi ce se mai adeverește după asta.

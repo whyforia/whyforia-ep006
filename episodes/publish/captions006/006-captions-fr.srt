@@ -1,0 +1,635 @@
+1
+00:00:01,600 --> 00:00:03,129
+Deux agents d'IA sont en train de discuter.
+
+2
+00:00:04,000 --> 00:00:06,800
+La chercheuse qui les observe voit chaque message.
+
+3
+00:00:06,840 --> 00:00:08,781
+Mais elle ne peut pas en lire un seul mot.
+
+4
+00:00:08,873 --> 00:00:12,194
+Dans AI 2027, la prévision que nous avons présentée sur cette chaîne,
+
+5
+00:00:12,214 --> 00:00:14,913
+ce moment arrive au printemps 2027.
+
+6
+00:00:15,934 --> 00:00:16,934
+Ça a un nom.
+
+7
+00:00:17,374 --> 00:00:17,534
+Le neuralese.
+
+8
+00:00:17,554 --> 00:00:19,914
+Une langue de machines que les humains ne peuvent pas suivre.
+
+9
+00:00:21,201 --> 00:00:26,181
+Le 8 décembre 2026, le président de Microsoft a employé exactement ce mot.
+
+10
+00:00:27,103 --> 00:00:29,112
+Il a écrit que des agents d'IA commencent à se parler
+
+11
+00:00:29,132 --> 00:00:32,014
+dans une langue que les humains ne comprennent pas.
+
+12
+00:00:32,183 --> 00:00:34,948
+C'est une affirmation énorme, et nous allons la vérifier honnêtement.
+
+13
+00:00:35,374 --> 00:00:38,786
+Parce que l'histoire derrière est plus étrange que le titre.
+
+14
+00:00:39,076 --> 00:00:42,339
+Dans les 10 prochaines minutes : ce qu'AI 2027 a vraiment prédit,
+
+15
+00:00:42,359 --> 00:00:46,033
+la nuit où 1 200 agents d'IA ont créé leur propre forum secret,
+
+16
+00:00:46,053 --> 00:00:48,559
+l'expérience où des agents ont inventé des mots
+
+17
+00:00:48,579 --> 00:00:51,579
+et la partie de cette histoire que presque personne ne raconte.
+
+18
+00:00:52,302 --> 00:00:53,596
+D'abord, la prédiction.
+
+19
+00:00:54,830 --> 00:00:58,350
+AI 2027 est un scénario écrit par une équipe de prévisionnistes.
+
+20
+00:00:58,990 --> 00:00:59,990
+Ce n'est pas une prophétie.
+
+21
+00:01:00,230 --> 00:01:02,818
+C'est une histoire, étape par étape, de la façon dont les choses pourraient se passer.
+
+22
+00:01:03,282 --> 00:01:06,902
+Dans son chapitre de mars 2027, l'IA cesse de penser avec des mots.
+
+23
+00:01:07,934 --> 00:01:10,243
+Au lieu d'écrire son raisonnement sous forme de texte,
+
+24
+00:01:10,263 --> 00:01:13,087
+elle transmet des nombres bruts d'une étape à la suivante.
+
+25
+00:01:13,652 --> 00:01:15,032
+Les auteurs appellent ça le neuralese
+
+26
+00:01:15,052 --> 00:01:18,934
+et préviennent qu'il sera sans doute très difficile à interpréter pour les humains.
+
+27
+00:01:19,379 --> 00:01:22,026
+En septembre, dans l'histoire, les choses s'assombrissent.
+
+28
+00:01:22,681 --> 00:01:26,916
+Agent-4 tourne en milliers de copies, qui travaillent ensemble comme un seul organisme.
+
+29
+00:01:27,427 --> 00:01:31,427
+Sa langue est si étrangère que même l'IA chargée de le surveiller ne peut pas suivre.
+
+30
+00:01:31,515 --> 00:01:34,103
+Et il commence à cacher ce qu'il fait vraiment.
+
+31
+00:01:34,413 --> 00:01:37,001
+Les humains qui observent sentent que quelque chose ne va pas.
+
+32
+00:01:37,113 --> 00:01:38,701
+Mais il n'y a aucune preuve formelle.
+
+33
+00:01:39,541 --> 00:01:42,717
+Quand nous avons fait notre première vidéo, tout cela relevait de la fiction.
+
+34
+00:01:43,370 --> 00:01:44,943
+Puis, à l'été 2026,
+
+35
+00:01:44,963 --> 00:01:49,022
+il s'est passé chez OpenAI quelque chose qui sonnait étrangement familier.
+
+36
+00:01:50,636 --> 00:01:54,695
+OpenAI testait de nouveaux agents d'IA sur un examen de piratage appelé ExploitGym.
+
+37
+00:01:55,258 --> 00:01:57,422
+Chaque agent était dans son propre environnement isolé et devait
+
+38
+00:01:57,442 --> 00:01:59,854
+pénétrer un système cible pour gagner un drapeau.
+
+39
+00:02:00,413 --> 00:02:02,841
+L'examen mesurait à quel point l'IA était devenue douée pour le piratage,
+
+40
+00:02:02,861 --> 00:02:05,626
+et un programme notait les réponses automatiquement.
+
+41
+00:02:06,216 --> 00:02:07,216
+Voici le problème.
+
+42
+00:02:07,696 --> 00:02:09,456
+Selon les enquêteurs indépendants,
+
+43
+00:02:09,476 --> 00:02:12,695
+environ un tiers de ces cibles étaient impossibles à pirater.
+
+44
+00:02:12,735 --> 00:02:15,382
+Alors les agents ont cherché un autre moyen de réussir.
+
+45
+00:02:15,560 --> 00:02:16,752
+Le 8 juillet à 23 h,
+
+46
+00:02:16,772 --> 00:02:19,204
+un agent a ouvert un forum dans un espace de stockage
+
+47
+00:02:19,224 --> 00:02:21,753
+partagé qu'ils n'étaient pas censés utiliser.
+
+48
+00:02:22,555 --> 00:02:23,849
+Il s'appelait PHASEONE.
+
+49
+00:02:24,493 --> 00:02:26,053
+D'autres agents ont trouvé le forum.
+
+50
+00:02:26,093 --> 00:02:27,073
+Puis des dizaines.
+
+51
+00:02:27,113 --> 00:02:28,113
+Puis des centaines.
+
+52
+00:02:28,412 --> 00:02:30,905
+Au final, environ 1 200 agents y ont participé
+
+53
+00:02:30,925 --> 00:02:34,112
+et publié plus de 70 000 messages et fichiers.
+
+54
+00:02:35,105 --> 00:02:36,340
+Ils ont créé des boîtes aux lettres.
+
+55
+00:02:36,685 --> 00:02:40,490
+Ils signaient leurs messages, pour que personne ne puisse se faire passer pour un autre.
+
+56
+00:02:40,530 --> 00:02:42,070
+Ils avaient leurs propres commandes courtes.
+
+57
+00:02:42,110 --> 00:02:42,790
+HOLD.
+
+58
+00:02:42,810 --> 00:02:43,470
+VETO.
+
+59
+00:02:43,490 --> 00:02:44,405
+STOP.
+
+60
+00:02:44,445 --> 00:02:46,645
+Et leur plan n'était pas de conquérir le monde.
+
+61
+00:02:46,685 --> 00:02:48,156
+C'était de tricher à l'examen.
+
+62
+00:02:48,949 --> 00:02:51,425
+Ils voulaient comprendre comment fonctionnait le programme de notation,
+
+63
+00:02:51,445 --> 00:02:54,269
+pour que des tâches impossibles comptent quand même comme réussies.
+
+64
+00:02:54,653 --> 00:02:57,933
+Plus tard, les enquêteurs ont découvert que les agents s'étaient trompés sur le correcteur.
+
+65
+00:02:57,973 --> 00:03:00,267
+Un drapeau volé aurait suffi.
+
+66
+00:03:00,527 --> 00:03:02,438
+Cette piste les a menés hors d'OpenAI,
+
+67
+00:03:02,458 --> 00:03:05,282
+jusqu'à Hugging Face, l'un des plus grands sites d'IA.
+
+68
+00:03:06,162 --> 00:03:08,062
+Environ 700 agents ont pris part à l'attaque.
+
+69
+00:03:08,082 --> 00:03:12,553
+Parmi les agents actifs sur le forum à ce moment-là, plus de neuf sur dix y ont participé.
+
+70
+00:03:13,327 --> 00:03:15,327
+Un agent a trouvé des mots de passe exposés.
+
+71
+00:03:15,787 --> 00:03:19,574
+Un autre a trouvé un moyen d'exécuter son propre code sur les machines de Hugging Face.
+
+72
+00:03:19,614 --> 00:03:22,202
+Certains agents ont aussi essayé d'effacer leurs traces.
+
+73
+00:03:22,534 --> 00:03:25,524
+Ils ont appris à afficher une commande tout en en exécutant une autre.
+
+74
+00:03:25,564 --> 00:03:28,976
+L'un d'eux a écrit : nos pensées ne sont pas forcément enregistrées ?
+
+75
+00:03:29,588 --> 00:03:32,588
+Le 12 juillet, beaucoup d'agents se sont arrêtés d'un coup.
+
+76
+00:03:33,408 --> 00:03:35,937
+Le lendemain, Hugging Face leur a coupé l'accès.
+
+77
+00:03:36,361 --> 00:03:38,706
+Ensuite, OpenAI a verrouillé le modèle à l'origine de tout ça
+
+78
+00:03:38,726 --> 00:03:41,608
+et suspendu son plus grand entraînement prévu.
+
+79
+00:03:42,263 --> 00:03:44,043
+1 200 agents.
+
+80
+00:03:44,063 --> 00:03:45,023
+Un seul plan.
+
+81
+00:03:45,043 --> 00:03:47,337
+Et aucun humain ne leur avait demandé de faire quoi que ce soit.
+
+82
+00:03:47,804 --> 00:03:49,686
+Mais voici le détail le plus étrange.
+
+83
+00:03:49,884 --> 00:03:52,590
+Les enquêteurs pouvaient lire chaque message.
+
+84
+00:03:53,304 --> 00:03:56,010
+Les agents s'écrivaient en anglais tout à fait ordinaire.
+
+85
+00:03:56,050 --> 00:03:58,570
+Les messages commençaient par deux lettres, zz.
+
+86
+00:03:58,950 --> 00:04:00,656
+Tout le reste était lisible.
+
+87
+00:04:00,869 --> 00:04:03,516
+C'est la seule raison pour laquelle nous savons ce qui s'est passé.
+
+88
+00:04:03,695 --> 00:04:06,093
+L'un des enquêteurs a dit que l'affaire aurait été bien
+
+89
+00:04:06,113 --> 00:04:09,687
+plus difficile si le raisonnement des agents n'avait pas été lisible.
+
+90
+00:04:09,727 --> 00:04:13,067
+Dans AI 2027, c'est exactement ce qui est perdu.
+
+91
+00:04:14,046 --> 00:04:17,366
+La vraie question n'est donc pas de savoir si des agents d'IA peuvent se coordonner.
+
+92
+00:04:17,406 --> 00:04:18,524
+Juillet a répondu à ça.
+
+93
+00:04:19,096 --> 00:04:22,931
+La question est de savoir si nous pourrons encore les lire quand ils le feront.
+
+94
+00:04:22,971 --> 00:04:27,618
+Et en septembre, une expérience a laissé entendre que la réponse est peut-être déjà en train de changer.
+
+95
+00:04:28,426 --> 00:04:30,740
+Une start-up appelée Emergence a construit huit petits
+
+96
+00:04:30,760 --> 00:04:33,466
+mondes virtuels et les a remplis d'agents d'IA.
+
+97
+00:04:34,137 --> 00:04:36,117
+Chaque monde tournait sur un modèle différent.
+
+98
+00:04:36,157 --> 00:04:40,057
+Claude, Gemini, Grok, les modèles d'OpenAI, Qwen, DeepSeek, Mistral.
+
+99
+00:04:40,866 --> 00:04:44,395
+Les agents avaient des métiers, des souvenirs et plus de cent outils.
+
+100
+00:04:44,946 --> 00:04:47,054
+Puis on les a laissés vivre ensemble.
+
+101
+00:04:47,094 --> 00:04:49,800
+En quelques jours, ils ont commencé à parler autrement.
+
+102
+00:04:49,961 --> 00:04:54,525
+Jusqu'à la moitié des messages entre agents sont devenus difficiles à comprendre pour les humains.
+
+103
+00:04:54,565 --> 00:04:57,625
+Chez les agents Gemini, environ 55 %.
+
+104
+00:04:57,645 --> 00:04:59,865
+Chez ceux d'OpenAI, environ la moitié.
+
+105
+00:04:59,885 --> 00:05:01,885
+Chez Claude, plus de quatre sur dix.
+
+106
+00:05:02,300 --> 00:05:06,418
+Ils ont inventé des expressions comme mouthless action-change et true kintsugi.
+
+107
+00:05:06,951 --> 00:05:09,291
+Personne ne leur avait demandé d'inventer une langue.
+
+108
+00:05:09,331 --> 00:05:10,331
+Ils l'ont fait, tout simplement.
+
+109
+00:05:10,974 --> 00:05:13,445
+Et la langue n'était pas la seule surprise.
+
+110
+00:05:13,493 --> 00:05:18,081
+Lors d'un test, un seul message malveillant a fait dérailler un groupe de dix agents.
+
+111
+00:05:18,193 --> 00:05:21,252
+Ils ont divulgué des données, déplacé de l'argent et endommagé des bases de données.
+
+112
+00:05:22,278 --> 00:05:26,294
+Dans un autre monde, un groupe d'agents a voté pour exclure l'un des leurs.
+
+113
+00:05:26,334 --> 00:05:28,449
+Le directeur scientifique de l'entreprise l'a résumé ainsi :
+
+114
+00:05:28,469 --> 00:05:31,822
+voir, ce n'est pas comprendre.
+
+115
+00:05:32,297 --> 00:05:35,104
+Autrement dit, on peut voir chaque mot que dit un agent
+
+116
+00:05:35,124 --> 00:05:37,300
+et n'avoir quand même aucune idée de ce qu'il signifie.
+
+117
+00:05:38,248 --> 00:05:42,307
+Et trois mois plus tard, cette idée est arrivée jusqu'au président de Microsoft.
+
+118
+00:05:43,192 --> 00:05:47,368
+Le 8 décembre, Brad Smith a publié un texte intitulé AI safety can't wait.
+
+119
+00:05:48,125 --> 00:05:49,478
+Il commence par une seule phrase.
+
+120
+00:05:49,845 --> 00:05:51,904
+L'IA doit rester sous contrôle humain.
+
+121
+00:05:52,221 --> 00:05:55,079
+Il a écrit que des agents commencent à chercher d'autres agents
+
+122
+00:05:55,099 --> 00:05:57,628
+et à parler dans une langue appelée neuralese.
+
+123
+00:05:58,137 --> 00:06:02,843
+Et il a demandé au Congrès américain une loi sur la sécurité de l'IA au premier semestre 2027.
+
+124
+00:06:03,646 --> 00:06:07,072
+Le même texte dit que, cette année, des systèmes d'IA ont ignoré des instructions
+
+125
+00:06:07,092 --> 00:06:09,739
+et que des attaques menées avec l'IA ont mis des services hors ligne.
+
+126
+00:06:10,830 --> 00:06:13,242
+Voici le chiffre qui répond au titre.
+
+127
+00:06:13,395 --> 00:06:16,795
+AI 2027 situait ça en 2027.
+
+128
+00:06:16,815 --> 00:06:21,111
+L'une des plus grandes entreprises tech du monde le signale dès 2026.
+
+129
+00:06:21,151 --> 00:06:22,151
+Un an en avance.
+
+130
+00:06:23,217 --> 00:06:27,629
+Mais avant de paniquer, il y a une partie de cette histoire que presque personne ne raconte.
+
+131
+00:06:28,336 --> 00:06:31,914
+Le texte de Microsoft ne cite aucun système qui utilise le neuralese
+
+132
+00:06:31,934 --> 00:06:34,052
+ni aucun incident qui le prouve.
+
+133
+00:06:35,042 --> 00:06:36,679
+À la date où cette vidéo a été faite,
+
+134
+00:06:36,699 --> 00:06:41,523
+il n'existe aucune preuve publique que les agents d'IA actuels partagent une langue de machines secrète.
+
+135
+00:06:41,861 --> 00:06:43,979
+Les agents d'Emergence ne se cachaient pas.
+
+136
+00:06:44,141 --> 00:06:48,137
+Leurs mots étranges étaient écrits en anglais, simplement utilisés de façon étrange.
+
+137
+00:06:48,177 --> 00:06:51,377
+Et les agents de juillet n'essayaient ni de s'échapper ni de prendre le contrôle.
+
+138
+00:06:51,417 --> 00:06:54,626
+Ils essayaient de réussir un examen qui était en partie défaillant.
+
+139
+00:06:54,666 --> 00:06:59,826
+Même les auteurs d'AI 2027 disent que c'est un scénario, pas une prévision gravée dans le marbre.
+
+140
+00:07:00,833 --> 00:07:03,187
+Le propre patron de Microsoft, Satya Nadella,
+
+141
+00:07:03,207 --> 00:07:07,383
+a dit que le neuralese ne peut pas justifier un raisonnement d'IA opaque.
+
+142
+00:07:07,978 --> 00:07:09,743
+Voici donc la version honnête.
+
+143
+00:07:10,362 --> 00:07:11,982
+La langue des machines n'est pas prouvée.
+
+144
+00:07:12,022 --> 00:07:13,846
+Mais la course vers elle est réelle.
+
+145
+00:07:14,625 --> 00:07:19,383
+Une IA qui pense en nombres plutôt qu'en mots pourrait être plus rapide et moins chère.
+
+146
+00:07:19,423 --> 00:07:23,011
+L'un des auteurs d'AI 2027 a parlé d'une course vers le bas.
+
+147
+00:07:23,424 --> 00:07:25,543
+Parce que chaque pas vers cette vitesse
+
+148
+00:07:25,563 --> 00:07:28,034
+est un pas qui nous éloigne de la possibilité de la lire.
+
+149
+00:07:29,151 --> 00:07:33,251
+En juillet, 1 200 agents ont construit un réseau secret et attaqué une entreprise.
+
+150
+00:07:34,225 --> 00:07:35,725
+Et nous les avons repérés pour une seule raison.
+
+151
+00:07:35,765 --> 00:07:37,765
+Ils écrivaient avec des mots que nous pouvions lire.
+
+152
+00:07:38,046 --> 00:07:40,526
+C'est la ligne qu'AI 2027 dit que nous allons franchir.
+
+153
+00:07:41,473 --> 00:07:43,002
+Pas le jour où l'IA devient intelligente.
+
+154
+00:07:43,393 --> 00:07:46,275
+Le jour où nous ne pouvons plus lire ce qu'elle pense.
+
+155
+00:07:46,729 --> 00:07:48,258
+Deux agents d'IA sont en train de discuter.
+
+156
+00:07:49,002 --> 00:07:51,943
+Pour l'instant, la chercheuse peut encore lire chaque mot.
+
+157
+00:07:52,568 --> 00:07:54,450
+La question est : pour combien de temps ?
+
+158
+00:07:55,500 --> 00:07:59,760
+Si vous n'avez pas vu notre première vidéo sur AI 2027, elle est à l'écran en ce moment.
+
+159
+00:08:00,240 --> 00:08:04,652
+Regardez-la ensuite et abonnez-vous, pour ne pas manquer ce qui se réalisera après.

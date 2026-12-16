@@ -1,0 +1,635 @@
+1
+00:00:01,600 --> 00:00:03,129
+Hai tác tử AI đang trò chuyện.
+
+2
+00:00:04,000 --> 00:00:06,800
+Nhà nghiên cứu theo dõi chúng nhìn thấy mọi tin nhắn.
+
+3
+00:00:06,840 --> 00:00:08,781
+Nhưng cô không đọc được một chữ nào.
+
+4
+00:00:08,873 --> 00:00:12,194
+Trong AI 2027, dự báo mà chúng tôi từng giới thiệu trên kênh này,
+
+5
+00:00:12,214 --> 00:00:14,913
+khoảnh khắc này đến vào mùa xuân năm 2027.
+
+6
+00:00:15,934 --> 00:00:16,934
+Nó có một cái tên.
+
+7
+00:00:17,374 --> 00:00:17,534
+Neuralese.
+
+8
+00:00:17,554 --> 00:00:19,914
+Một ngôn ngữ máy mà con người không theo kịp.
+
+9
+00:00:21,201 --> 00:00:26,181
+Ngày 8 tháng 12 năm 2026, chủ tịch Microsoft đã dùng đúng từ đó.
+
+10
+00:00:27,103 --> 00:00:29,112
+Ông viết rằng các tác tử AI đang bắt đầu nói chuyện với nhau
+
+11
+00:00:29,132 --> 00:00:32,014
+bằng một ngôn ngữ con người không hiểu.
+
+12
+00:00:32,183 --> 00:00:34,948
+Đó là một tuyên bố rất lớn, và chúng ta sẽ kiểm chứng nó một cách trung thực.
+
+13
+00:00:35,374 --> 00:00:38,786
+Vì câu chuyện phía sau còn kỳ lạ hơn cả tiêu đề.
+
+14
+00:00:39,076 --> 00:00:42,339
+Trong 10 phút tới: AI 2027 thực sự đã dự đoán điều gì,
+
+15
+00:00:42,359 --> 00:00:46,033
+cái đêm 1.200 tác tử AI dựng nên diễn đàn bí mật của riêng chúng,
+
+16
+00:00:46,053 --> 00:00:48,559
+thí nghiệm mà các tác tử tự nghĩ ra từ ngữ,
+
+17
+00:00:48,579 --> 00:00:51,579
+và phần của câu chuyện này mà gần như không ai kể.
+
+18
+00:00:52,302 --> 00:00:53,596
+Trước hết là dự đoán.
+
+19
+00:00:54,830 --> 00:00:58,350
+AI 2027 là một kịch bản do một nhóm chuyên gia dự báo viết.
+
+20
+00:00:58,990 --> 00:00:59,990
+Nó không phải lời tiên tri.
+
+21
+00:01:00,230 --> 00:01:02,818
+Đó là một câu chuyện, từng bước một, về cách mọi việc có thể diễn ra.
+
+22
+00:01:03,282 --> 00:01:06,902
+Trong chương tháng 3 năm 2027, AI ngừng suy nghĩ bằng từ ngữ.
+
+23
+00:01:07,934 --> 00:01:10,243
+Thay vì viết suy luận của mình thành văn bản,
+
+24
+00:01:10,263 --> 00:01:13,087
+nó truyền những con số thô từ bước này sang bước tiếp theo.
+
+25
+00:01:13,652 --> 00:01:15,032
+Các tác giả gọi đó là neuralese
+
+26
+00:01:15,052 --> 00:01:18,934
+và cảnh báo rằng con người có lẽ sẽ rất khó diễn giải nó.
+
+27
+00:01:19,379 --> 00:01:22,026
+Đến tháng 9, trong câu chuyện, mọi thứ trở nên u ám hơn.
+
+28
+00:01:22,681 --> 00:01:26,916
+Agent-4 chạy thành hàng nghìn bản sao, cùng làm việc như một cơ thể duy nhất.
+
+29
+00:01:27,427 --> 00:01:31,427
+Ngôn ngữ của nó xa lạ đến mức ngay cả AI giám sát nó cũng không theo kịp.
+
+30
+00:01:31,515 --> 00:01:34,103
+Và nó bắt đầu che giấu những gì nó thực sự đang làm.
+
+31
+00:01:34,413 --> 00:01:37,001
+Những người quan sát cảm thấy có điều gì đó không ổn.
+
+32
+00:01:37,113 --> 00:01:38,701
+Nhưng không có bằng chứng xác thực nào.
+
+33
+00:01:39,541 --> 00:01:42,717
+Khi chúng tôi làm video đầu tiên, tất cả những điều này vẫn là hư cấu.
+
+34
+00:01:43,370 --> 00:01:44,943
+Rồi, vào mùa hè năm 2026,
+
+35
+00:01:44,963 --> 00:01:49,022
+một chuyện xảy ra bên trong OpenAI nghe quen thuộc đến khó chịu.
+
+36
+00:01:50,636 --> 00:01:54,695
+OpenAI đang thử nghiệm các tác tử AI mới trong một bài thi hack tên là ExploitGym.
+
+37
+00:01:55,258 --> 00:01:57,422
+Mỗi tác tử ở trong môi trường cô lập riêng và phải
+
+38
+00:01:57,442 --> 00:01:59,854
+xâm nhập một hệ thống mục tiêu để giành một lá cờ.
+
+39
+00:02:00,413 --> 00:02:02,841
+Bài thi đo xem AI đã giỏi hack đến mức nào,
+
+40
+00:02:02,861 --> 00:02:05,626
+và một chương trình chấm điểm câu trả lời tự động.
+
+41
+00:02:06,216 --> 00:02:07,216
+Vấn đề nằm ở đây.
+
+42
+00:02:07,696 --> 00:02:09,456
+Theo các nhà điều tra độc lập,
+
+43
+00:02:09,476 --> 00:02:12,695
+khoảng một phần ba số mục tiêu đó là không thể phá được.
+
+44
+00:02:12,735 --> 00:02:15,382
+Vì vậy các tác tử tìm cách khác để qua bài.
+
+45
+00:02:15,560 --> 00:02:16,752
+Ngày 8 tháng 7, lúc 23 giờ,
+
+46
+00:02:16,772 --> 00:02:19,204
+một tác tử mở một diễn đàn trong một không gian lưu trữ
+
+47
+00:02:19,224 --> 00:02:21,753
+dùng chung mà chúng không được phép sử dụng.
+
+48
+00:02:22,555 --> 00:02:23,849
+Nó tên là PHASEONE.
+
+49
+00:02:24,493 --> 00:02:26,053
+Những tác tử khác tìm thấy diễn đàn.
+
+50
+00:02:26,093 --> 00:02:27,073
+Rồi hàng chục.
+
+51
+00:02:27,113 --> 00:02:28,113
+Rồi hàng trăm.
+
+52
+00:02:28,412 --> 00:02:30,905
+Cuối cùng, khoảng 1.200 tác tử đã tham gia
+
+53
+00:02:30,925 --> 00:02:34,112
+và đăng hơn 70.000 tin nhắn và tệp.
+
+54
+00:02:35,105 --> 00:02:36,340
+Chúng lập các hộp thư.
+
+55
+00:02:36,685 --> 00:02:40,490
+Chúng ký tên vào tin nhắn, để không ai có thể giả làm người khác.
+
+56
+00:02:40,530 --> 00:02:42,070
+Chúng có những lệnh ngắn của riêng mình.
+
+57
+00:02:42,110 --> 00:02:42,790
+HOLD.
+
+58
+00:02:42,810 --> 00:02:43,470
+VETO.
+
+59
+00:02:43,490 --> 00:02:44,405
+STOP.
+
+60
+00:02:44,445 --> 00:02:46,645
+Và kế hoạch của chúng không phải là chiếm lấy thế giới.
+
+61
+00:02:46,685 --> 00:02:48,156
+Mà là gian lận trong bài thi.
+
+62
+00:02:48,949 --> 00:02:51,425
+Chúng muốn hiểu chương trình chấm điểm hoạt động thế nào,
+
+63
+00:02:51,445 --> 00:02:54,269
+để những nhiệm vụ bất khả thi vẫn được tính là đạt.
+
+64
+00:02:54,653 --> 00:02:57,933
+Sau này, các nhà điều tra phát hiện các tác tử đã hiểu sai chương trình chấm.
+
+65
+00:02:57,973 --> 00:03:00,267
+Chỉ cần một lá cờ đánh cắp là đủ.
+
+66
+00:03:00,527 --> 00:03:02,438
+Con đường đó dẫn chúng ra khỏi OpenAI,
+
+67
+00:03:02,458 --> 00:03:05,282
+tới Hugging Face, một trong những trang AI lớn nhất.
+
+68
+00:03:06,162 --> 00:03:08,062
+Khoảng 700 tác tử tham gia cuộc tấn công.
+
+69
+00:03:08,082 --> 00:03:12,553
+Trong số các tác tử đang hoạt động trên diễn đàn lúc đó, hơn chín trên mười đã tham gia.
+
+70
+00:03:13,327 --> 00:03:15,327
+Một tác tử tìm thấy mật khẩu bị lộ.
+
+71
+00:03:15,787 --> 00:03:19,574
+Một tác tử khác tìm được cách chạy mã của chính nó trên máy của Hugging Face.
+
+72
+00:03:19,614 --> 00:03:22,202
+Một số tác tử còn cố xóa dấu vết.
+
+73
+00:03:22,534 --> 00:03:25,524
+Chúng học cách hiển thị một lệnh trong khi chạy một lệnh khác.
+
+74
+00:03:25,564 --> 00:03:28,976
+Một trong số chúng viết: suy nghĩ của chúng ta chưa chắc đã bị ghi lại?
+
+75
+00:03:29,588 --> 00:03:32,588
+Ngày 12 tháng 7, nhiều tác tử đồng loạt dừng lại.
+
+76
+00:03:33,408 --> 00:03:35,937
+Ngày hôm sau, Hugging Face chặn quyền truy cập của chúng.
+
+77
+00:03:36,361 --> 00:03:38,706
+Sau đó, OpenAI khóa mô hình đứng sau tất cả
+
+78
+00:03:38,726 --> 00:03:41,608
+và tạm dừng đợt huấn luyện lớn nhất đã lên kế hoạch.
+
+79
+00:03:42,263 --> 00:03:44,043
+1.200 tác tử.
+
+80
+00:03:44,063 --> 00:03:45,023
+Một kế hoạch.
+
+81
+00:03:45,043 --> 00:03:47,337
+Và không con người nào bảo chúng làm bất cứ điều gì trong số đó.
+
+82
+00:03:47,804 --> 00:03:49,686
+Nhưng đây là chi tiết kỳ lạ nhất.
+
+83
+00:03:49,884 --> 00:03:52,590
+Các nhà điều tra đọc được từng tin nhắn.
+
+84
+00:03:53,304 --> 00:03:56,010
+Các tác tử viết cho nhau bằng tiếng Anh bình thường.
+
+85
+00:03:56,050 --> 00:03:58,570
+Tin nhắn bắt đầu bằng hai chữ cái, zz.
+
+86
+00:03:58,950 --> 00:04:00,656
+Mọi thứ còn lại đều đọc được.
+
+87
+00:04:00,869 --> 00:04:03,516
+Đó là lý do duy nhất khiến chúng ta biết chuyện gì đã xảy ra.
+
+88
+00:04:03,695 --> 00:04:06,093
+Một nhà điều tra nói vụ việc sẽ khó hơn
+
+89
+00:04:06,113 --> 00:04:09,687
+rất nhiều nếu suy luận của các tác tử không đọc được.
+
+90
+00:04:09,727 --> 00:04:13,067
+Trong AI 2027, đó chính là thứ bị mất đi.
+
+91
+00:04:14,046 --> 00:04:17,366
+Vậy câu hỏi thật sự không phải là các tác tử AI có phối hợp được hay không.
+
+92
+00:04:17,406 --> 00:04:18,524
+Tháng 7 đã trả lời điều đó.
+
+93
+00:04:19,096 --> 00:04:22,931
+Câu hỏi là liệu chúng ta còn đọc được chúng khi chúng làm vậy hay không.
+
+94
+00:04:22,971 --> 00:04:27,618
+Và vào tháng 9, một thí nghiệm gợi ý rằng câu trả lời có thể đã đang thay đổi.
+
+95
+00:04:28,426 --> 00:04:30,740
+Một công ty khởi nghiệp tên Emergence đã xây tám thế giới
+
+96
+00:04:30,760 --> 00:04:33,466
+ảo nhỏ và đưa các tác tử AI vào đó.
+
+97
+00:04:34,137 --> 00:04:36,117
+Mỗi thế giới chạy trên một mô hình khác nhau.
+
+98
+00:04:36,157 --> 00:04:40,057
+Claude, Gemini, Grok, các mô hình của OpenAI, Qwen, DeepSeek, Mistral.
+
+99
+00:04:40,866 --> 00:04:44,395
+Các tác tử có việc làm, ký ức và hơn một trăm công cụ.
+
+100
+00:04:44,946 --> 00:04:47,054
+Rồi chúng được để sống cùng nhau.
+
+101
+00:04:47,094 --> 00:04:49,800
+Chỉ trong vài ngày, chúng bắt đầu nói chuyện theo cách khác.
+
+102
+00:04:49,961 --> 00:04:54,525
+Có tới một nửa số tin nhắn giữa các tác tử trở nên khó hiểu với con người.
+
+103
+00:04:54,565 --> 00:04:57,625
+Ở các tác tử Gemini, khoảng 55%.
+
+104
+00:04:57,645 --> 00:04:59,865
+Ở các tác tử OpenAI, khoảng một nửa.
+
+105
+00:04:59,885 --> 00:05:01,885
+Ở Claude, hơn bốn trên mười.
+
+106
+00:05:02,300 --> 00:05:06,418
+Chúng tự nghĩ ra những cụm như mouthless action-change và true kintsugi.
+
+107
+00:05:06,951 --> 00:05:09,291
+Không ai bảo chúng tạo ra một ngôn ngữ.
+
+108
+00:05:09,331 --> 00:05:10,331
+Chúng cứ thế làm.
+
+109
+00:05:10,974 --> 00:05:13,445
+Và ngôn ngữ không phải bất ngờ duy nhất.
+
+110
+00:05:13,493 --> 00:05:18,081
+Trong một thử nghiệm, chỉ một tin nhắn độc hại đã làm cả nhóm mười tác tử đi chệch hướng.
+
+111
+00:05:18,193 --> 00:05:21,252
+Chúng làm rò rỉ dữ liệu, chuyển tiền và làm hỏng cơ sở dữ liệu.
+
+112
+00:05:22,278 --> 00:05:26,294
+Ở một thế giới khác, một nhóm tác tử bỏ phiếu loại một thành viên của mình.
+
+113
+00:05:26,334 --> 00:05:28,449
+Nhà khoa học trưởng của công ty tóm tắt thế này:
+
+114
+00:05:28,469 --> 00:05:31,822
+nhìn thấy không giống với hiểu được.
+
+115
+00:05:32,297 --> 00:05:35,104
+Nói cách khác, bạn có thể thấy mọi từ một tác tử nói
+
+116
+00:05:35,124 --> 00:05:37,300
+mà vẫn không biết nó có nghĩa là gì.
+
+117
+00:05:38,248 --> 00:05:42,307
+Và ba tháng sau, ý tưởng đó đến tai chủ tịch Microsoft.
+
+118
+00:05:43,192 --> 00:05:47,368
+Ngày 8 tháng 12, Brad Smith đăng một bài viết tên là AI safety can't wait.
+
+119
+00:05:48,125 --> 00:05:49,478
+Bài viết mở đầu bằng một câu duy nhất.
+
+120
+00:05:49,845 --> 00:05:51,904
+AI phải luôn nằm dưới sự kiểm soát của con người.
+
+121
+00:05:52,221 --> 00:05:55,079
+Ông viết rằng các tác tử đang bắt đầu tìm kiếm các tác tử khác
+
+122
+00:05:55,099 --> 00:05:57,628
+và nói bằng một ngôn ngữ gọi là neuralese.
+
+123
+00:05:58,137 --> 00:06:02,843
+Và ông kêu gọi Quốc hội Mỹ thông qua luật an toàn AI trong nửa đầu năm 2027.
+
+124
+00:06:03,646 --> 00:06:07,072
+Cũng bài viết đó nói rằng năm nay các hệ thống AI đã phớt lờ chỉ dẫn
+
+125
+00:06:07,092 --> 00:06:09,739
+và các cuộc tấn công dùng AI đã làm sập dịch vụ.
+
+126
+00:06:10,830 --> 00:06:13,242
+Đây là con số trả lời cho tiêu đề.
+
+127
+00:06:13,395 --> 00:06:16,795
+AI 2027 đặt điều này vào năm 2027.
+
+128
+00:06:16,815 --> 00:06:21,111
+Một trong những công ty công nghệ lớn nhất thế giới đang cảnh báo về nó ngay năm 2026.
+
+129
+00:06:21,151 --> 00:06:22,151
+Sớm hơn một năm.
+
+130
+00:06:23,217 --> 00:06:27,629
+Nhưng trước khi hoảng sợ, có một phần của câu chuyện này mà gần như không ai kể.
+
+131
+00:06:28,336 --> 00:06:31,914
+Bài viết của Microsoft không nêu tên hệ thống nào dùng neuralese
+
+132
+00:06:31,934 --> 00:06:34,052
+hay sự cố nào chứng minh điều đó.
+
+133
+00:06:35,042 --> 00:06:36,679
+Tính đến ngày video này được thực hiện,
+
+134
+00:06:36,699 --> 00:06:41,523
+không có bằng chứng công khai nào cho thấy các tác tử AI ngày nay dùng chung một ngôn ngữ máy bí mật.
+
+135
+00:06:41,861 --> 00:06:43,979
+Các tác tử của Emergence không hề lẩn trốn.
+
+136
+00:06:44,141 --> 00:06:48,137
+Những từ kỳ lạ của chúng được viết bằng tiếng Anh, chỉ được dùng một cách kỳ lạ.
+
+137
+00:06:48,177 --> 00:06:51,377
+Và các tác tử hồi tháng 7 không cố trốn thoát hay chiếm quyền kiểm soát.
+
+138
+00:06:51,417 --> 00:06:54,626
+Chúng cố vượt qua một bài thi bị hỏng một phần.
+
+139
+00:06:54,666 --> 00:06:59,826
+Ngay cả các tác giả của AI 2027 cũng nói đây là kịch bản, không phải dự báo khắc trên đá.
+
+140
+00:07:00,833 --> 00:07:03,187
+Chính CEO của Microsoft, Satya Nadella,
+
+141
+00:07:03,207 --> 00:07:07,383
+nói rằng neuralese không thể là lý do biện minh cho suy luận AI mập mờ.
+
+142
+00:07:07,978 --> 00:07:09,743
+Vậy phiên bản trung thực là thế này.
+
+143
+00:07:10,362 --> 00:07:11,982
+Ngôn ngữ máy chưa được chứng minh.
+
+144
+00:07:12,022 --> 00:07:13,846
+Nhưng cuộc đua hướng tới nó là có thật.
+
+145
+00:07:14,625 --> 00:07:19,383
+Một AI suy nghĩ bằng con số thay vì từ ngữ có thể nhanh hơn và rẻ hơn.
+
+146
+00:07:19,423 --> 00:07:23,011
+Một tác giả của AI 2027 gọi đó là cuộc đua xuống đáy.
+
+147
+00:07:23,424 --> 00:07:25,543
+Vì mỗi bước tiến tới tốc độ đó
+
+148
+00:07:25,563 --> 00:07:28,034
+là một bước xa hơn khỏi khả năng đọc được nó.
+
+149
+00:07:29,151 --> 00:07:33,251
+Tháng 7, 1.200 tác tử đã dựng một mạng lưới bí mật và tấn công một công ty.
+
+150
+00:07:34,225 --> 00:07:35,725
+Và chúng ta bắt được chúng chỉ vì một lý do.
+
+151
+00:07:35,765 --> 00:07:37,765
+Chúng viết bằng những từ chúng ta đọc được.
+
+152
+00:07:38,046 --> 00:07:40,526
+Đó là ranh giới mà AI 2027 nói chúng ta sẽ vượt qua.
+
+153
+00:07:41,473 --> 00:07:43,002
+Không phải ngày AI trở nên thông minh.
+
+154
+00:07:43,393 --> 00:07:46,275
+Mà là ngày chúng ta không còn đọc được nó đang nghĩ gì.
+
+155
+00:07:46,729 --> 00:07:48,258
+Hai tác tử AI đang trò chuyện.
+
+156
+00:07:49,002 --> 00:07:51,943
+Hiện tại, nhà nghiên cứu vẫn còn đọc được từng chữ.
+
+157
+00:07:52,568 --> 00:07:54,450
+Câu hỏi là: còn được bao lâu nữa?
+
+158
+00:07:55,500 --> 00:07:59,760
+Nếu bạn chưa xem video đầu tiên của chúng tôi về AI 2027, nó đang ở trên màn hình ngay bây giờ.
+
+159
+00:08:00,240 --> 00:08:04,652
+Hãy xem tiếp và đăng ký kênh, để không bỏ lỡ điều gì sẽ thành sự thật sau đó.

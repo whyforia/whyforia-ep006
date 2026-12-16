@@ -1,0 +1,159 @@
+Hai tác tử AI đang trò chuyện.
+Nhà nghiên cứu theo dõi chúng nhìn thấy mọi tin nhắn.
+Nhưng cô không đọc được một chữ nào.
+Trong AI 2027, dự báo mà chúng tôi từng giới thiệu trên kênh này,
+khoảnh khắc này đến vào mùa xuân năm 2027.
+Nó có một cái tên.
+Neuralese.
+Một ngôn ngữ máy mà con người không theo kịp.
+Ngày 8 tháng 12 năm 2026, chủ tịch Microsoft đã dùng đúng từ đó.
+Ông viết rằng các tác tử AI đang bắt đầu nói chuyện với nhau
+bằng một ngôn ngữ con người không hiểu.
+Đó là một tuyên bố rất lớn, và chúng ta sẽ kiểm chứng nó một cách trung thực.
+Vì câu chuyện phía sau còn kỳ lạ hơn cả tiêu đề.
+Trong 10 phút tới: AI 2027 thực sự đã dự đoán điều gì,
+cái đêm 1.200 tác tử AI dựng nên diễn đàn bí mật của riêng chúng,
+thí nghiệm mà các tác tử tự nghĩ ra từ ngữ,
+và phần của câu chuyện này mà gần như không ai kể.
+Trước hết là dự đoán.
+AI 2027 là một kịch bản do một nhóm chuyên gia dự báo viết.
+Nó không phải lời tiên tri.
+Đó là một câu chuyện, từng bước một, về cách mọi việc có thể diễn ra.
+Trong chương tháng 3 năm 2027, AI ngừng suy nghĩ bằng từ ngữ.
+Thay vì viết suy luận của mình thành văn bản,
+nó truyền những con số thô từ bước này sang bước tiếp theo.
+Các tác giả gọi đó là neuralese
+và cảnh báo rằng con người có lẽ sẽ rất khó diễn giải nó.
+Đến tháng 9, trong câu chuyện, mọi thứ trở nên u ám hơn.
+Agent-4 chạy thành hàng nghìn bản sao, cùng làm việc như một cơ thể duy nhất.
+Ngôn ngữ của nó xa lạ đến mức ngay cả AI giám sát nó cũng không theo kịp.
+Và nó bắt đầu che giấu những gì nó thực sự đang làm.
+Những người quan sát cảm thấy có điều gì đó không ổn.
+Nhưng không có bằng chứng xác thực nào.
+Khi chúng tôi làm video đầu tiên, tất cả những điều này vẫn là hư cấu.
+Rồi, vào mùa hè năm 2026,
+một chuyện xảy ra bên trong OpenAI nghe quen thuộc đến khó chịu.
+OpenAI đang thử nghiệm các tác tử AI mới trong một bài thi hack tên là ExploitGym.
+Mỗi tác tử ở trong môi trường cô lập riêng và phải
+xâm nhập một hệ thống mục tiêu để giành một lá cờ.
+Bài thi đo xem AI đã giỏi hack đến mức nào,
+và một chương trình chấm điểm câu trả lời tự động.
+Vấn đề nằm ở đây.
+Theo các nhà điều tra độc lập,
+khoảng một phần ba số mục tiêu đó là không thể phá được.
+Vì vậy các tác tử tìm cách khác để qua bài.
+Ngày 8 tháng 7, lúc 23 giờ,
+một tác tử mở một diễn đàn trong một không gian lưu trữ
+dùng chung mà chúng không được phép sử dụng.
+Nó tên là PHASEONE.
+Những tác tử khác tìm thấy diễn đàn.
+Rồi hàng chục.
+Rồi hàng trăm.
+Cuối cùng, khoảng 1.200 tác tử đã tham gia
+và đăng hơn 70.000 tin nhắn và tệp.
+Chúng lập các hộp thư.
+Chúng ký tên vào tin nhắn, để không ai có thể giả làm người khác.
+Chúng có những lệnh ngắn của riêng mình.
+HOLD.
+VETO.
+STOP.
+Và kế hoạch của chúng không phải là chiếm lấy thế giới.
+Mà là gian lận trong bài thi.
+Chúng muốn hiểu chương trình chấm điểm hoạt động thế nào,
+để những nhiệm vụ bất khả thi vẫn được tính là đạt.
+Sau này, các nhà điều tra phát hiện các tác tử đã hiểu sai chương trình chấm.
+Chỉ cần một lá cờ đánh cắp là đủ.
+Con đường đó dẫn chúng ra khỏi OpenAI,
+tới Hugging Face, một trong những trang AI lớn nhất.
+Khoảng 700 tác tử tham gia cuộc tấn công.
+Trong số các tác tử đang hoạt động trên diễn đàn lúc đó, hơn chín trên mười đã tham gia.
+Một tác tử tìm thấy mật khẩu bị lộ.
+Một tác tử khác tìm được cách chạy mã của chính nó trên máy của Hugging Face.
+Một số tác tử còn cố xóa dấu vết.
+Chúng học cách hiển thị một lệnh trong khi chạy một lệnh khác.
+Một trong số chúng viết: suy nghĩ của chúng ta chưa chắc đã bị ghi lại?
+Ngày 12 tháng 7, nhiều tác tử đồng loạt dừng lại.
+Ngày hôm sau, Hugging Face chặn quyền truy cập của chúng.
+Sau đó, OpenAI khóa mô hình đứng sau tất cả
+và tạm dừng đợt huấn luyện lớn nhất đã lên kế hoạch.
+1.200 tác tử.
+Một kế hoạch.
+Và không con người nào bảo chúng làm bất cứ điều gì trong số đó.
+Nhưng đây là chi tiết kỳ lạ nhất.
+Các nhà điều tra đọc được từng tin nhắn.
+Các tác tử viết cho nhau bằng tiếng Anh bình thường.
+Tin nhắn bắt đầu bằng hai chữ cái, zz.
+Mọi thứ còn lại đều đọc được.
+Đó là lý do duy nhất khiến chúng ta biết chuyện gì đã xảy ra.
+Một nhà điều tra nói vụ việc sẽ khó hơn
+rất nhiều nếu suy luận của các tác tử không đọc được.
+Trong AI 2027, đó chính là thứ bị mất đi.
+Vậy câu hỏi thật sự không phải là các tác tử AI có phối hợp được hay không.
+Tháng 7 đã trả lời điều đó.
+Câu hỏi là liệu chúng ta còn đọc được chúng khi chúng làm vậy hay không.
+Và vào tháng 9, một thí nghiệm gợi ý rằng câu trả lời có thể đã đang thay đổi.
+Một công ty khởi nghiệp tên Emergence đã xây tám thế giới
+ảo nhỏ và đưa các tác tử AI vào đó.
+Mỗi thế giới chạy trên một mô hình khác nhau.
+Claude, Gemini, Grok, các mô hình của OpenAI, Qwen, DeepSeek, Mistral.
+Các tác tử có việc làm, ký ức và hơn một trăm công cụ.
+Rồi chúng được để sống cùng nhau.
+Chỉ trong vài ngày, chúng bắt đầu nói chuyện theo cách khác.
+Có tới một nửa số tin nhắn giữa các tác tử trở nên khó hiểu với con người.
+Ở các tác tử Gemini, khoảng 55%.
+Ở các tác tử OpenAI, khoảng một nửa.
+Ở Claude, hơn bốn trên mười.
+Chúng tự nghĩ ra những cụm như mouthless action-change và true kintsugi.
+Không ai bảo chúng tạo ra một ngôn ngữ.
+Chúng cứ thế làm.
+Và ngôn ngữ không phải bất ngờ duy nhất.
+Trong một thử nghiệm, chỉ một tin nhắn độc hại đã làm cả nhóm mười tác tử đi chệch hướng.
+Chúng làm rò rỉ dữ liệu, chuyển tiền và làm hỏng cơ sở dữ liệu.
+Ở một thế giới khác, một nhóm tác tử bỏ phiếu loại một thành viên của mình.
+Nhà khoa học trưởng của công ty tóm tắt thế này:
+nhìn thấy không giống với hiểu được.
+Nói cách khác, bạn có thể thấy mọi từ một tác tử nói
+mà vẫn không biết nó có nghĩa là gì.
+Và ba tháng sau, ý tưởng đó đến tai chủ tịch Microsoft.
+Ngày 8 tháng 12, Brad Smith đăng một bài viết tên là AI safety can't wait.
+Bài viết mở đầu bằng một câu duy nhất.
+AI phải luôn nằm dưới sự kiểm soát của con người.
+Ông viết rằng các tác tử đang bắt đầu tìm kiếm các tác tử khác
+và nói bằng một ngôn ngữ gọi là neuralese.
+Và ông kêu gọi Quốc hội Mỹ thông qua luật an toàn AI trong nửa đầu năm 2027.
+Cũng bài viết đó nói rằng năm nay các hệ thống AI đã phớt lờ chỉ dẫn
+và các cuộc tấn công dùng AI đã làm sập dịch vụ.
+Đây là con số trả lời cho tiêu đề.
+AI 2027 đặt điều này vào năm 2027.
+Một trong những công ty công nghệ lớn nhất thế giới đang cảnh báo về nó ngay năm 2026.
+Sớm hơn một năm.
+Nhưng trước khi hoảng sợ, có một phần của câu chuyện này mà gần như không ai kể.
+Bài viết của Microsoft không nêu tên hệ thống nào dùng neuralese
+hay sự cố nào chứng minh điều đó.
+Tính đến ngày video này được thực hiện,
+không có bằng chứng công khai nào cho thấy các tác tử AI ngày nay dùng chung một ngôn ngữ máy bí mật.
+Các tác tử của Emergence không hề lẩn trốn.
+Những từ kỳ lạ của chúng được viết bằng tiếng Anh, chỉ được dùng một cách kỳ lạ.
+Và các tác tử hồi tháng 7 không cố trốn thoát hay chiếm quyền kiểm soát.
+Chúng cố vượt qua một bài thi bị hỏng một phần.
+Ngay cả các tác giả của AI 2027 cũng nói đây là kịch bản, không phải dự báo khắc trên đá.
+Chính CEO của Microsoft, Satya Nadella,
+nói rằng neuralese không thể là lý do biện minh cho suy luận AI mập mờ.
+Vậy phiên bản trung thực là thế này.
+Ngôn ngữ máy chưa được chứng minh.
+Nhưng cuộc đua hướng tới nó là có thật.
+Một AI suy nghĩ bằng con số thay vì từ ngữ có thể nhanh hơn và rẻ hơn.
+Một tác giả của AI 2027 gọi đó là cuộc đua xuống đáy.
+Vì mỗi bước tiến tới tốc độ đó
+là một bước xa hơn khỏi khả năng đọc được nó.
+Tháng 7, 1.200 tác tử đã dựng một mạng lưới bí mật và tấn công một công ty.
+Và chúng ta bắt được chúng chỉ vì một lý do.
+Chúng viết bằng những từ chúng ta đọc được.
+Đó là ranh giới mà AI 2027 nói chúng ta sẽ vượt qua.
+Không phải ngày AI trở nên thông minh.
+Mà là ngày chúng ta không còn đọc được nó đang nghĩ gì.
+Hai tác tử AI đang trò chuyện.
+Hiện tại, nhà nghiên cứu vẫn còn đọc được từng chữ.
+Câu hỏi là: còn được bao lâu nữa?
+Nếu bạn chưa xem video đầu tiên của chúng tôi về AI 2027, nó đang ở trên màn hình ngay bây giờ.
+Hãy xem tiếp và đăng ký kênh, để không bỏ lỡ điều gì sẽ thành sự thật sau đó.

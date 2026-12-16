@@ -36,7 +36,7 @@ for i, line in enumerate(en):
 if cur:
     groups.append(cur)
 
-NAMES = ["Dan", "Maya", "Pew", "Gallup"]
+NAMES = ["OpenAI", "Microsoft", "Hugging Face", "Emergence", "Gemini", "Claude", "Nadella"]
 TIME_MAP = {}
 NON_LATIN = {"ru", "ja", "ko", "hi", "ar", "zh-Hans", "uk", "th"}
 

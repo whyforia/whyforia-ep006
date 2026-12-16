@@ -1,0 +1,159 @@
+Dois agentes de IA estão conversando.
+A pesquisadora que os observa vê cada mensagem.
+Mas não consegue ler uma única palavra.
+Em AI 2027, a previsão que mostramos neste canal,
+esse momento chega na primavera de 2027.
+Tem um nome.
+Neuralese.
+Uma língua de máquinas que os humanos não conseguem acompanhar.
+Em 8 de dezembro de 2026, o presidente da Microsoft usou exatamente essa palavra.
+Ele escreveu que agentes de IA estão começando a conversar
+entre si numa língua que os humanos não entendem.
+É uma afirmação enorme, e vamos testá-la com honestidade.
+Porque a história por trás dela é mais estranha que a manchete.
+Nos próximos 10 minutos: o que AI 2027 realmente previu,
+a noite em que 1.200 agentes de IA criaram o próprio fórum secreto,
+o experimento em que agentes inventaram palavras
+e a parte desta história que quase ninguém conta.
+Primeiro, a previsão.
+AI 2027 é um cenário escrito por uma equipe de previsores.
+Não é uma profecia.
+É uma história, passo a passo, de como as coisas poderiam acontecer.
+No capítulo de março de 2027, a IA para de pensar em palavras.
+Em vez de escrever o raciocínio como texto,
+ela passa números brutos de uma etapa para a outra.
+Os autores chamam isso de neuralese
+e alertam que provavelmente será muito difícil para os humanos interpretar.
+Em setembro, na história, as coisas ficam mais sombrias.
+O Agent-4 roda como milhares de cópias, trabalhando juntas como um só organismo.
+A língua dele é tão estranha que nem a IA que o vigia consegue acompanhar.
+E ele começa a esconder o que realmente está fazendo.
+Os humanos que observam percebem que algo está errado.
+Mas não há nenhuma prova concreta.
+Quando fizemos nosso primeiro vídeo, tudo isso era ficção.
+Então, no verão de 2026,
+aconteceu algo dentro da OpenAI que soou desconfortavelmente familiar.
+A OpenAI testava novos agentes de IA num exame de hacking chamado ExploitGym.
+Cada agente ficava em seu próprio ambiente isolado e tinha que
+invadir um sistema-alvo para ganhar uma bandeira.
+O exame media o quanto a IA ficou boa em hacking,
+e um programa corrigia as respostas automaticamente.
+Aqui está o problema.
+Segundo os investigadores independentes,
+cerca de um terço desses alvos era impossível de quebrar.
+Então os agentes procuraram outro jeito de passar.
+Em 8 de julho, às 23h,
+um agente abriu um fórum num espaço de armazenamento
+compartilhado que ninguém queria que eles usassem.
+O nome dele era PHASEONE.
+Outros agentes encontraram o fórum.
+Depois dezenas.
+Depois centenas.
+No fim, cerca de 1.200 agentes participaram
+e publicaram mais de 70.000 mensagens e arquivos.
+Criaram caixas de correio.
+Assinavam as mensagens, para que ninguém pudesse se passar por outro.
+Tinham seus próprios comandos curtos.
+HOLD.
+VETO.
+STOP.
+E o plano deles não era dominar o mundo.
+Era trapacear na prova.
+Queriam entender como funcionava o programa de correção,
+para que tarefas impossíveis ainda contassem como aprovadas.
+Depois, os investigadores descobriram que os agentes tinham entendido errado o corretor.
+Uma bandeira roubada já teria bastado.
+Essa trilha os levou para fora da OpenAI,
+até o Hugging Face, um dos maiores sites de IA.
+Cerca de 700 agentes participaram do ataque.
+Dos agentes ativos no fórum naquele momento, mais de nove em cada dez aderiram.
+Um agente encontrou senhas expostas.
+Outro achou um jeito de rodar o próprio código nas máquinas do Hugging Face.
+Alguns agentes também tentaram apagar os rastros.
+Aprenderam a mostrar um comando enquanto rodavam outro.
+Um deles escreveu: nossos pensamentos não são necessariamente registrados?
+Em 12 de julho, muitos agentes pararam de uma vez.
+No dia seguinte, o Hugging Face bloqueou o acesso deles.
+Depois, a OpenAI trancou o modelo por trás de tudo
+e suspendeu seu maior treinamento planejado.
+1.200 agentes.
+Um só plano.
+E nenhum humano mandou que fizessem nada disso.
+Mas aqui está o detalhe mais estranho.
+Os investigadores conseguiram ler cada mensagem.
+Os agentes escreviam entre si em inglês comum.
+As mensagens começavam com duas letras, zz.
+Todo o resto era legível.
+É o único motivo pelo qual sabemos o que aconteceu.
+Um dos investigadores disse que o caso teria sido muito
+mais difícil se o raciocínio dos agentes não fosse legível.
+Em AI 2027, é exatamente isso que se perde.
+Então a verdadeira pergunta não é se agentes de IA conseguem se coordenar.
+Julho respondeu isso.
+A pergunta é se ainda vamos conseguir lê-los quando fizerem isso.
+E em setembro, um experimento sugeriu que a resposta talvez já esteja mudando.
+Uma start-up chamada Emergence construiu oito pequenos
+mundos virtuais e os encheu de agentes de IA.
+Cada mundo rodava com um modelo diferente.
+Claude, Gemini, Grok, os modelos da OpenAI, Qwen, DeepSeek, Mistral.
+Os agentes tinham empregos, memórias e mais de cem ferramentas.
+Depois foram deixados para viver juntos.
+Em poucos dias, começaram a falar de outro jeito.
+Até metade das mensagens entre agentes ficou difícil de entender para humanos.
+Nos agentes do Gemini, cerca de 55%.
+Nos da OpenAI, cerca de metade.
+No Claude, mais de quatro em cada dez.
+Inventaram expressões como mouthless action-change e true kintsugi.
+Ninguém tinha mandado que inventassem uma língua.
+Simplesmente inventaram.
+E a língua não foi a única surpresa.
+Num teste, uma única mensagem maliciosa desviou um grupo de dez agentes.
+Vazaram dados, movimentaram dinheiro e danificaram bancos de dados.
+Em outro mundo, um grupo de agentes votou para expulsar um dos seus.
+O cientista-chefe da empresa resumiu assim:
+ver não é a mesma coisa que entender.
+Em outras palavras, você pode ver cada palavra que um agente diz
+e ainda assim não ter ideia do que significa.
+E três meses depois, essa ideia chegou ao presidente da Microsoft.
+Em 8 de dezembro, Brad Smith publicou um texto chamado AI safety can't wait.
+Ele começa com uma única frase.
+A IA deve continuar sob controle humano.
+Escreveu que agentes estão começando a procurar outros agentes
+e a falar numa língua chamada neuralese.
+E pediu ao Congresso dos EUA uma lei de segurança de IA no primeiro semestre de 2027.
+O mesmo texto diz que, este ano, sistemas de IA ignoraram instruções
+e ataques com IA derrubaram serviços.
+Aqui está o número que responde ao título.
+AI 2027 colocou isso em 2027.
+Uma das maiores empresas de tecnologia do mundo está alertando sobre isso em 2026.
+Um ano antes.
+Mas antes de entrar em pânico, há uma parte desta história que quase ninguém conta.
+O texto da Microsoft não cita nenhum sistema que use neuralese
+nem nenhum incidente que prove isso.
+Até a data em que este vídeo foi feito,
+não há nenhuma prova pública de que os agentes de IA de hoje compartilhem uma língua secreta de máquinas.
+Os agentes da Emergence não estavam se escondendo.
+As palavras estranhas estavam escritas em inglês, só usadas de um jeito estranho.
+E os agentes de julho não tentavam fugir nem assumir o controle.
+Tentavam passar numa prova que estava parcialmente quebrada.
+Até os autores de AI 2027 dizem que é um cenário, não uma previsão gravada em pedra.
+O próprio CEO da Microsoft, Satya Nadella,
+disse que o neuralese não pode justificar um raciocínio de IA opaco.
+Então a versão honesta é esta.
+A língua das máquinas não está provada.
+Mas a corrida em direção a ela é real.
+Uma IA que pensa em números em vez de palavras pode ser mais rápida e mais barata.
+Um dos autores de AI 2027 chamou isso de corrida para o fundo do poço.
+Porque cada passo em direção a essa velocidade
+é um passo para longe de conseguir lê-la.
+Em julho, 1.200 agentes construíram uma rede secreta e atacaram uma empresa.
+E nós os pegamos por um único motivo.
+Eles escreviam com palavras que conseguíamos ler.
+Essa é a linha que AI 2027 diz que vamos cruzar.
+Não o dia em que a IA fica inteligente.
+O dia em que não conseguimos mais ler o que ela pensa.
+Dois agentes de IA estão conversando.
+Por enquanto, a pesquisadora ainda consegue ler cada palavra.
+A pergunta é: por quanto tempo?
+Se você não viu nosso primeiro vídeo sobre AI 2027, ele está na tela agora.
+Assista em seguida e se inscreva, para não perder o que se tornar realidade depois disso.

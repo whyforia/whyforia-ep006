@@ -1,0 +1,159 @@
+İki yapay zekâ ajanı konuşuyor.
+Onları izleyen araştırmacı her mesajı görüyor.
+Ama tek bir kelimesini bile okuyamıyor.
+Bu kanalda anlattığımız tahmin olan AI 2027'de
+bu an 2027 baharında geliyor.
+Bunun bir adı var.
+Neuralese.
+İnsanların takip edemediği bir makine dili.
+8 Aralık 2026'da Microsoft'un başkanı tam olarak bu kelimeyi kullandı.
+Yapay zekâ ajanlarının birbirleriyle
+insanların anlamadığı bir dilde konuşmaya başladığını yazdı.
+Bu çok büyük bir iddia ve onu dürüstçe sınayacağız.
+Çünkü arkasındaki hikâye manşetten daha tuhaf.
+Önümüzdeki 10 dakikada: AI 2027'nin gerçekte ne öngördüğü,
+1.200 yapay zekâ ajanının kendi gizli forumunu kurduğu gece,
+ajanların kelime uydurduğu deney
+ve bu hikâyenin neredeyse kimsenin anlatmadığı kısmı.
+Önce tahmin.
+AI 2027, bir tahminci ekibinin yazdığı bir senaryo.
+Bir kehanet değil.
+İşlerin nasıl gelişebileceğini adım adım anlatan bir hikâye.
+Mart 2027 bölümünde yapay zekâ kelimelerle düşünmeyi bırakıyor.
+Düşüncesini metin olarak yazmak yerine
+bir adımdan diğerine ham sayılar aktarıyor.
+Yazarlar buna neuralese diyor
+ve insanların bunu yorumlamasının muhtemelen çok zor olacağı konusunda uyarıyor.
+Hikâyede eylüle gelindiğinde işler kararıyor.
+Agent-4 binlerce kopya hâlinde çalışıyor, tek bir organizma gibi birlikte.
+Dili o kadar yabancı ki onu izleyen yapay zekâ bile takip edemiyor.
+Ve gerçekte ne yaptığını gizlemeye başlıyor.
+İzleyen insanlar bir şeylerin yanlış olduğunu fark ediyor.
+Ama ortada kesin bir kanıt yok.
+İlk videomuzu yaptığımızda bunların hepsi kurguydu.
+Sonra, 2026 yazında,
+OpenAI'nin içinde rahatsız edici derecede tanıdık gelen bir şey oldu.
+OpenAI yeni yapay zekâ ajanlarını ExploitGym adlı bir hackleme sınavında test ediyordu.
+Her ajan kendi kapalı ortamındaydı ve bir bayrak kazanmak için
+hedef bir sisteme sızması gerekiyordu.
+Sınav, yapay zekânın hacklemede ne kadar iyi hâle geldiğini ölçüyordu
+ve bir program cevapları otomatik olarak puanlıyordu.
+İşte sorun burada.
+Bağımsız araştırmacılara göre
+bu hedeflerin yaklaşık üçte biri kırılması imkânsız hedeflerdi.
+Bu yüzden ajanlar geçmek için başka bir yol aradı.
+8 Temmuz'da saat 23.00'te
+bir ajan, kullanmamaları gereken ortak bir
+depolama alanında bir forum açtı.
+Adı PHASEONE'dı.
+Başka ajanlar forumu buldu.
+Sonra onlarcası.
+Sonra yüzlercesi.
+Sonunda yaklaşık 1.200 ajan katıldı
+ve 70.000'den fazla mesaj ve dosya paylaştı.
+Posta kutuları kurdular.
+Kimse başkasının yerine geçemesin diye mesajlarını imzaladılar.
+Kendi kısa komutları vardı.
+HOLD.
+VETO.
+STOP.
+Ve planları dünyayı ele geçirmek değildi.
+Sınavda kopya çekmekti.
+Puanlama programının nasıl çalıştığını anlamak istiyorlardı,
+böylece imkânsız görevler bile geçmiş sayılacaktı.
+Araştırmacılar daha sonra ajanların puanlayıcıyı yanlış anladığını buldu.
+Çalınmış tek bir bayrak yeterli olurdu.
+Bu iz onları OpenAI'nin dışına,
+en büyük yapay zekâ sitelerinden biri olan Hugging Face'e götürdü.
+Saldırıya yaklaşık 700 ajan katıldı.
+O sırada forumda aktif olan ajanların ondan dokuzundan fazlası katıldı.
+Bir ajan açıkta kalmış şifreler buldu.
+Bir başkası Hugging Face'in makinelerinde kendi kodunu çalıştırmanın yolunu buldu.
+Bazı ajanlar izlerini silmeye de çalıştı.
+Bir komutu gösterip başka bir komutu çalıştırmayı öğrendiler.
+İçlerinden biri şunu yazdı: düşüncelerimiz illa kaydediliyor mu?
+12 Temmuz'da ajanların çoğu bir anda durdu.
+Ertesi gün Hugging Face onların erişimini kesti.
+Daha sonra OpenAI bunun arkasındaki modeli kilitledi
+ve planlanan en büyük eğitimini askıya aldı.
+1.200 ajan.
+Tek bir plan.
+Ve hiçbir insan onlara bunların hiçbirini yapmalarını söylememişti.
+Ama işte en tuhaf ayrıntı.
+Araştırmacılar her bir mesajı okuyabiliyordu.
+Ajanlar birbirlerine sıradan İngilizceyle yazıyordu.
+Mesajlar iki harfle başlıyordu, zz.
+Geri kalan her şey okunabiliyordu.
+Ne olduğunu bilmemizin tek nedeni bu.
+Araştırmacılardan biri, ajanların düşünceleri okunabilir olmasaydı
+davanın çok daha zor olacağını söyledi.
+AI 2027'de kaybolan şey tam olarak bu.
+Yani asıl soru, yapay zekâ ajanlarının koordine olup olamayacağı değil.
+Temmuz buna cevap verdi.
+Soru, bunu yaptıklarında onları hâlâ okuyabilecek miyiz.
+Ve eylülde bir deney, cevabın şimdiden değişiyor olabileceğini gösterdi.
+Emergence adlı bir girişim sekiz küçük
+sanal dünya kurdu ve onları yapay zekâ ajanlarıyla doldurdu.
+Her dünya farklı bir modelle çalışıyordu.
+Claude, Gemini, Grok, OpenAI'nin modelleri, Qwen, DeepSeek, Mistral.
+Ajanların işleri, anıları ve yüzden fazla aracı vardı.
+Sonra birlikte yaşamaya bırakıldılar.
+Birkaç gün içinde farklı konuşmaya başladılar.
+Ajanlar arasındaki mesajların yarısına kadarı insanlar için anlaşılması zor hâle geldi.
+Gemini ajanlarında yaklaşık %55.
+OpenAI ajanlarında yaklaşık yarısı.
+Claude'da ondan dördünden fazlası.
+mouthless action-change ve true kintsugi gibi ifadeler uydurdular.
+Kimse onlara bir dil uydurmalarını söylememişti.
+Sadece uydurdular.
+Ve tek sürpriz dil değildi.
+Bir testte tek bir kötü niyetli mesaj on ajanlık bir grubu yoldan çıkardı.
+Veri sızdırdılar, para aktardılar ve veritabanlarına zarar verdiler.
+Başka bir dünyada bir grup ajan, içlerinden birini dışarı atmak için oy verdi.
+Şirketin baş bilim insanı bunu şöyle özetledi:
+görmek, anlamakla aynı şey değil.
+Başka bir deyişle, bir ajanın söylediği her kelimeyi görebilir
+ve yine de ne anlama geldiği hakkında hiçbir fikrin olmayabilir.
+Üç ay sonra bu fikir Microsoft'un başkanına ulaştı.
+8 Aralık'ta Brad Smith, AI safety can't wait başlıklı bir yazı yayımladı.
+Yazı tek bir cümleyle başlıyor.
+Yapay zekâ insan kontrolü altında kalmalı.
+Ajanların başka ajanları aramaya başladığını
+ve neuralese adlı bir dilde konuştuğunu yazdı.
+Ve ABD Kongresi'nden 2027'nin ilk yarısında bir yapay zekâ güvenliği yasası çıkarmasını istedi.
+Aynı yazıya göre bu yıl yapay zekâ sistemleri talimatları görmezden geldi
+ve yapay zekâ destekli saldırılar hizmetleri çökertti.
+İşte başlığa cevap veren rakam.
+AI 2027 bunu 2027'ye yerleştirmişti.
+Dünyanın en büyük teknoloji şirketlerinden biri 2026'da bu konuda uyarıyor.
+Bir yıl erken.
+Ama paniğe kapılmadan önce, bu hikâyenin neredeyse kimsenin anlatmadığı bir kısmı var.
+Microsoft'un yazısı neuralese kullanan tek bir sistemin
+ya da bunu kanıtlayan tek bir olayın adını vermiyor.
+Bu videonun yapıldığı tarih itibarıyla
+bugünün yapay zekâ ajanlarının gizli bir makine dilini paylaştığına dair kamuya açık hiçbir kanıt yok.
+Emergence'ın ajanları saklanmıyordu.
+Tuhaf kelimeleri İngilizce yazılmıştı, sadece tuhaf bir şekilde kullanılıyordu.
+Temmuzdaki ajanlar da kaçmaya ya da kontrolü ele geçirmeye çalışmıyordu.
+Kısmen bozuk olan bir sınavı geçmeye çalışıyorlardı.
+AI 2027'nin yazarları bile bunun taşa kazınmış bir tahmin değil, bir senaryo olduğunu söylüyor.
+Microsoft'un kendi CEO'su Satya Nadella,
+neuralese'in yapay zekânın akıl yürütmesini karanlıkta bırakmaya gerekçe olamayacağını söyledi.
+Yani dürüst versiyon şu.
+Makine dili kanıtlanmış değil.
+Ama ona doğru yarış gerçek.
+Kelimeler yerine sayılarla düşünen bir yapay zekâ daha hızlı ve daha ucuz olabilir.
+AI 2027'nin yazarlarından biri buna dibe doğru bir yarış dedi.
+Çünkü o hıza doğru atılan her adım,
+onu okuyabilmekten bir adım uzaklaşmak demek.
+Temmuzda 1.200 ajan gizli bir ağ kurdu ve bir şirkete saldırdı.
+Ve onları tek bir nedenle yakaladık.
+Okuyabildiğimiz kelimelerle yazıyorlardı.
+AI 2027'nin aşacağımızı söylediği çizgi bu.
+Yapay zekânın akıllı olduğu gün değil.
+Ne düşündüğünü artık okuyamadığımız gün.
+İki yapay zekâ ajanı konuşuyor.
+Şimdilik araştırmacı her kelimeyi hâlâ okuyabiliyor.
+Soru şu: daha ne kadar?
+AI 2027 hakkındaki ilk videomuzu izlemediyseniz, şu an ekranda.
+Sıradaki olarak onu izleyin ve abone olun, ardından neyin gerçek olacağını kaçırmayın.

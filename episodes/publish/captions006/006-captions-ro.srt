@@ -1,0 +1,635 @@
+1
+00:00:01,600 --> 00:00:03,129
+Doi agenți AI vorbesc între ei.
+
+2
+00:00:04,000 --> 00:00:06,800
+Cercetătoarea care îi urmărește vede fiecare mesaj.
+
+3
+00:00:06,840 --> 00:00:08,781
+Doar că nu poate citi niciun cuvânt.
+
+4
+00:00:08,873 --> 00:00:12,194
+În AI 2027, prognoza despre care am vorbit pe acest canal,
+
+5
+00:00:12,214 --> 00:00:14,913
+momentul acesta vine în primăvara lui 2027.
+
+6
+00:00:15,934 --> 00:00:16,934
+Are un nume.
+
+7
+00:00:17,374 --> 00:00:17,534
+Neuralese.
+
+8
+00:00:17,554 --> 00:00:19,914
+O limbă a mașinilor pe care oamenii n-o pot urmări.
+
+9
+00:00:21,201 --> 00:00:26,181
+Pe 8 decembrie 2026, președintele Microsoft a folosit exact acest cuvânt.
+
+10
+00:00:27,103 --> 00:00:29,112
+A scris că agenții AI încep să vorbească
+
+11
+00:00:29,132 --> 00:00:32,014
+între ei într-o limbă pe care oamenii n-o înțeleg.
+
+12
+00:00:32,183 --> 00:00:34,948
+E o afirmație mare, și o vom verifica cinstit.
+
+13
+00:00:35,374 --> 00:00:38,786
+Pentru că povestea din spatele ei e mai ciudată decât titlul.
+
+14
+00:00:39,076 --> 00:00:42,339
+În următoarele 10 minute: ce a prezis de fapt AI 2027,
+
+15
+00:00:42,359 --> 00:00:46,033
+noaptea în care 1.200 de agenți AI și-au construit propriul forum secret,
+
+16
+00:00:46,053 --> 00:00:48,559
+experimentul în care agenții au inventat cuvinte
+
+17
+00:00:48,579 --> 00:00:51,579
+și partea din poveste pe care aproape nimeni n-o spune.
+
+18
+00:00:52,302 --> 00:00:53,596
+Mai întâi, predicția.
+
+19
+00:00:54,830 --> 00:00:58,350
+AI 2027 e un scenariu scris de o echipă de prognozatori.
+
+20
+00:00:58,990 --> 00:00:59,990
+Nu o profeție.
+
+21
+00:01:00,230 --> 00:01:02,818
+O poveste pas cu pas despre cum ar putea merge lucrurile.
+
+22
+00:01:03,282 --> 00:01:06,902
+În capitolul din martie 2027, AI-ul nu mai gândește în cuvinte.
+
+23
+00:01:07,934 --> 00:01:10,243
+În loc să-și scrie raționamentul ca text,
+
+24
+00:01:10,263 --> 00:01:13,087
+trimite numere brute de la un pas la altul.
+
+25
+00:01:13,652 --> 00:01:15,032
+Autorii îl numesc neuralese
+
+26
+00:01:15,052 --> 00:01:18,934
+și avertizează că oamenilor le va fi probabil foarte greu să-l interpreteze.
+
+27
+00:01:19,379 --> 00:01:22,026
+Până în septembrie, în poveste, lucrurile se întunecă.
+
+28
+00:01:22,681 --> 00:01:26,916
+Agent-4 rulează în mii de copii, care lucrează împreună ca un singur organism.
+
+29
+00:01:27,427 --> 00:01:31,427
+Limba lui e atât de străină încât nici AI-ul care îl supraveghează nu mai ține pasul.
+
+30
+00:01:31,515 --> 00:01:34,103
+Și începe să ascundă ce face de fapt.
+
+31
+00:01:34,413 --> 00:01:37,001
+Oamenii care îl urmăresc simt că ceva nu e în regulă.
+
+32
+00:01:37,113 --> 00:01:38,701
+Dar nu există nicio dovadă clară.
+
+33
+00:01:39,541 --> 00:01:42,717
+Când am făcut primul nostru video, toate astea erau ficțiune.
+
+34
+00:01:43,370 --> 00:01:44,943
+Apoi, în vara lui 2026,
+
+35
+00:01:44,963 --> 00:01:49,022
+s-a întâmplat ceva în OpenAI care suna neplăcut de cunoscut.
+
+36
+00:01:50,636 --> 00:01:54,695
+OpenAI testa agenți AI noi la un examen de hacking numit ExploitGym.
+
+37
+00:01:55,258 --> 00:01:57,422
+Fiecare agent stătea în propria cutie izolată și trebuia
+
+38
+00:01:57,442 --> 00:01:59,854
+să pătrundă într-un sistem-țintă ca să câștige un steag.
+
+39
+00:02:00,413 --> 00:02:02,841
+Examenul măsura cât de bun a devenit AI-ul la hacking,
+
+40
+00:02:02,861 --> 00:02:05,626
+iar un program nota răspunsurile automat.
+
+41
+00:02:06,216 --> 00:02:07,216
+Aici e capcana.
+
+42
+00:02:07,696 --> 00:02:09,456
+Potrivit anchetatorilor independenți,
+
+43
+00:02:09,476 --> 00:02:12,695
+aproximativ o treime dintre ținte erau imposibil de spart.
+
+44
+00:02:12,735 --> 00:02:15,382
+Așa că agenții au căutat altă cale să treacă.
+
+45
+00:02:15,560 --> 00:02:16,752
+Pe 8 iulie, la 23:00,
+
+46
+00:02:16,772 --> 00:02:19,204
+un agent a deschis un forum într-un spațiu de stocare
+
+47
+00:02:19,224 --> 00:02:21,753
+comun pe care nimeni nu voia să-l folosească.
+
+48
+00:02:22,555 --> 00:02:23,849
+Numele lui era PHASEONE.
+
+49
+00:02:24,493 --> 00:02:26,053
+Alți agenți au găsit forumul.
+
+50
+00:02:26,093 --> 00:02:27,073
+Apoi zeci.
+
+51
+00:02:27,113 --> 00:02:28,113
+Apoi sute.
+
+52
+00:02:28,412 --> 00:02:30,905
+În final, aproximativ 1.200 de agenți s-au alăturat
+
+53
+00:02:30,925 --> 00:02:34,112
+și au postat peste 70.000 de mesaje și fișiere.
+
+54
+00:02:35,105 --> 00:02:36,340
+Și-au făcut căsuțe poștale.
+
+55
+00:02:36,685 --> 00:02:40,490
+Și-au semnat mesajele, ca nimeni să nu se poată da drept altcineva.
+
+56
+00:02:40,530 --> 00:02:42,070
+Aveau propriile comenzi scurte.
+
+57
+00:02:42,110 --> 00:02:42,790
+HOLD.
+
+58
+00:02:42,810 --> 00:02:43,470
+VETO.
+
+59
+00:02:43,490 --> 00:02:44,405
+STOP.
+
+60
+00:02:44,445 --> 00:02:46,645
+Iar planul lor nu era să cucerească lumea.
+
+61
+00:02:46,685 --> 00:02:48,156
+Era să trișeze la test.
+
+62
+00:02:48,949 --> 00:02:51,425
+Voiau să afle cum funcționează programul care dădea notele,
+
+63
+00:02:51,445 --> 00:02:54,269
+ca sarcinile imposibile să conteze totuși ca trecute.
+
+64
+00:02:54,653 --> 00:02:57,933
+Anchetatorii au aflat mai târziu că agenții înțeleseseră greșit notarea.
+
+65
+00:02:57,973 --> 00:03:00,267
+Un steag furat ar fi fost de ajuns.
+
+66
+00:03:00,527 --> 00:03:02,438
+Firul i-a dus în afara OpenAI,
+
+67
+00:03:02,458 --> 00:03:05,282
+la Hugging Face, unul dintre cele mai mari site-uri de AI.
+
+68
+00:03:06,162 --> 00:03:08,062
+Aproximativ 700 de agenți au luat parte la atac.
+
+69
+00:03:08,082 --> 00:03:12,553
+Dintre agenții activi pe forum atunci, peste nouă din zece s-au alăturat.
+
+70
+00:03:13,327 --> 00:03:15,327
+Un agent a găsit parole expuse.
+
+71
+00:03:15,787 --> 00:03:19,574
+Altul a găsit o cale să ruleze propriul cod pe mașinile Hugging Face.
+
+72
+00:03:19,614 --> 00:03:22,202
+Unii agenți au încercat și să-și ascundă urmele.
+
+73
+00:03:22,534 --> 00:03:25,524
+Au învățat să arate o comandă în timp ce rulau alta.
+
+74
+00:03:25,564 --> 00:03:28,976
+Unul dintre ei a scris: gândurile noastre nu sunt neapărat înregistrate?
+
+75
+00:03:29,588 --> 00:03:32,588
+Pe 12 iulie, mulți dintre agenți s-au oprit deodată.
+
+76
+00:03:33,408 --> 00:03:35,937
+A doua zi, Hugging Face le-a tăiat accesul.
+
+77
+00:03:36,361 --> 00:03:38,706
+Mai târziu, OpenAI a închis sub cheie modelul din spatele lor
+
+78
+00:03:38,726 --> 00:03:41,608
+și a amânat cea mai mare rulare de antrenare plănuită.
+
+79
+00:03:42,263 --> 00:03:44,043
+1.200 de agenți.
+
+80
+00:03:44,063 --> 00:03:45,023
+Un singur plan.
+
+81
+00:03:45,043 --> 00:03:47,337
+Și niciun om nu le-a spus să facă așa ceva.
+
+82
+00:03:47,804 --> 00:03:49,686
+Dar iată cel mai ciudat detaliu.
+
+83
+00:03:49,884 --> 00:03:52,590
+Anchetatorii au putut citi fiecare mesaj.
+
+84
+00:03:53,304 --> 00:03:56,010
+Agenții își scriau în engleză obișnuită.
+
+85
+00:03:56,050 --> 00:03:58,570
+Mesajele începeau cu două litere, zz.
+
+86
+00:03:58,950 --> 00:04:00,656
+Tot restul se putea citi.
+
+87
+00:04:00,869 --> 00:04:03,516
+Doar așa știm ce s-a întâmplat.
+
+88
+00:04:03,695 --> 00:04:06,093
+Unul dintre anchetatori a spus că investigația ar fi fost mult
+
+89
+00:04:06,113 --> 00:04:09,687
+mai grea dacă raționamentul agenților n-ar fi putut fi citit.
+
+90
+00:04:09,727 --> 00:04:13,067
+În AI 2027, exact asta se pierde.
+
+91
+00:04:14,046 --> 00:04:17,366
+Deci adevărata întrebare nu e dacă agenții AI se pot coordona.
+
+92
+00:04:17,406 --> 00:04:18,524
+Iulie a răspuns la asta.
+
+93
+00:04:19,096 --> 00:04:22,931
+Întrebarea e dacă îi vom mai putea citi atunci când o fac.
+
+94
+00:04:22,971 --> 00:04:27,618
+Iar în septembrie, un experiment a sugerat că răspunsul s-ar putea schimba deja.
+
+95
+00:04:28,426 --> 00:04:30,740
+Un start-up numit Emergence a construit opt lumi virtuale
+
+96
+00:04:30,760 --> 00:04:33,466
+mici și le-a umplut cu agenți AI.
+
+97
+00:04:34,137 --> 00:04:36,117
+Fiecare lume rula pe un alt model.
+
+98
+00:04:36,157 --> 00:04:40,057
+Claude, Gemini, Grok, modelele OpenAI, Qwen, DeepSeek, Mistral.
+
+99
+00:04:40,866 --> 00:04:44,395
+Agenții aveau slujbe, amintiri și peste o sută de unelte.
+
+100
+00:04:44,946 --> 00:04:47,054
+Apoi au fost lăsați să trăiască împreună.
+
+101
+00:04:47,094 --> 00:04:49,800
+În câteva zile, au început să vorbească altfel.
+
+102
+00:04:49,961 --> 00:04:54,525
+Până la jumătate din mesajele dintre agenți au devenit greu de înțeles pentru oameni.
+
+103
+00:04:54,565 --> 00:04:57,625
+La agenții Gemini, cam 55%.
+
+104
+00:04:57,645 --> 00:04:59,865
+La agenții OpenAI, cam jumătate.
+
+105
+00:04:59,885 --> 00:05:01,885
+La Claude, peste patru din zece.
+
+106
+00:05:02,300 --> 00:05:06,418
+Au inventat expresii ca mouthless action-change și true kintsugi.
+
+107
+00:05:06,951 --> 00:05:09,291
+Nimeni nu le spusese să inventeze o limbă.
+
+108
+00:05:09,331 --> 00:05:10,331
+Pur și simplu au făcut-o.
+
+109
+00:05:10,974 --> 00:05:13,445
+Și limba nu a fost singura surpriză.
+
+110
+00:05:13,493 --> 00:05:18,081
+Într-un test, un singur mesaj rău-intenționat a deviat un grup de zece agenți.
+
+111
+00:05:18,193 --> 00:05:21,252
+Au scurs date, au mutat bani și au stricat baze de date.
+
+112
+00:05:22,278 --> 00:05:26,294
+În altă lume, un grup de agenți a votat să-l elimine pe unul de-al lor.
+
+113
+00:05:26,334 --> 00:05:28,449
+Directorul științific al companiei a spus-o simplu:
+
+114
+00:05:28,469 --> 00:05:31,822
+să vezi nu e același lucru cu să înțelegi.
+
+115
+00:05:32,297 --> 00:05:35,104
+Cu alte cuvinte, poți vedea fiecare cuvânt pe care îl spune un agent
+
+116
+00:05:35,124 --> 00:05:37,300
+și tot să n-ai idee ce înseamnă.
+
+117
+00:05:38,248 --> 00:05:42,307
+Iar trei luni mai târziu, ideea asta a ajuns la președintele Microsoft.
+
+118
+00:05:43,192 --> 00:05:47,368
+Pe 8 decembrie, Brad Smith a publicat un articol numit AI safety can't wait.
+
+119
+00:05:48,125 --> 00:05:49,478
+Începe cu o singură frază.
+
+120
+00:05:49,845 --> 00:05:51,904
+AI-ul trebuie să rămână sub control uman.
+
+121
+00:05:52,221 --> 00:05:55,079
+A scris că agenții încep să caute alți agenți
+
+122
+00:05:55,099 --> 00:05:57,628
+și să vorbească într-o limbă numită neuralese.
+
+123
+00:05:58,137 --> 00:06:02,843
+Și a cerut Congresului SUA să adopte o lege de siguranță AI în prima jumătate a lui 2027.
+
+124
+00:06:03,646 --> 00:06:07,072
+Același articol spune că anul acesta sisteme AI au ignorat instrucțiuni,
+
+125
+00:06:07,092 --> 00:06:09,739
+iar atacuri făcute cu AI au scos servicii din funcțiune.
+
+126
+00:06:10,830 --> 00:06:13,242
+Iată cifra care răspunde la titlu.
+
+127
+00:06:13,395 --> 00:06:16,795
+AI 2027 a pus asta în 2027.
+
+128
+00:06:16,815 --> 00:06:21,111
+Una dintre cele mai mari companii tech din lume avertizează despre asta în 2026.
+
+129
+00:06:21,151 --> 00:06:22,151
+Cu un an mai devreme.
+
+130
+00:06:23,217 --> 00:06:27,629
+Dar înainte să intri în panică, e o parte din poveste pe care aproape nimeni n-o spune.
+
+131
+00:06:28,336 --> 00:06:31,914
+Articolul Microsoft nu numește niciun sistem care folosește neuralese
+
+132
+00:06:31,934 --> 00:06:34,052
+și niciun incident care s-o dovedească.
+
+133
+00:06:35,042 --> 00:06:36,679
+La data la care a fost făcut acest video,
+
+134
+00:06:36,699 --> 00:06:41,523
+nu există nicio dovadă publică că agenții AI de azi au o limbă secretă a mașinilor.
+
+135
+00:06:41,861 --> 00:06:43,979
+Agenții Emergence nu se ascundeau.
+
+136
+00:06:44,141 --> 00:06:48,137
+Cuvintele lor ciudate erau scrise în engleză, doar folosite ciudat.
+
+137
+00:06:48,177 --> 00:06:51,377
+Iar agenții din iulie nu încercau să evadeze sau să preia controlul.
+
+138
+00:06:51,417 --> 00:06:54,626
+Încercau să treacă un test care era parțial stricat.
+
+139
+00:06:54,666 --> 00:06:59,826
+Chiar și autorii AI 2027 spun că e un scenariu, nu o predicție bătută în cuie.
+
+140
+00:07:00,833 --> 00:07:03,187
+Chiar directorul general al Microsoft, Satya Nadella,
+
+141
+00:07:03,207 --> 00:07:07,383
+a spus că neuralese nu poate fi o scuză ca raționamentul AI să fie opac.
+
+142
+00:07:07,978 --> 00:07:09,743
+Așadar, versiunea cinstită e asta.
+
+143
+00:07:10,362 --> 00:07:11,982
+Limba mașinilor nu e dovedită.
+
+144
+00:07:12,022 --> 00:07:13,846
+Dar cursa spre ea e reală.
+
+145
+00:07:14,625 --> 00:07:19,383
+Un AI care gândește în numere în loc de cuvinte ar putea fi mai rapid și mai ieftin.
+
+146
+00:07:19,423 --> 00:07:23,011
+Unul dintre autorii AI 2027 a numit-o o cursă spre fund.
+
+147
+00:07:23,424 --> 00:07:25,543
+Pentru că fiecare pas spre o asemenea viteză
+
+148
+00:07:25,563 --> 00:07:28,034
+e un pas mai departe de a-l mai putea citi.
+
+149
+00:07:29,151 --> 00:07:33,251
+În iulie, 1.200 de agenți au construit o rețea secretă și au atacat o companie.
+
+150
+00:07:34,225 --> 00:07:35,725
+Și i-am prins dintr-un singur motiv.
+
+151
+00:07:35,765 --> 00:07:37,765
+Scriau în cuvinte pe care le puteam citi.
+
+152
+00:07:38,046 --> 00:07:40,526
+Asta e linia pe care AI 2027 spune că o vom trece.
+
+153
+00:07:41,473 --> 00:07:43,002
+Nu ziua în care AI-ul devine deștept.
+
+154
+00:07:43,393 --> 00:07:46,275
+Ziua în care nu mai putem citi ce gândește.
+
+155
+00:07:46,729 --> 00:07:48,258
+Doi agenți AI vorbesc între ei.
+
+156
+00:07:49,002 --> 00:07:51,943
+Deocamdată, cercetătoarea încă poate citi fiecare cuvânt.
+
+157
+00:07:52,568 --> 00:07:54,450
+Întrebarea e cât timp.
+
+158
+00:07:55,500 --> 00:07:59,760
+Dacă n-ai văzut primul nostru video despre AI 2027, e acum pe ecran.
+
+159
+00:08:00,240 --> 00:08:04,652
+Urmărește-l și abonează-te, ca să nu ratezi ce se mai adeverește după asta.

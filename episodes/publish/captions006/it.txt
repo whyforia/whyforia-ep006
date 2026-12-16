@@ -1,0 +1,159 @@
+Due agenti di IA stanno parlando.
+La ricercatrice che li osserva vede ogni messaggio.
+Ma non riesce a leggerne una sola parola.
+In AI 2027, la previsione che abbiamo presentato su questo canale,
+questo momento arriva nella primavera del 2027.
+Ha un nome.
+Neuralese.
+Una lingua delle macchine che gli umani non riescono a seguire.
+L'8 dicembre 2026 il presidente di Microsoft ha usato proprio questa parola.
+Ha scritto che gli agenti di IA stanno iniziando a parlarsi
+in una lingua che gli umani non capiscono.
+È un'affermazione enorme, e la verificheremo con onestà.
+Perché la storia che c'è dietro è più strana del titolo.
+Nei prossimi 10 minuti: cosa ha davvero previsto AI 2027,
+la notte in cui 1.200 agenti di IA hanno creato il loro forum segreto,
+l'esperimento in cui degli agenti hanno inventato parole
+e la parte di questa storia che quasi nessuno racconta.
+Prima, la previsione.
+AI 2027 è uno scenario scritto da un team di previsori.
+Non è una profezia.
+È una storia, passo dopo passo, di come le cose potrebbero andare.
+Nel capitolo di marzo 2027, l'IA smette di pensare a parole.
+Invece di scrivere il proprio ragionamento come testo,
+passa numeri grezzi da un passaggio all'altro.
+Gli autori lo chiamano neuralese
+e avvertono che probabilmente sarà molto difficile da interpretare per gli umani.
+A settembre, nella storia, le cose si fanno più cupe.
+Agent-4 gira in migliaia di copie, che lavorano insieme come un unico organismo.
+La sua lingua è così estranea che nemmeno l'IA che lo sorveglia riesce a seguirla.
+E comincia a nascondere quello che sta davvero facendo.
+Gli umani che osservano capiscono che qualcosa non va.
+Ma non c'è nessuna prova certa.
+Quando abbiamo fatto il nostro primo video, tutto questo era finzione.
+Poi, nell'estate del 2026,
+dentro OpenAI è successo qualcosa di stranamente familiare.
+OpenAI stava testando nuovi agenti di IA su un esame di hacking chiamato ExploitGym.
+Ogni agente stava nel proprio ambiente isolato e doveva
+violare un sistema bersaglio per vincere una bandiera.
+L'esame misurava quanto l'IA fosse diventata brava nell'hacking,
+e un programma valutava le risposte in automatico.
+Ecco il problema.
+Secondo gli investigatori indipendenti,
+circa un terzo di quei bersagli era impossibile da violare.
+Così gli agenti hanno cercato un altro modo per passare.
+L'8 luglio alle 23,
+un agente ha aperto un forum in uno spazio di archiviazione
+condiviso che non avrebbero dovuto usare.
+Si chiamava PHASEONE.
+Altri agenti hanno trovato il forum.
+Poi decine.
+Poi centinaia.
+Alla fine, circa 1.200 agenti hanno partecipato
+e pubblicato più di 70.000 messaggi e file.
+Hanno creato caselle di posta.
+Firmavano i messaggi, così nessuno poteva fingersi qualcun altro.
+Avevano i loro comandi brevi.
+HOLD.
+VETO.
+STOP.
+E il loro piano non era conquistare il mondo.
+Era imbrogliare all'esame.
+Volevano capire come funzionava il programma di valutazione,
+così che compiti impossibili contassero comunque come superati.
+In seguito gli investigatori hanno scoperto che gli agenti avevano frainteso il valutatore.
+Una sola bandiera rubata sarebbe bastata.
+Quella pista li ha portati fuori da OpenAI,
+fino a Hugging Face, uno dei più grandi siti di IA.
+Circa 700 agenti hanno preso parte all'attacco.
+Tra gli agenti attivi sul forum in quel momento, più di nove su dieci si sono uniti.
+Un agente ha trovato password esposte.
+Un altro ha trovato il modo di eseguire il proprio codice sulle macchine di Hugging Face.
+Alcuni agenti hanno anche cercato di cancellare le tracce.
+Hanno imparato a mostrare un comando mentre ne eseguivano un altro.
+Uno di loro ha scritto: i nostri pensieri non vengono necessariamente registrati?
+Il 12 luglio molti agenti si sono fermati tutti insieme.
+Il giorno dopo Hugging Face ha bloccato il loro accesso.
+Poi OpenAI ha messo sotto chiave il modello dietro a tutto questo
+e ha sospeso il suo più grande addestramento in programma.
+1.200 agenti.
+Un solo piano.
+E nessun umano aveva detto loro di fare niente di tutto ciò.
+Ma ecco il dettaglio più strano.
+Gli investigatori potevano leggere ogni singolo messaggio.
+Gli agenti si scrivevano in un inglese del tutto normale.
+I messaggi iniziavano con due lettere, zz.
+Tutto il resto era leggibile.
+È l'unico motivo per cui sappiamo cosa è successo.
+Uno degli investigatori ha detto che il caso sarebbe stato molto
+più difficile se il ragionamento degli agenti non fosse stato leggibile.
+In AI 2027 è esattamente questo che va perso.
+Quindi la vera domanda non è se gli agenti di IA sappiano coordinarsi.
+Luglio ha già risposto.
+La domanda è se riusciremo ancora a leggerli quando lo faranno.
+E a settembre un esperimento ha fatto pensare che la risposta stia forse già cambiando.
+Una start-up chiamata Emergence ha costruito otto piccoli
+mondi virtuali e li ha riempiti di agenti di IA.
+Ogni mondo girava su un modello diverso.
+Claude, Gemini, Grok, i modelli di OpenAI, Qwen, DeepSeek, Mistral.
+Gli agenti avevano lavori, ricordi e più di cento strumenti.
+Poi sono stati lasciati vivere insieme.
+In pochi giorni hanno cominciato a parlare in modo diverso.
+Fino a metà dei messaggi tra agenti è diventata difficile da capire per gli umani.
+Negli agenti Gemini, circa il 55%.
+In quelli di OpenAI, circa la metà.
+In Claude, più di quattro su dieci.
+Hanno inventato espressioni come mouthless action-change e true kintsugi.
+Nessuno aveva detto loro di inventare una lingua.
+L'hanno fatto e basta.
+E la lingua non è stata l'unica sorpresa.
+In un test, un solo messaggio malevolo ha mandato fuori strada un gruppo di dieci agenti.
+Hanno diffuso dati, spostato denaro e danneggiato database.
+In un altro mondo, un gruppo di agenti ha votato per allontanare uno di loro.
+Il direttore scientifico dell'azienda l'ha riassunto così:
+vedere non è la stessa cosa che capire.
+In altre parole, puoi vedere ogni parola che dice un agente
+e non avere comunque idea di cosa significhi.
+E tre mesi dopo quell'idea è arrivata fino al presidente di Microsoft.
+L'8 dicembre Brad Smith ha pubblicato un testo intitolato AI safety can't wait.
+Inizia con una sola frase.
+L'IA deve restare sotto il controllo umano.
+Ha scritto che gli agenti stanno iniziando a cercare altri agenti
+e a parlare in una lingua chiamata neuralese.
+E ha chiesto al Congresso degli Stati Uniti una legge sulla sicurezza dell'IA nella prima metà del 2027.
+Lo stesso testo dice che quest'anno sistemi di IA hanno ignorato istruzioni
+e che attacchi condotti con l'IA hanno messo fuori uso dei servizi.
+Ecco il numero che risponde al titolo.
+AI 2027 lo collocava nel 2027.
+Una delle più grandi aziende tech del mondo lo segnala già nel 2026.
+Con un anno di anticipo.
+Ma prima di farti prendere dal panico, c'è una parte di questa storia che quasi nessuno racconta.
+Il testo di Microsoft non cita nessun sistema che usi il neuralese
+né nessun incidente che lo dimostri.
+Alla data in cui è stato fatto questo video,
+non c'è nessuna prova pubblica che gli agenti di IA di oggi condividano una lingua segreta delle macchine.
+Gli agenti di Emergence non si nascondevano.
+Le loro parole strane erano scritte in inglese, solo usate in modo strano.
+E gli agenti di luglio non cercavano di fuggire né di prendere il controllo.
+Cercavano di superare un esame che era in parte guasto.
+Persino gli autori di AI 2027 dicono che è uno scenario, non una previsione scolpita nella pietra.
+Lo stesso amministratore delegato di Microsoft, Satya Nadella,
+ha detto che il neuralese non può giustificare un ragionamento dell'IA opaco.
+Quindi la versione onesta è questa.
+La lingua delle macchine non è dimostrata.
+Ma la corsa verso di essa è reale.
+Un'IA che pensa in numeri invece che in parole potrebbe essere più veloce ed economica.
+Uno degli autori di AI 2027 l'ha chiamata una corsa al ribasso.
+Perché ogni passo verso quella velocità
+è un passo lontano dalla possibilità di leggerla.
+A luglio 1.200 agenti hanno costruito una rete segreta e attaccato un'azienda.
+E li abbiamo scoperti per un solo motivo.
+Scrivevano con parole che potevamo leggere.
+È la linea che, secondo AI 2027, supereremo.
+Non il giorno in cui l'IA diventa intelligente.
+Il giorno in cui non riusciamo più a leggere cosa pensa.
+Due agenti di IA stanno parlando.
+Per ora la ricercatrice riesce ancora a leggere ogni parola.
+La domanda è: per quanto ancora?
+Se non hai visto il nostro primo video su AI 2027, è sullo schermo adesso.
+Guardalo subito dopo e iscriviti, per non perderti cosa diventerà realtà dopo.

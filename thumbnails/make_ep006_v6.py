@@ -33,17 +33,23 @@ def display(c, x, y, s, year="2027"):
 
 def scene(c, year="2027"):
     burst(c, 1300, 640, hexc("FF2E4D"), hexc("1A0410"), hexc("FFB0B0"))
-    display(c, 1330, 690, 0.88, year)
+    if year:
+        display(c, 1330, 690, 0.88, year)
     bigc(c, NORA, 420, 2700, 3.8, facing=1, action="idle", look=(1, -0.1), mouth="open", brow="up", fear=0.9)
 
 
 SETS = [
-    ("H3_2027_came_early", "2026", [("2027", YEL), ("CAME", WHITE), ("EARLY.", WHITE)]),
+    ("H4_2027_came_early", None, None),
 ]
 if __name__ == "__main__":
     paths = []
     for name, year, parts in SETS:
-        s, c = canvas(); scene(c, year); words(c, parts, 1250, 235, 270, 1260)
+        s, c = canvas(); scene(c, year)
+        if parts:
+            words(c, parts, 1250, 235, 270, 1260)
+        else:   # two lines: the year huge, then the claim
+            words(c, [("2027", YEL)], 1290, 560, 470, 1100)
+            words(c, [("CAME", WHITE), ("EARLY.", WHITE)], 1290, 850, 250, 1100)
         p = os.path.join(OUT, f"ep006_thumb_{name}.png"); s.write_to_png(p); paths.append(p)
     prev = cairo.ImageSurface(cairo.FORMAT_RGB24, 650 + 10 + 330, 380)
     pc = cairo.Context(prev); pc.set_source_rgb(0.06, 0.06, 0.07); pc.paint()

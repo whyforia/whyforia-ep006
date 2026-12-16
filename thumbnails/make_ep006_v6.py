@@ -16,7 +16,7 @@ from make_ep006_v5 import burst
 
 OUT = os.path.join(os.path.dirname(__file__), "v6"); os.makedirs(OUT, exist_ok=True)
 YEL = hexc("FFE03A")
-NORA = Char("scientist", seed=3, skin=hexc("8A5A3C"), body=hexc("5B7FE0"), collar=hexc("C9D8FF"))
+NORA = Char("scientist", seed=3, skin=hexc("9A6644"), body=hexc("2E7BFF"), collar=hexc("DDE8FF"))
 
 
 def display(c, x, y, s, year="2027"):
@@ -32,7 +32,7 @@ def display(c, x, y, s, year="2027"):
 
 
 def scene(c, year="2027"):
-    burst(c, 1300, 640, hexc("FF2E4D"), hexc("1A0410"), hexc("FFB0B0"))
+    burst(c, 1150, 560, hexc("FFB300"), hexc("FF1F6B"), hexc("FFF4A8"))
     if year:
         display(c, 1330, 690, 0.88, year)
     bigc(c, NORA, 420, 2700, 3.8, facing=1, action="idle", look=(1, -0.1), mouth="open", brow="up", fear=0.9)

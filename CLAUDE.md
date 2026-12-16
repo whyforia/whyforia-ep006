@@ -14,3 +14,4 @@ Regulile generale, vocea, uneltele și istoricul: `whyforia/whyforia-core`, `CLA
 | Data | Ce |
 |---|---|
 | 2026-12-16 | Repo pornit (era gol); diagnostic + research de subiect + ce se caută acum; fișa de fapte, prima trecere |
+| 2026-12-16 | 3 schițe de thumbnail (`thumbnails/make_ep006_sketch.py`, personajele din ep. 001 + regulile din 15 dec): A1 „WE CAN'T READ IT.”, A2 „“IT'S HAPPENING.””, B „700 AGENTS. ONE PLAN.”; titluri propuse, de ales de proprietar |

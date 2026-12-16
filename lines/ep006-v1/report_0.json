@@ -1,0 +1,198 @@
+[
+  {
+    "id": "a0",
+    "text": "Two AI agents are talking. The researcher watching them can see every message. She just can't read a word of it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.47,
+        "words_heard": 1.0,
+        "heard": "Two AI agents are talking. The researcher watching them can see every message. She just can't read a word of it.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "a8",
+    "text": "First, the prediction.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 1.4,
+        "words_heard": 1.0,
+        "heard": "First, the prediction.",
+        "gen_s": 2.0
+      }
+    ]
+  },
+  {
+    "id": "b8",
+    "text": "And it starts hiding what it's really doing.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.73,
+        "words_heard": 1.0,
+        "heard": "And it starts hiding what it's really doing.",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "c4",
+    "text": "So the agents looked for another way to pass.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.2,
+        "words_heard": 1.0,
+        "heard": "So the agents looked for another way to pass.",
+        "gen_s": 2.7
+      }
+    ]
+  },
+  {
+    "id": "c13",
+    "text": "They wanted to learn how the scoring program worked, so impossible tasks would still count as passed.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.67,
+        "words_heard": 0.941,
+        "heard": "They wanted to learn how the scoring program worked, so impossible tasks would still count as past.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "c19b",
+    "text": "OpenAI later locked away the model behind it, and put its largest planned training run on hold.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.53,
+        "words_heard": 1.0,
+        "heard": "OpenAI later locked away the model behind it and put its largest planned training run on hold.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "d6",
+    "text": "So the real question isn't whether AI agents can coordinate. July answered that.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.2,
+        "words_heard": 1.0,
+        "heard": "So the real question isn't whether AI agents can coordinate. July answered that.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "e6",
+    "text": "For Gemini agents, it was about fifty-five percent. For OpenAI's agents, about half. For Claude, more than four in ten.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 7.93,
+        "words_heard": 0.762,
+        "heard": "For Gemini agents, it was about 55%.  For OpenAI's agents, about half.  For Claude, more than 4 in 10.",
+        "gen_s": 4.8
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 7.47,
+        "words_heard": 0.762,
+        "heard": "For Gemini agents, it was about 55%.  For OpenAI's agents, about half.  For Claude, more than 4 in 10.",
+        "gen_s": 4.6
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 7.87,
+        "words_heard": 0.762,
+        "heard": "For Gemini agents, it was about 55%. For OpenAI's agents, about half. For Claude, more than 4 in 10.",
+        "gen_s": 4.6
+      }
+    ]
+  },
+  {
+    "id": "e11",
+    "text": "And three months later, that idea reached the president of Microsoft.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "And three months later, that idea reached the president of Microsoft.",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "f7",
+    "text": "A year early.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 1.93,
+        "words_heard": 1.0,
+        "heard": "A year early.",
+        "gen_s": 2.1
+      }
+    ]
+  },
+  {
+    "id": "g7",
+    "text": "So the honest version is this.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.27,
+        "words_heard": 1.0,
+        "heard": "So the honest version is this.",
+        "gen_s": 2.2
+      }
+    ]
+  },
+  {
+    "id": "h4",
+    "text": "Not the day AI gets smart. The day we can no longer read what it's thinking.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.47,
+        "words_heard": 1.0,
+        "heard": "Not the day AI gets smart, the day we can no longer read what it's thinking.",
+        "gen_s": 3.2
+      }
+    ]
+  }
+]

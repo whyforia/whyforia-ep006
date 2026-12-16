@@ -1,0 +1,55 @@
+[
+ {
+  "id": "a2",
+  "text": "It has a name. Neural-ese. A machine language humans can't follow.",
+  "dur": 4.0,
+  "both_missed": [
+   "ese"
+  ],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "it has a name neural ease a machine language humans can't follow",
+   "medium.en": "it has a name neuralease a machine language humans can't follow"
+  },
+  "ok": false
+ },
+ {
+  "id": "c6",
+  "text": "Its name was Phase One.",
+  "dur": 1.93,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.59,
+  "heard": {
+   "large-v3": "its name was phase one",
+   "medium.en": "its name was phase one"
+  },
+  "ok": true
+ },
+ {
+  "id": "d2",
+  "text": "Messages started with two letters, zed zed. Everything else was readable.",
+  "dur": 4.33,
+  "both_missed": [
+   "zed",
+   "zed"
+  ],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 2.54,
+  "heard": {
+   "large-v3": "messages started with two letters zz everything else was readable",
+   "medium.en": "messages started with two letters z z everything else was readable"
+  },
+  "ok": false
+ }
+]

@@ -18,3 +18,4 @@ Regulile generale, vocea, uneltele și istoricul: `whyforia/whyforia-core`, `CLA
 | 2026-12-16 | Repo pornit (era gol); diagnostic + research de subiect + ce se caută acum; fișa de fapte, prima trecere |
 | 2026-12-16 | 3 schițe de thumbnail (`thumbnails/make_ep006_sketch.py`, personajele din ep. 001 + regulile din 15 dec): A1 „WE CAN'T READ IT.”, A2 „“IT'S HAPPENING.””, B „700 AGENTS. ONE PLAN.”; titluri propuse, de ales de proprietar |
 | 2026-12-16 | **Titlul 1 + thumbnail A1 aleși** (proprietarul, 10:50); A2 și B pentru testul A/B |
+| 2026-12-16 | Voce: a2/c6/d2 refăcute (seed 31; ASR ok pe ambele modele: „neural ease”, „phase one”, „z z”). Mix 8:05,6, −14,1 LUFS. Grafică: `scenes_ep006.py` (149 de cadre, toate ≤ 4,89 s, 0 reframe-uri), `ep006.py`; foi de contact verificate, corecturi (calendare, podiumuri, ✓ desenat). **1080p: Release `ep006-render-1`** (+ 720p), verificat: 8:05,6, −14,1 LUFS. 4K așteaptă acordul proprietarului |

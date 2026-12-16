@@ -72,13 +72,14 @@ for l in L:
     x16 = np.interp(np.arange(0, len(a), sr / 16000), np.arange(len(a)), a).astype(np.float32)
     ref = norm(l["text"])
     r = {"id": l["id"], "text": l["text"], "dur": round(len(a) / sr, 2)}
-    misses, extras, heard, closed, pauses = [], [], {}, [], []
+    misses, extras, heard, closed, pauses, lows = [], [], {}, [], [], []
     for name, m in models.items():
         segs, _ = m.transcribe(x16, language="en", beam_size=5, word_timestamps=True,
-                               initial_prompt="OpenBrain, DeepCent, Agent One, Kokotajlo, datacenters.")
+                               initial_prompt=os.environ.get("ASR_PROMPT", "Neuralese, Phase One, Emergence, Kokotajlo, Hugging Face, METR, Microsoft."))
         segs = list(segs)
         words = [w for s in segs for w in s.words]
         hyp = norm(" ".join(w.word for w in words))
+        lows.append({w.word.strip(" .,?!").lower() for w in words if w.probability < 0.5})
         heard[name] = " ".join(hyp)
         sm = difflib.SequenceMatcher(a=ref, b=hyp, autojunk=False)
         miss, extra = set(), []
@@ -95,13 +96,14 @@ for l in L:
     both = sorted(misses[0] & misses[1])
     r["both_missed"] = [ref[i] for i in both]
     r["extra_both"] = sorted(set(extras[0]) & set(extras[1]))
+    r["low_both"] = sorted(lows[0] & lows[1])
     r["closed"] = bool(all(closed))
     r["pause_max"] = float(max(pauses))
     tail = a[-int(0.04 * sr):]
     r["tail_cut"] = bool(np.sqrt(np.mean(tail ** 2)) > 0.05)
     r["wps"] = round(len(ref) / max(0.5, r["dur"]), 2)
     r["heard"] = heard
-    r["ok"] = bool((not r["both_missed"]) and (not r["extra_both"]) and r["closed"] and r["pause_max"] < 1.0 and not r["tail_cut"])
+    r["ok"] = bool((not r["both_missed"]) and (not r["extra_both"]) and r["closed"] and r["pause_max"] < 1.0 and not r["tail_cut"] and not r["low_both"])
     res.append(r)
-    print(l["id"], "OK" if r["ok"] else "CHECK", r["both_missed"], r["extra_both"], r["closed"], r["pause_max"], r["wps"], flush=True)
+    print(l["id"], "OK" if r["ok"] else "CHECK", r["both_missed"], r["extra_both"], r["low_both"], r["closed"], r["pause_max"], r["wps"], flush=True)
 json.dump(res, open(out, "w"), indent=1)

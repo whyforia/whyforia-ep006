@@ -69,7 +69,7 @@ for ln in ALL:
         n_frames = int(max(450, len(words_of(text)) / wps * 2.2 * 25))
         cmd = [cli, backbone, "--tts", text, wav, "--speaker-embedding", emb, "--seed", str(seed), "--cpu",
                "--max", str(n_frames)]
-        for c, v in voice["controls"].items():
+        for c, v in {**voice["controls"], **ln.get("controls", {})}.items():   # per-line override
             cmd += ["--control", f"{c}={v}"]
         t = time.time()
         p = subprocess.run(cmd, capture_output=True, text=True)

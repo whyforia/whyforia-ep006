@@ -1,7 +1,10 @@
 [
  {
   "id": "a0",
-  "text": "Two AI agents are talking. The researcher watching them can see every message. She just can't read a word of it."
+  "text": "Two AI agents are talking. The researcher watching them can see every message. She just can't read a word of it.",
+  "controls": {
+   "delivery.tempo": 2
+  }
  },
  {
   "id": "a1",

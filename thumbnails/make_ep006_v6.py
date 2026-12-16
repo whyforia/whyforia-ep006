@@ -31,8 +31,39 @@ def display(c, x, y, s, year="2027"):
     c.restore()
 
 
+def alien_bg(c):
+    """Bright alien sky: violet-to-teal nebula, two moons (one ringed), stars, glowing alien hills."""
+    import random
+    from make_ep006_v3 import radial
+    g = cairo.LinearGradient(0, 0, 0, 1080)
+    g.add_color_stop_rgb(0, *hexc("5B2BE0")); g.add_color_stop_rgb(0.55, *hexc("C23CFF")); g.add_color_stop_rgb(1, *hexc("1FE0C8"))
+    c.rectangle(0, 0, 1920, 1080); c.set_source(g); c.fill()
+    for (x, y, r, col, a) in ((1500, 300, 700, hexc("FF7AE6"), 0.45), (700, 700, 650, hexc("3DFFE0"), 0.35), (1200, 150, 500, hexc("FFE03A"), 0.25)):
+        c.rectangle(0, 0, 1920, 1080); radial(c, x, y, r, [(0, col, a), (1, col, 0)]); c.fill()
+    rnd = random.Random(7)
+    for k in range(140):
+        x, y, r = rnd.uniform(0, 1920), rnd.uniform(0, 760), rnd.uniform(1.5, 5)
+        c.new_path(); c.arc(x, y, r, 0, 2 * math.pi); rgba(c, WHITE, rnd.uniform(0.5, 1)); c.fill()
+    # ringed planet
+    px, py, pr = 1770, 200, 130
+    c.new_path(); c.arc(px, py, pr, 0, 2 * math.pi)
+    radial(c, px - 50, py - 50, pr * 1.4, [(0, hexc("FFD6F5"), 1), (1, hexc("FF4FC8"), 1)]); c.fill_preserve()
+    c.set_line_width(10); rgba(c, INK); c.stroke()
+    c.save(); c.translate(px, py); c.rotate(-0.35); c.scale(1, 0.26)
+    c.new_path(); c.arc(0, 0, pr * 1.8, 0, 2 * math.pi); c.set_line_width(26); rgba(c, hexc("FFE03A"), 0.95); c.stroke()
+    c.restore()
+    c.new_path(); c.arc(1000, 110, 46, 0, 2 * math.pi); fillstroke(c, hexc("B8FFF0"), 8)
+    # alien hills, glowing edges
+    for k, (base, col) in enumerate(((880, hexc("2A0F6B")), (960, hexc("14063D")))):
+        c.new_path(); c.move_to(0, 1080); c.line_to(0, base)
+        for i in range(0, 1921, 120):
+            c.line_to(i, base - 70 * math.sin(i / 230 + k * 2) - 40 * math.sin(i / 90 + k))
+        c.line_to(1920, 1080); c.close_path(); rgba(c, col); c.fill_preserve()
+        c.set_line_width(8); rgba(c, hexc("3DFFB0"), 0.9); c.stroke()
+
+
 def scene(c, year="2027"):
-    burst(c, 1150, 560, hexc("FFF6C2"), hexc("FF8FB8"), hexc("FFFFFF"))
+    alien_bg(c)
     if year:
         display(c, 1330, 690, 0.88, year)
     bigc(c, NORA, 420, 2700, 3.8, facing=1, action="idle", look=(1, -0.1), mouth="open", brow="up", fear=0.9)

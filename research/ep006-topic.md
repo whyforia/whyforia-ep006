@@ -45,3 +45,6 @@ Testul „100 de canale”: ce e doar al nostru = povestea animată a celor 1.20
 - Sugestiile YouTube: la „ai ” apare **„ai 2027”** printre primele 4; „neuralese” are sugestii (ai language, computerphile) dar nu apare la „ai ” sau „microsoft ”.
 - Trending now (Google, SUA, Tehnologie, 48 h): „OpenAI Skydive” 100k+ (lansare de produs; tutoriale, nu formatul nostru).
 - Concluzie: subiectul rămâne, dar **ambalajul pornește de la „AI 2027” (căutat acum), nu de la „neuralese” (căutarea s-a stins)**. Vizualizările despre neuralese vin din Home și știri, nu din căutare.
+
+## 4. Viteza (citirea 2, 16 dec, 10:52; ~10 min după citirea 1, deci doar orientativ)
+CNN „AI agents communicating…” +340 (~2.900/oră), VEIL THEORY +108 (~900/oră), TheAIGRID +36, CNN „Neuralese” +35, Ai Convo (1 an) +27, CNA +23, Forbes +12. Tema e încă vie (sute–mii pe oră, nu zeci pe oră). O citire la câteva ore distanță se face înainte de upload.

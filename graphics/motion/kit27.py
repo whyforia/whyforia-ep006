@@ -13,6 +13,7 @@ Characters (all procedural, always moving):
 import math
 import random
 
+from engine import font as _font
 from engine import W, H, rgba, text, rrect, clamp, ease_in_out, ease_out
 
 TAU = 2 * math.pi
@@ -563,7 +564,27 @@ def walk(person, ctx, t, d, x0, x1, y, action="walk", **kw):
 
 
 # ---------------------------------------------------------------- the AIs
-def agent(ctx, t, level, x, y, size=1.0, alpha=1.0, look=(0, 0), seed=0, temp=0.5, alert=0.0):
+def agent_mouth(ctx, mx, my, w, t, talk, alpha, seed):
+    """Every character has a mouth (owner, ep. 006): a calm closed line, or moving while it 'speaks'."""
+    if talk > 0:
+        op = talk * (0.25 + 0.75 * abs(math.sin(t * 11.0 + seed) * math.sin(t * 5.3 + 1.7)))
+        ellipse(ctx, mx, my, w * 0.6, max(4.0, w * 0.42 * op))
+        rgba(ctx, hexc("1A1F2E"), alpha)
+        ctx.fill_preserve()
+        rgba(ctx, AI, alpha)
+        ctx.set_line_width(4)
+        ctx.stroke()
+    else:
+        ctx.new_path()
+        ctx.move_to(mx - w * 0.5, my - 3)
+        ctx.curve_to(mx - w * 0.2, my + w * 0.22, mx + w * 0.2, my + w * 0.22, mx + w * 0.5, my - 3)
+        rgba(ctx, AI, alpha)
+        ctx.set_line_width(7)
+        ctx.set_line_cap(1)
+        ctx.stroke()
+
+
+def agent(ctx, t, level, x, y, size=1.0, alpha=1.0, look=(0, 0), seed=0, temp=0.5, alert=0.0, talk=0.0):
     """level 0..5; 'C' = Consensus-1 (two colours merged). The eye always moves; nothing ever freezes.
     0 Agent-0 / clumsy assistant, 1 Agent-1 boxy one-eyed robot that stumbles, 2 Agent-2 round & growing,
     3 Agent-3 smooth hexagon that copies itself, 4 Agent-4 tall monolith, never blinks, 5 Agent-5 hive ring."""
@@ -597,6 +618,7 @@ def agent(ctx, t, level, x, y, size=1.0, alpha=1.0, look=(0, 0), seed=0, temp=0.
             ctx.rectangle(-44, -52, 88, 84 * b)
             rgba(ctx, hexc("A9B8D6"), alpha)
             ctx.fill()
+        agent_mouth(ctx, 0, 48, 40, t, talk, alpha, seed)
         if level == 1:   # a number badge, it is "Agent-1"
             rrect(ctx, -26, 40, 52, 22, 6)
             fillstroke(ctx, INK, 3, alpha)
@@ -618,6 +640,7 @@ def agent(ctx, t, level, x, y, size=1.0, alpha=1.0, look=(0, 0), seed=0, temp=0.
         circle(ctx, gx, gy, 22)
         rgba(ctx, AI, alpha)
         ctx.fill()
+        agent_mouth(ctx, gx * 0.3, 66, 46, t, talk, alpha, seed)
     elif level == 3:
         ctx.translate(0, 8 * math.sin(t * 1.3 + seed))
         ctx.rotate(0.15 * math.sin(t * 0.8 + seed))
@@ -633,6 +656,7 @@ def agent(ctx, t, level, x, y, size=1.0, alpha=1.0, look=(0, 0), seed=0, temp=0.
         circle(ctx, gx * 0.9, gy * 0.6, 18)
         rgba(ctx, AI, alpha)
         ctx.fill()
+        agent_mouth(ctx, gx * 0.3, 62, 48, t, talk, alpha, seed)
     elif level == 4:
         # tall monolith, slit eye that NEVER blinks; orbiting rings turn slowly
         ctx.translate(0, 4 * math.sin(t * 0.7 + seed))
@@ -653,6 +677,7 @@ def agent(ctx, t, level, x, y, size=1.0, alpha=1.0, look=(0, 0), seed=0, temp=0.
         circle(ctx, gx * 1.1, -120 + gy * 0.5, 10)
         rgba(ctx, INK, alpha)
         ctx.fill()
+        agent_mouth(ctx, gx * 0.4, -40, 70, t, talk, alpha, seed)
         for k in range(5):  # light threads running up the body
             yy = 240 - ((t * 120 + k * 120) % 600)
             line(ctx, [(-60 + k * 30, yy), (-60 + k * 30, yy - 40)], 4, AI, alpha * 0.6)
@@ -751,7 +776,12 @@ def calendar_page(ctx, t, x, y, month, year, tear=0.0, scale=1.0, col=None):
     for kx in (-100, 100):
         circle(ctx, kx, -214, 14)
         fillstroke(ctx, hexc("C9D3E6"), 5)
-    text(ctx, month.upper(), 0, -132, WHITE, align="center", face="Bebas Neue", size=74, bold=False, tracking=4)
+    ms = 74
+    _font(ctx, "Bebas Neue", ms, False, False)
+    mw = ctx.text_extents(month.upper()).x_advance + 4 * len(month)
+    if mw > 320:
+        ms = ms * 320 / mw
+    text(ctx, month.upper(), 0, -155 + ms * 0.36, WHITE, align="center", face="Bebas Neue", size=ms, bold=False, tracking=4 * ms / 74)
     text(ctx, str(year), 0, 90, INK, align="center", face="Bebas Neue", size=170, bold=False)
     ctx.restore()
 

@@ -16,6 +16,8 @@ from kit27 import (INK, WHITE, AI, AI_DIM, ALARM, GOLD, US, TAU, hexc, mix, pal,
                    glow, noise1, pop, cam, sky, clouds, ground, room, datacenter_bg, void, city, Person, walk, agent,
                    agent_swarm, building, server_rack, calendar_page, laptop, code_screen, newspaper, chart_up,
                    drone, robot_worker, walk_robot)
+import kit02
+from kit02 import Char, walk as walk2, laptop as laptop2, chair, card, bubble
 
 SHOTS = {}
 
@@ -27,18 +29,84 @@ def shot(lid, part=0):
     return deco
 
 
-NORA = Person("researcher", seed=3)
-NORA_S = Person("researcher", seed=3, scale=0.62)
-NORA_BIG = Person("researcher", seed=3, scale=2.4)   # close-up, alone in frame with the agents
-BOSS = Person("ceo", seed=1, skin=hexc("EAC6A0"))
-INV = [Person("author", seed=40 + k, skin=Person.SKINS[k]) for k in range(3)]   # the investigators
-INV[1].L["hair_style"], INV[2].L["glasses"] = "bob", True
-POLI = Person("politician", seed=4, skin=hexc("D9A77F"))
-EXEC = Person("ceo", seed=12, skin=hexc("D9A77F"))
-EXEC.L["body"] = hexc("3D5A80")
-FUT = Person("author", seed=20, skin=hexc("F1C9A5"))   # the AI 2027 authors' stand-in
-CROWD = [Person(k, seed=60 + i, skin=Person.SKINS[i % 5], scale=0.7) for i, k in
-         enumerate(("everyday", "coder", "protester", "everyday", "coder", "author"))]
+# People = kit02 figures (owner, 16 Dec 2026): every face has a mouth, elbows only bend forward, walking is
+# locked to the ground (stride), arms rest at the sides unless the person is really doing something.
+SKIN = Char.SKINS
+NORA = Char("scientist", seed=3, skin=hexc("8A5A3C"), body=hexc("5B7FE0"), collar=hexc("C9D8FF"))
+NORA_BIG = Char("scientist", seed=3, skin=hexc("8A5A3C"), body=hexc("5B7FE0"), collar=hexc("C9D8FF"), scale=2.6)
+BOSS = Char("banker", seed=1, skin=SKIN[4], tie=hexc("2A9D8F"))
+INV = [Char("man", seed=40, skin=SKIN[0], body=hexc("3D5A80")),
+       Char("woman", seed=41, skin=SKIN[2], body=hexc("E76F51")),
+       Char("man", seed=42, skin=SKIN[3], body=hexc("6A4C93"), glasses=True, hair_style="short")]
+EXEC = Char("banker", seed=12, skin=SKIN[1], body=hexc("3D5A80"))
+EXEC2 = Char("banker", seed=14, skin=SKIN[2], body=hexc("4A5568"), tie=GOLD, hair=hexc("3A3A44"))
+FUT = Char("man", seed=20, skin=SKIN[0], body=hexc("2A9D8F"), glasses=True)   # the AI 2027 authors' stand-in
+CROWD = [Char(k, seed=60 + i, skin=SKIN[i % 5]) for i, k in
+         enumerate(("man", "woman", "juror", "woman", "man", "barista"))]
+SEATS = []      # seat surfaces drawn this frame (device coords), checked by scripts/audit_frames.py ("FLOAT")
+
+
+def register_seat(ctx, x0, x1, y):
+    a = ctx.user_to_device(x0, y)
+    b = ctx.user_to_device(x1, y)
+    SEATS.append((min(a[0], b[0]), max(a[0], b[0]), (a[1] + b[1]) / 2))
+
+
+def _s(ch):
+    return ch.scale * ch.L["h"] * 1.45
+
+
+def seat_chair(ctx, ch, x, floor_y, facing=1, col=hexc("8B5E3C")):
+    """A chair scaled so its seat is exactly under the hip of `ch` seated at (x, floor_y)."""
+    k = (84 * _s(ch) - 4) / 96.0
+    ctx.save()
+    ctx.translate(x - facing * 6 * k, floor_y)
+    ctx.scale(k, k)
+    chair(ctx, 0, 0, facing, col)
+    register_seat(ctx, -60, 60, -96)
+    ctx.restore()
+
+
+def at_laptop(ctx, t, ch, x, floor_y, facing=1, screen=hexc("DDE8FF"), mouth="flat", look=None, **kw):
+    """`ch` on a chair at a desk, both hands on the laptop keyboard, typing (owner, 13 Dec 2026)."""
+    seat_chair(ctx, ch, x, floor_y, facing)
+    s = _s(ch)
+    sh = (8, -360 + 30)
+    e = (sh[0] + math.sin(1.0) * 68, sh[1] + math.cos(1.0) * 68)
+    h = (e[0] + math.sin(1.8) * 68 * 0.95, e[1] + math.cos(1.8) * 68 * 0.95)
+    hx, hy = x + facing * s * h[0], floor_y + s * (h[1] + 66)
+    ls = s / 1.45 * 1.15
+    top = hy + 10 * ls
+    tx = hx + facing * 70 * ls
+    w = 520 * s / 1.45
+    dx = tx + facing * 60 * s / 1.45
+    for lx in (dx - w / 2 + 30, dx + w / 2 - 50):
+        rrect(ctx, lx, top, 20, floor_y - top, 5)
+        fillstroke(ctx, hexc("8B5E3C"), 5)
+    rrect(ctx, dx - w / 2, top, w, 26, 10)
+    fillstroke(ctx, hexc("EAD7B5"), 7)
+    laptop2(ctx, t, tx, top, ls, -facing, screen=screen)
+    ch.draw(ctx, t, x, floor_y, facing, "type", seat=True, mouth=mouth, look=look or (facing * 0.6, 0.4), **kw)
+    return tx, top
+
+
+def hand_pos(ch, x, y, facing, a, el):
+    """World position of the front hand for a standing kit02 figure with arm angle a and elbow el."""
+    s = _s(ch)
+    sh = (8, -360 + 30)
+    e = (sh[0] + math.sin(a) * 68, sh[1] + math.cos(a) * 68)
+    h = (e[0] + math.sin(a + el) * 68 * 0.95, e[1] + math.cos(a + el) * 68 * 0.95)
+    return x + facing * s * h[0], y + s * h[1]
+
+
+def tw(t, a, b=99.0):
+    """Talk window: the agent's mouth moves while its bubble is being 'said'."""
+    return 1.0 if a <= t < b else 0.0
+
+
+def person(ch, ctx, t, x, y, facing=1, action="idle", **kw):
+    ch.draw(ctx, t, x, y, facing, action, **kw)
+
 
 CYAN = hexc("49D7FF")
 VIOLET = hexc("7B3FF2")
@@ -372,8 +440,8 @@ def end_card(ctx, t, d):
     bright(ctx, t, hexc("49D7FF"), hexc("5B2BD8"), a=0.08)
     rrect(ctx, 150, 240, 820, 470, 26)
     fillstroke(ctx, NAVY, 10)
-    agent(ctx, t, 4, 560, 520, 0.9, seed=4)
-    big(ctx, t, "AI 2027", 560, 340, 90, SUN)
+    agent(ctx, t, 4, 560, 590, 0.48, seed=4)
+    big(ctx, t, "AI 2027", 560, 330, 90, SUN)
     big(ctx, t, "WATCH NEXT", 1400, 300, 110, WHITE, 0.2)
     rrect(ctx, 1180, 560, 440, 120, 60)
     fillstroke(ctx, ALARM, 9)
@@ -387,11 +455,11 @@ def a0_0(ctx, t, d):
     with cam(ctx, t, d, 1.0, 1.05, (960, 540), (1000, 530)):
         bright(ctx, t, CYAN, VIOLET, 1350, 560)
         glow(ctx, 1350, 560, 640, WHITE, 0.22)
-        agent(ctx, t, 3, 1060, 760, 1.55, look=(1, -0.3), seed=1)
-        agent(ctx, t, 3, 1700, 760, 1.55, look=(-1, -0.3), seed=2)
+        agent(ctx, t, 3, 1060, 760, 1.55, look=(1, -0.3), seed=1, talk=tw(t, 0.3, 1.5) + tw(t, 2.8, 3.8))
+        agent(ctx, t, 3, 1700, 760, 1.55, look=(-1, -0.3), seed=2, talk=tw(t, 1.2, 2.8))
         glyph_bubble(ctx, t, 1130, 470, 400, 180, 3, 0.3, tail=1)
         glyph_bubble(ctx, t, 1640, 500, 400, 180, 8, 1.2, tail=-1)
-        NORA_BIG.draw(ctx, t, 400, 1960, facing=1, action="think", look=(0.6, -0.4), fear=0.4, mouth="o")
+        NORA_BIG.draw(ctx, t, 400, 1900, facing=1, action="chin", look=(0.7, -0.5), fear=0.3, mouth="oh", brow="up")
 
 
 @shot("a0", 1)
@@ -402,8 +470,7 @@ def a0_1(ctx, t, d):
         rrect(ctx, 360, 120, 1200, 600, 22)
         fillstroke(ctx, NAVY, 12)
         board(ctx, t, 400, 160, 1120, 520, list(range(8)), appear=t / (d * 0.8), glyphs=True, col=NAVY)
-        desk(ctx, 960, 760, 1100)
-        NORA.draw(ctx, t, 960, 1220, facing=-1, action="type", look=(0, -1))
+        NORA.draw(ctx, t, 300, 1060, facing=1, action="idle", look=(0.8, -0.8), mouth="sad", brow="up")
 
 
 @shot("a1", 0)
@@ -459,7 +526,7 @@ def a3_1(ctx, t, d):
         for k in range(7):
             if math.sin(t * 9 + k * 2.1) > 0.85:
                 glow(ctx, 160 + k * 270, 300 + 80 * math.sin(k), 140, WHITE, 0.7)
-        EXEC.draw(ctx, t, 960, 1060, action="talk")
+        EXEC.draw(ctx, t, 960, 1060, action="talk", talk=1.0, mouth="flat")
         rrect(ctx, 760, 820, 400, 300, 14)
         fillstroke(ctx, hexc("3D5A80"), 9)
     big(ctx, t, "MICROSOFT'S PRESIDENT", 960, 130, 80, WHITE, 0.2)
@@ -485,8 +552,8 @@ def a4_1(ctx, t, d):
     # two agents, their words turn into glyphs mid-sentence
     with cam(ctx, t, d, 1.08, 1.0):
         bright(ctx, t, hexc("7FE3FF"), hexc("3FA7FF"), 960, 600)
-        agent(ctx, t, 2, 560, 760, 1.4, look=(1, -0.2), seed=7)
-        agent(ctx, t, 2, 1360, 760, 1.4, look=(-1, -0.2), seed=8)
+        agent(ctx, t, 2, 560, 760, 1.4, look=(1, -0.2), seed=7, talk=tw(t, 0.1, 1.2))
+        agent(ctx, t, 2, 1360, 760, 1.4, look=(-1, -0.2), seed=8, talk=tw(t, 0.9))
         melting_bubble(ctx, t, 700, 420, 460, 170, "Status?", 0.1, clamp(t / (d * 0.8)), 11, tail=-1)
         melting_bubble(ctx, t, 1220, 400, 460, 170, "Agreed.", 0.6, clamp((t - 0.5) / (d * 0.7)), 12, tail=1)
 
@@ -541,13 +608,14 @@ def a7_0(ctx, t, d):
     # the map, stop 1: what AI 2027 predicted
     bright(ctx, t, hexc("7FE3FF"), hexc("49A6FF"), 300, 900, 0.08)
     for i, (x, lab_) in enumerate(((320, "1"), (760, "2"), (1200, "3"), (1640, "4"))):
-        circle(ctx, x, 620, 70)
+        circle(ctx, x, 440, 70)
         fillstroke(ctx, SUN if i == 0 else WHITE, 9)
-        text(ctx, lab_, x, 650, INK, align="center", face="Bebas Neue", size=90, bold=False)
+        text(ctx, lab_, x, 470, INK, align="center", face="Bebas Neue", size=90, bold=False)
         if i < 3:
-            line(ctx, [(x + 80, 620), (x + 360, 620)], 10, INK, 0.6)
-    walk(NORA_S, ctx, t, d, 120, 420, 1050)
-    big(ctx, t, "THE PREDICTION", 960, 300, 120, WHITE, 0.2)
+            line(ctx, [(x + 80, 440), (x + 360, 440)], 10, INK, 0.6)
+    NS = Char("scientist", seed=3, skin=hexc("8A5A3C"), body=hexc("5B7FE0"), collar=hexc("C9D8FF"), scale=0.62)
+    walk2(NS, ctx, t, d, 80, 520, 1050, mouth="smile")
+    big(ctx, t, "THE PREDICTION", 960, 230, 120, WHITE, 0.2)
 
 
 @shot("a7", 1)
@@ -610,8 +678,8 @@ def b1_1(ctx, t, d):
         for i, y in enumerate(("2025", "2026", "2027")):
             if k > i * 0.33:
                 text(ctx, y, 420 + i * 420, 340, INK, face="Bebas Neue", size=64, bold=False)
-        FUT.draw(ctx, t, 700, 1000, facing=1, action="point")
-        INV[0].draw(ctx, t, 1320, 1000, facing=-1, action="think")
+        FUT.draw(ctx, t, 700, 1060, facing=1, action="point", talk=1.0, mouth="smile")
+        INV[0].draw(ctx, t, 1320, 1060, facing=-1, action="idle", look=(-0.6, -0.5), mouth="smile")
 
 
 @shot("b2", 0)
@@ -680,12 +748,12 @@ def b4_1(ctx, t, d):
     # Nora squints at the stream with a magnifier: hard to interpret
     with cam(ctx, t, d, 1.08, 1.0):
         lab(ctx, t, 0.3)
-        NORA.draw(ctx, t, 760, 1000, facing=1, action="hold", look=(1, -0.5), fear=0.3, mouth="frown")
-        mx, my = 1180 + 60 * math.sin(t * 1.5), 520
-        circle(ctx, mx, my, 120)
-        fillstroke(ctx, hexc("E9F7FF"), 12)
-        glyph(ctx, int(t * 3) % 5, mx, my, 40, VIOLET)
-        line(ctx, [(mx - 85, my + 85), (mx - 170, my + 170)], 26)
+        NORA.draw(ctx, t, 760, 1060, facing=1, action="idle", look=(1, -0.6), fear=0.2, mouth="sad", brow="up")
+        rrect(ctx, 1020, 440, 560, 360, 18)
+        fillstroke(ctx, NAVY, 10)
+        for j in range(3):
+            for g in range(6):
+                glyph(ctx, (int(t * 3) + g + j) % 5, 1090 + g * 84, 530 + j * 100, 22, (AI, CYAN, SUN)[(g + j) % 3])
 
 
 @shot("b5", 0)
@@ -712,7 +780,7 @@ def b6_0(ctx, t, d):
             y = sy + (560 - sy) * k
             agent(ctx, t + i, 3, x, y, 0.22 * (1 - k * 0.7), seed=i)
         agent(ctx, t, 4, 960, 600, 0.3 + 1.2 * k, seed=4)
-    big(ctx, t, "AGENT-4", W / 2, 180, 110, ALARM, 0.4)
+    big(ctx, t, "AGENT-4", W / 2, 130, 100, ALARM, 0.4)
 
 
 @shot("b7", 0)
@@ -720,9 +788,9 @@ def b7_0(ctx, t, d):
     # even Agent-3, watching, can't follow: its bubble is a question mark
     with cam(ctx, t, d, 1.05, 1.0):
         void(ctx, t, 0.75)
-        agent(ctx, t, 4, 1300, 600, 1.4, seed=4)
+        agent(ctx, t, 4, 1300, 600, 1.4, seed=4, talk=tw(t, 0.1))
         glyph_bubble(ctx, t, 1100, 230, 520, 190, 41, 0.1, tail=1)
-        agent(ctx, t, 3, 520, 700, 1.1, look=(1, -0.3), seed=6)
+        agent(ctx, t, 3, 520, 700, 1.1, look=(1, -0.3), seed=6, talk=tw(t, 0.6, 1.4))
         word_bubble(ctx, t, 460, 400, 200, 150, "?", 0.6, tail=1, size=110)
 
 
@@ -747,7 +815,8 @@ def b8b_0(ctx, t, d):
         lab(ctx, t, 0.4)
         desk(ctx, 960, 760, 1300)
         for k, p in enumerate(INV):
-            p.draw(ctx, t, 600 + k * 360, 1050, facing=1 if k < 2 else -1, action="think", fear=0.3)
+            p.draw(ctx, t, 600 + k * 360, 1060, facing=1 if k < 2 else -1, action=("idle", "chin", "idle")[k],
+                   fear=0.2, mouth=("sad", "flat", "sad")[k], brow="sad", look=(0, -0.4))
     big(ctx, t, "NO SMOKING GUN", W / 2, 140, 100, SUN, 0.5)
 
 
@@ -758,8 +827,8 @@ def b9_0(ctx, t, d):
         grad(ctx, hexc("BFE9FF"), hexc("8FC9FF"))
         rrect(ctx, 560, 200, 800, 460, 22)
         fillstroke(ctx, hexc("10162A"), 10)
-        agent(ctx, t, 4, 960, 470, 0.7, seed=4)
-        big(ctx, t, "AI 2027", 960, 300, 80, AI)
+        agent(ctx, t, 4, 960, 520, 0.42, seed=4)
+        big(ctx, t, "AI 2027", 960, 290, 80, AI)
         ctx.save()
         ctx.translate(960, 780)
         ctx.rotate(-0.12)
@@ -796,7 +865,7 @@ def b10_1(ctx, t, d):
         rrect(ctx, 760, 480, 400, 260, 14)
         fillstroke(ctx, ALARM if on else NAVY, 9)
         big(ctx, t, "!", 960, 700, 220, SUN if on else WHITE)
-        NORA.draw(ctx, t, 1500, 1060, facing=-1, action="point", fear=0.5, mouth="o")
+        NORA.draw(ctx, t, 1500, 1060, facing=-1, action="point", fear=0.4, mouth="oh", brow="up")
 
 
 # ======================================================================== C  the message board
@@ -1108,9 +1177,13 @@ def c13b_0(ctx, t, d):
     with cam(ctx, t, d, 1.0, 1.06):
         lab(ctx, t, 0.1)
         desk(ctx, 960, 760, 1200)
-        laptop(ctx, t, 960, 760, 1.3, screen=lambda c, tt, x, y, w, h: code_screen(c, tt, x, y, w, h, 8, seed=6))
-        INV[0].draw(ctx, t, 560, 1060, facing=1, action="point")
-        INV[1].draw(ctx, t, 1380, 1060, facing=-1, action="think")
+        rrect(ctx, 800, 470, 320, 220, 14)
+        fillstroke(ctx, NAVY, 9)
+        code_screen(ctx, t, 816, 486, 288, 188, 8, AI, seed=6)
+        rrect(ctx, 945, 690, 30, 70, 4)
+        fillstroke(ctx, hexc("5C6C8F"), 6)
+        INV[0].draw(ctx, t, 560, 1060, facing=1, action="point", talk=1.0, mouth="flat")
+        INV[1].draw(ctx, t, 1380, 1060, facing=-1, action="idle", look=(-0.7, -0.3), mouth="flat")
 
 
 @shot("c13b", 1)
@@ -1253,7 +1326,7 @@ def c18_0(ctx, t, d):
     n = int(len(s) * clamp(t / (d * 0.8)))
     rrect(ctx, 160, 380, 1600, 300, 24)
     fillstroke(ctx, NAVY, 10)
-    text(ctx, s[:n], 220, 560, AI, face="Space Mono", size=66, bold=True)
+    text(ctx, s[:n], 220, 555, AI, face="Space Mono", size=52, bold=True)
 
 
 @shot("c19", 0)
@@ -1355,7 +1428,8 @@ def c21_1(ctx, t, d):
         lab(ctx, t, 0.2, screens=False)
         board(ctx, t, 420, 140, 1080, 520, ["zz HOLD", "zz VETO", "zz key?", "zz STOP", "zz done"], 1.0, col=NAVY)
         for k, p in enumerate(INV):
-            p.draw(ctx, t, 520 + k * 440, 1120, facing=1 if k == 0 else -1, action="point" if k == 1 else "think")
+            p.draw(ctx, t, 520 + k * 440, 1120, facing=1 if k == 0 else -1, action=("idle", "point", "chin")[k],
+                   talk=1.0 if k == 1 else 0.0, mouth="flat", look=(0, -0.6))
 
 
 # ======================================================================== D  the part that saved us
@@ -1405,7 +1479,7 @@ def d3_0(ctx, t, d):
         ctx.line_to(920, 120)
         ctx.close_path()
         fillstroke(ctx, GOLD, 7)
-        NORA.draw(ctx, t, 960, 1000, action="hold", look=(0, -0.3))
+        NORA.draw(ctx, t, 960, 1060, action="idle", look=(0, -0.8), mouth="smile")
 
 
 @shot("d4", 0)
@@ -1415,7 +1489,7 @@ def d4_0(ctx, t, d):
         bright(ctx, t, hexc("7FE3FF"), hexc("49A6FF"), a=0.06)
         for i, s in enumerate(("step 1: find key", "step 2: test it", "step 3: hide it")):
             word_bubble(ctx, t, 1200, 260 + i * 210, 640, 150, s, 0.2 + i * 0.5, tail=-1, size=50)
-        INV[1].draw(ctx, t, 480, 1050, facing=1, action="talk")
+        INV[1].draw(ctx, t, 480, 1060, facing=1, action="talk", talk=1.0, mouth="smile")
 
 
 @shot("d4", 1)
@@ -1425,7 +1499,7 @@ def d4_1(ctx, t, d):
         grad(ctx, hexc("5B2BD8"), hexc("221A42"))
         for i in range(3):
             glyph_bubble(ctx, t, 1200, 260 + i * 210, 640, 150, 50 + i, 0.2 + i * 0.4, tail=-1)
-        INV[1].draw(ctx, t, 480, 1050, facing=1, action="head_hands", fear=0.6)
+        INV[1].draw(ctx, t, 480, 1060, facing=1, action="head_hands", fear=0.5, mouth="sad", brow="sad")
     big(ctx, t, "MUCH HARDER", 480, 200, 100, SUN, 0.8)
 
 
@@ -1479,7 +1553,7 @@ def d7_0(ctx, t, d):
         bright(ctx, t, hexc("FF8FD1"), hexc("8A3FFF"), a=0.07)
         word_bubble(ctx, t, 520, 360, 520, 170, "readable", 0.1, tail=1, size=56)
         glyph_bubble(ctx, t, 1400, 360, 520, 170, 61, 0.6, tail=-1)
-        NORA.draw(ctx, t, 960, 1060, action="shrug", look=(0, -0.6), mouth="frown")
+        NORA.draw(ctx, t, 960, 1060, action="shrug", look=(0, -0.6), mouth="sad", brow="up")
 
 
 @shot("d8", 0)
@@ -1518,11 +1592,8 @@ def e1_0(ctx, t, d):
         bright(ctx, t, hexc("FF8FD1"), hexc("8A3FFF"), a=0.08)
     big(ctx, t, "4", 360, 300, 170, SUN)
     big(ctx, t, "INVENTED WORDS", 1080, 300, 120, WHITE, 0.2)
-    desk(ctx, 960, 820, 1200)
-    for k in range(3):
-        laptop(ctx, t, 600 + k * 360, 820, 0.7, screen=lambda c, tt, x, y, w, h, kk=k: code_screen(c, tt, x, y, w, h, 12, seed=kk))
     for k, p in enumerate(CROWD[:3]):
-        p.draw(ctx, t, 600 + k * 360, 1180, facing=1, action="type")
+        at_laptop(ctx, t, p, 280 + k * 560, 1050, facing=1, mouth=("smile", "flat", "smile")[k])
 
 
 @shot("e1", 1)
@@ -1737,7 +1808,7 @@ def e9_0(ctx, t, d):
     # the chief scientist at a lectern (invented figure)
     with cam(ctx, t, d, 1.0, 1.06):
         lab(ctx, t, 0.1, screens=False)
-        BOSS.draw(ctx, t, 960, 1060, action="talk")
+        BOSS.draw(ctx, t, 960, 1060, action="talk", talk=1.0, mouth="flat")
         rrect(ctx, 760, 830, 400, 300, 14)
         fillstroke(ctx, hexc("8B5E3C"), 9)
         rrect(ctx, 360, 50, 1200, 130, 22)
@@ -1773,7 +1844,7 @@ def e10_0(ctx, t, d):
         for j in range(12):
             for g in range(7):
                 glyph(ctx, (g * 3 + j) % 5, 980 + g * 84, 180 + j * 64 - (k * 40), 14, INK)
-        NORA.draw(ctx, t, 500, 1040, facing=1, action="hold", look=(1, -0.5))
+        NORA.draw(ctx, t, 500, 1060, facing=1, action="idle", look=(1, -0.5), mouth="flat")
 
 
 @shot("e10", 1)
@@ -1781,7 +1852,7 @@ def e10_1(ctx, t, d):
     # ...and still have no idea what it means: Nora shrugs
     with cam(ctx, t, d, 1.06, 1.0):
         bright(ctx, t, hexc("FFB86B"), hexc("FF6B5A"), a=0.07)
-        NORA.draw(ctx, t, 960, 1060, action="shrug", mouth="frown")
+        NORA.draw(ctx, t, 960, 1060, action="shrug", mouth="sad", brow="up")
         word_bubble(ctx, t, 960, 260, 360, 180, "?!", 0.3, tail=0, size=110)
 
 
@@ -1841,7 +1912,8 @@ def f1_1(ctx, t, d):
             rgba(ctx, INK, 0.3)
             ctx.fill()
         for k, p in enumerate(CROWD[3:]):
-            p.draw(ctx, t, 500 + k * 460, 1180, facing=1 if k < 2 else -1, action="hold")
+            p.draw(ctx, t, 500 + k * 460, 1180, facing=1 if k < 2 else -1, action="idle", look=(0, -1),
+                   mouth=("oh", "flat", "sad")[k])
 
 
 @shot("f2", 0)
@@ -1850,8 +1922,9 @@ def f2_0(ctx, t, d):
     bright(ctx, t, hexc("C9FFE9"), hexc("49D7A0"), a=0.08)
     big(ctx, t, "AI MUST REMAIN UNDER", W / 2, 220, 100, WHITE, 0.1)
     big(ctx, t, "HUMAN CONTROL.", W / 2, 350, 130, SUN, 0.6)
-    NORA.draw(ctx, t, 520, 1060, facing=1, action="hold")
-    line(ctx, [(640, 760), (1000, 700 + 20 * math.sin(t * 3)), (1300, 740)], 8)
+    NORA.draw(ctx, t, 520, 1060, facing=1, action="reach", look=(1, 0.1), mouth="smile")
+    hx, hy = hand_pos(NORA, 520, 1060, 1, 1.5, 0.1)
+    line(ctx, [(hx, hy), (1000, hy + 40 + 20 * math.sin(t * 3)), (1300, 740)], 8)
     agent(ctx, t, 3, 1380, 760, 0.8, look=(-1, 0), seed=80)
 
 
@@ -1879,7 +1952,7 @@ def f3_1(ctx, t, d):
         bright(ctx, t, hexc("5B2BD8"), hexc("221A42"), a=0.06)
         for k in range(4):
             x = 300 + k * 440
-            agent(ctx, t + k, 3, x, 760, 0.7, look=(1 if k % 2 == 0 else -1, -0.3), seed=90 + k)
+            agent(ctx, t + k, 3, x, 760, 0.7, look=(1 if k % 2 == 0 else -1, -0.3), seed=90 + k, talk=tw(t, 0.15 * k))
             glyph_bubble(ctx, t, x, 440 - (k % 2) * 60, 360, 140, 90 + k, 0.15 * k, tail=1 if k % 2 == 0 else -1, n=4, rows=1)
 
 
@@ -1993,7 +2066,7 @@ def f8_0(ctx, t, d):
         ellipse(ctx, 960, 640, 220, 80)
         fillstroke(ctx, ALARM, 9)
         big(ctx, t, "PANIC", 960, 660, 90, WHITE)
-        NORA.draw(ctx, t, 1500, 1060, facing=-1, action="hold", look=(-1, 0.2))
+        NORA.draw(ctx, t, 1500, 1060, facing=-1, action="reach", look=(-1, 0.3), mouth="flat")
 
 
 @shot("f8", 1)
@@ -2065,8 +2138,8 @@ def g3_0(ctx, t, d):
     bright(ctx, t, hexc("FF8FD1"), hexc("8A3FFF"), a=0.08)
     for i, w_ in enumerate(("TRUE", "KINTSUGI")):
         word_bubble(ctx, t, 600 + i * 700, 460, 560, 200, w_.lower(), 0.2 + i * 0.4, tail=1 - 2 * i, size=80)
-    agent(ctx, t, 3, 600, 820, 0.6, seed=101)
-    agent(ctx, t, 3, 1300, 820, 0.6, seed=102)
+    agent(ctx, t, 3, 600, 820, 0.6, seed=101, talk=tw(t, 0.2, 1.4))
+    agent(ctx, t, 3, 1300, 820, 0.6, seed=102, talk=tw(t, 0.6))
 
 
 @shot("g3", 1)
@@ -2103,7 +2176,7 @@ def g4_1(ctx, t, d):
         grad(ctx, hexc("FFE9A8"), hexc("FFC36B"))
         rrect(ctx, 560, 180, 800, 720, 16)
         fillstroke(ctx, WHITE, 10)
-        big(ctx, t, "THE TEST", 960, 300, 110, US)
+        big(ctx, t, "THE TEST", 960, 340, 90, US)
         line(ctx, [(700, 420), (840, 560), (760, 680), (900, 820)], 10, ALARM)
         agent(ctx, t, 2, 1500, 800, 0.8, look=(-1, -0.4), seed=120)
 
@@ -2121,7 +2194,7 @@ def g5_0(ctx, t, d):
         for j in range(6):
             circle(ctx, 800 + j * 60, 820 + 60 * k * (j % 3), 16)
             fillstroke(ctx, hexc("B8BCC8"), 5)
-        FUT.draw(ctx, t, 1460, 1040, facing=-1, action="shrug")
+        FUT.draw(ctx, t, 1460, 1060, facing=-1, action="shrug", mouth="smile")
 
 
 @shot("g5", 1)
@@ -2137,7 +2210,7 @@ def g6_0(ctx, t, d):
     with cam(ctx, t, d, 1.0, 1.06):
         grad(ctx, hexc("2E3B5A"), hexc("141B2D"))
         glow(ctx, 960, 500, 400, WHITE, 0.25)
-        EXEC2.draw(ctx, t, 960, 1000, action="talk")
+        EXEC2.draw(ctx, t, 960, 1060, action="talk", talk=1.0, mouth="flat")
         rrect(ctx, 460, 120, 1000, 140, 20)
         fillstroke(ctx, WHITE, 9)
         text(ctx, "MICROSOFT'S CEO", 960, 215, INK, align="center", face="Bebas Neue", size=90, bold=False)
@@ -2246,7 +2319,7 @@ def g11_1(ctx, t, d):
         bright(ctx, t, hexc("FF8FD1"), hexc("8A3FFF"), a=0.07)
         k = clamp(t / d)
         glyph_bubble(ctx, t, 900 + 700 * k, 380 - 160 * k, 460, 170, 150, 0.0, tail=0)
-        NORA.draw(ctx, t, 600, 1060, facing=1, action="point", look=(1, -0.6), mouth="o")
+        NORA.draw(ctx, t, 600, 1060, facing=1, action="reach", look=(1, -0.7), mouth="oh", brow="up")
 
 
 # ======================================================================== H  back to the screen
@@ -2293,7 +2366,7 @@ def h3_0(ctx, t, d):
         rrect(ctx, 900, 820, 40, 260, 6)
         rgba(ctx, SUN)
         ctx.fill()
-        walk(NORA, ctx, t, d, 420, 760, 1000)
+        walk2(NORA, ctx, t, d, 320, 780, 1000, mouth="flat")
         agent(ctx, t, 4, 1500, 640, 0.9, seed=4)
 
 
@@ -2330,8 +2403,8 @@ def h5_0(ctx, t, d):
     # back to the first image: two agents talking (now in words)
     with cam(ctx, t, d, 1.05, 1.0, (960, 540), (1100, 520)):
         bright(ctx, t, CYAN, VIOLET, 1350, 560)
-        agent(ctx, t, 3, 1060, 760, 1.55, look=(1, -0.3), seed=1)
-        agent(ctx, t, 3, 1700, 760, 1.55, look=(-1, -0.3), seed=2)
+        agent(ctx, t, 3, 1060, 760, 1.55, look=(1, -0.3), seed=1, talk=tw(t, 0.2, 1.2))
+        agent(ctx, t, 3, 1700, 760, 1.55, look=(-1, -0.3), seed=2, talk=tw(t, 0.7))
         word_bubble(ctx, t, 1130, 470, 400, 180, "status?", 0.2, tail=1, size=64)
         word_bubble(ctx, t, 1640, 500, 400, 180, "all good", 0.7, tail=-1, size=64)
 
@@ -2342,7 +2415,7 @@ def h6_0(ctx, t, d):
     with cam(ctx, t, d, 1.0, 1.05):
         lab(ctx, t, 0.2, screens=False)
         board(ctx, t, 760, 260, 900, 440, ["status?", "all good", "next task", "ok"], clamp(t / (d * 0.7)), col=NAVY, size=40)
-        NORA.draw(ctx, t, 460, 1060, facing=1, action="hold", look=(1, -0.4), mouth="o")
+        NORA.draw(ctx, t, 460, 1060, facing=1, action="idle", look=(1, -0.4), mouth="smile")
     big(ctx, t, "FOR NOW", 460, 220, 120, SUN, 0.6)
 
 
@@ -2363,8 +2436,8 @@ def h8_0(ctx, t, d):
         x = 2300 - 1340 * ease_out(clamp(t / 1.0))
         rrect(ctx, x - 500, 260, 1000, 560, 26)
         fillstroke(ctx, hexc("10162A"), 12)
-        agent(ctx, t, 4, x, 600, 0.9, seed=4)
-        big(ctx, t, "AI 2027", x, 380, 110, AI)
+        agent(ctx, t, 4, x, 660, 0.5, seed=4)
+        big(ctx, t, "AI 2027", x, 390, 110, AI)
 
 
 @shot("h8", 1)
@@ -2411,5 +2484,4 @@ def end_0(ctx, t, d):
     end_card(ctx, t, d)
 
 
-EXEC2 = Person("ceo", seed=14, skin=hexc("B07A55"))
-EXEC2.L["body"] = hexc("4A5568")
+

@@ -1,0 +1,21 @@
+[
+ {
+  "id": "c10",
+  "text": "They had their own short commands. HOLD. VETO. STOP.",
+  "dur": 3.6,
+  "both_missed": [
+   "stop"
+  ],
+  "extra_both": [],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 2.5,
+  "heard": {
+   "large-v3": "they had their own short commands hold veto",
+   "medium.en": "they had their own short commands hold voto"
+  },
+  "ok": false
+ }
+]

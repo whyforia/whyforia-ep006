@@ -44,15 +44,27 @@ def alien_bg(c):
     for k in range(140):
         x, y, r = rnd.uniform(0, 1920), rnd.uniform(0, 760), rnd.uniform(1.5, 5)
         c.new_path(); c.arc(x, y, r, 0, 2 * math.pi); rgba(c, WHITE, rnd.uniform(0.5, 1)); c.fill()
-    # ringed planet
-    px, py, pr = 1770, 200, 130
-    c.new_path(); c.arc(px, py, pr, 0, 2 * math.pi)
-    radial(c, px - 50, py - 50, pr * 1.4, [(0, hexc("FFD6F5"), 1), (1, hexc("FF4FC8"), 1)]); c.fill_preserve()
-    c.set_line_width(10); rgba(c, INK); c.stroke()
-    c.save(); c.translate(px, py); c.rotate(-0.35); c.scale(1, 0.26)
-    c.new_path(); c.arc(0, 0, pr * 1.8, 0, 2 * math.pi); c.set_line_width(26); rgba(c, hexc("FFE03A"), 0.95); c.stroke()
-    c.restore()
-    c.new_path(); c.arc(1000, 110, 46, 0, 2 * math.pi); fillstroke(c, hexc("B8FFF0"), 8)
+    # instead of a planet: the robots' own language rising from the crowd into the sky (the episode's neuralese)
+    import scenes_ep006 as S
+    for k in range(0):
+        gx, gy = rnd.uniform(560, 1900), rnd.uniform(60, 900)
+        if 700 < gx < 1820 and 300 < gy < 860:
+            continue                                         # keep the text clean
+        S.glyph(c, k % 5, gx, gy, rnd.uniform(10, 22), (hexc("3DFFB0"), hexc("FFE03A"), WHITE)[k % 3])
+    # the dawn of 2027 rising early over the robot army: a giant red-orange sun on the horizon
+    sx, sy, sr = 1230, 1010, 520
+    c.rectangle(0, 0, 1920, 1080); radial(c, sx, sy, sr * 1.9, [(0, hexc("FF8A3D"), 0.75), (0.6, hexc("FF3D8B"), 0.25), (1, hexc("FF3D8B"), 0)]); c.fill()
+    for k in range(24):
+        a = math.pi + k * math.pi / 23
+        c.new_path(); c.move_to(sx, sy)
+        c.line_to(sx + 2200 * math.cos(a - 0.03), sy + 2200 * math.sin(a - 0.03))
+        c.line_to(sx + 2200 * math.cos(a + 0.03), sy + 2200 * math.sin(a + 0.03)); c.close_path()
+        rgba(c, hexc("FFD36B"), 0.16); c.fill()
+    c.new_path(); c.arc(sx, sy, sr, math.pi, 2 * math.pi); c.close_path()
+    radial(c, sx, sy, sr, [(0, hexc("FFB347"), 1), (1, hexc("FF4F5E"), 1)]); c.fill()
+    for k in range(5):                                       # retro stripes through the sun
+        yy = sy - 60 - k * 70
+        c.rectangle(sx - sr, yy, 2 * sr, 10 + k * 3); rgba(c, hexc("C23CFF"), 0.55); c.fill()
     # the horizon: an army of humanoid robots standing shoulder to shoulder, eyes lit, looking up
     c.rectangle(0, 0, 1920, 1080); radial(c, 1100, 1080, 900, [(0, hexc("3DFFB0"), 0.45), (1, hexc("3DFFB0"), 0)]); c.fill()
     for row, (y, sz, gap, n) in enumerate(((1000, 0.3, 70, 30), (1060, 0.42, 96, 22), (1130, 0.55, 124, 17))):
@@ -105,8 +117,8 @@ if __name__ == "__main__":
         if parts:
             words(c, parts, 1250, 235, 270, 1260)
         else:   # two lines: the year huge, then the claim
-            words(c, [("2027", YEL)], 1290, 540, 470, 1100)
-            words(c, [("CAME", WHITE), ("EARLY.", WHITE)], 1290, 805, 240, 1100)
+            words(c, [("2027", YEL)], 1230, 540, 470, 1000)
+            words(c, [("CAME", WHITE), ("EARLY.", WHITE)], 1230, 805, 240, 1000)
         p = os.path.join(OUT, f"ep006_thumb_{name}.png"); s.write_to_png(p); paths.append(p)
     prev = cairo.ImageSurface(cairo.FORMAT_RGB24, 650 + 10 + 330, 380)
     pc = cairo.Context(prev); pc.set_source_rgb(0.06, 0.06, 0.07); pc.paint()

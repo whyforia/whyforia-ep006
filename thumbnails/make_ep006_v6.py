@@ -53,7 +53,7 @@ def alien_bg(c):
         S.glyph(c, k % 5, gx, gy, rnd.uniform(10, 22), (hexc("3DFFB0"), hexc("FFE03A"), WHITE)[k % 3])
     # the horizon: an army of humanoid robots standing shoulder to shoulder, eyes lit, looking up
     c.rectangle(0, 0, 1920, 1080); radial(c, 1100, 1080, 900, [(0, hexc("3DFFB0"), 0.45), (1, hexc("3DFFB0"), 0)]); c.fill()
-    for row, (y, sz, gap, n) in enumerate(((1000, 0.3, 70, 30), (1060, 0.42, 96, 22), (1130, 0.55, 124, 17))):
+    for row, (y, sz, gap, n) in enumerate(((960, 0.36, 82, 26), (1035, 0.5, 112, 19), (1120, 0.66, 146, 15))):
         off = (row % 2) * gap / 2
         shade = (hexc("8C95C9"), hexc("B6BEE6"), hexc("DDE2F7"))[row]
         for k in range(n):
@@ -103,8 +103,8 @@ if __name__ == "__main__":
         if parts:
             words(c, parts, 1250, 235, 270, 1260)
         else:   # two lines: the year huge, then the claim
-            words(c, [("2027", YEL)], 1230, 540, 470, 1000)
-            words(c, [("CAME", WHITE), ("EARLY.", WHITE)], 1230, 805, 240, 1000)
+            words(c, [("2027", YEL)], 1230, 400, 420, 1000)
+            words(c, [("CAME", WHITE), ("EARLY.", WHITE)], 1230, 620, 220, 1000)
         p = os.path.join(OUT, f"ep006_thumb_{name}.png"); s.write_to_png(p); paths.append(p)
     prev = cairo.ImageSurface(cairo.FORMAT_RGB24, 650 + 10 + 330, 380)
     pc = cairo.Context(prev); pc.set_source_rgb(0.06, 0.06, 0.07); pc.paint()

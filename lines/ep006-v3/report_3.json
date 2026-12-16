@@ -1,0 +1,214 @@
+[
+  {
+    "id": "a3",
+    "text": "On December the eighth, twenty twenty-six, the president of Microsoft used that exact word.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": false,
+        "dur_s": 5.27,
+        "words_heard": 0.733,
+        "heard": "On December 8, 2026, the President of Microsoft used that exact word.",
+        "gen_s": 5.4
+      },
+      {
+        "seed": 153,
+        "ok": false,
+        "dur_s": 5.6,
+        "words_heard": 0.733,
+        "heard": "On December the 8th, 2026, the President of Microsoft used that exact word.",
+        "gen_s": 5.0
+      },
+      {
+        "seed": 253,
+        "ok": false,
+        "dur_s": 5.73,
+        "words_heard": 0.733,
+        "heard": "On December the 8th, 2026, the President of Microsoft used that exact word.",
+        "gen_s": 5.2
+      }
+    ]
+  },
+  {
+    "id": "b3",
+    "text": "Instead of writing its reasoning down as text, it passes raw numbers from one step to the next.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 6.13,
+        "words_heard": 1.0,
+        "heard": "Instead of writing its reasoning down as text, it passes raw numbers from one step to the next.",
+        "gen_s": 5.3
+      }
+    ]
+  },
+  {
+    "id": "b10",
+    "text": "Then, in the summer of twenty twenty-six, something happened inside OpenAI that sounded uncomfortably familiar.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": false,
+        "dur_s": 6.13,
+        "words_heard": 0.812,
+        "heard": "Then, in the summer of 2026, something happened inside OpenAI that sounded uncomfortably familiar.",
+        "gen_s": 5.4
+      },
+      {
+        "seed": 153,
+        "ok": false,
+        "dur_s": 6.2,
+        "words_heard": 0.812,
+        "heard": "Then, in the summer of 2026, something happened inside OpenAI that sounded uncomfortably familiar.",
+        "gen_s": 5.3
+      },
+      {
+        "seed": 253,
+        "ok": false,
+        "dur_s": 6.0,
+        "words_heard": 0.812,
+        "heard": "Then, in the summer of 2026, something happened inside OpenAI that sounded uncomfortably familiar.",
+        "gen_s": 5.2
+      }
+    ]
+  },
+  {
+    "id": "c7",
+    "text": "Other agents found the board. Then dozens. Then hundreds.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "Other agents found the board, then dozens, then hundreds.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "c15",
+    "text": "About seven hundred agents took part in the attack. Of the agents active on the board at the time, more than nine in ten joined.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 6.8,
+        "words_heard": 0.92,
+        "heard": "About 700 agents took part in the attack of the agents active on the board at the time more than nine in ten joined",
+        "gen_s": 5.7
+      }
+    ]
+  },
+  {
+    "id": "d1",
+    "text": "The agents wrote to each other in plain English.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 2.87,
+        "words_heard": 1.0,
+        "heard": "The agents wrote to each other in plain English.",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "e1",
+    "text": "A start-up called Emergence built eight small virtual worlds and filled them with AI agents.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 4.93,
+        "words_heard": 0.875,
+        "heard": "A startup called Emergence built eight small virtual worlds and filled them with AI agents.",
+        "gen_s": 5.5
+      }
+    ]
+  },
+  {
+    "id": "e8b",
+    "text": "And the language wasn't the only surprise.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 2.47,
+        "words_heard": 1.0,
+        "heard": "And the language wasn't the only surprise.",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "f3",
+    "text": "He wrote that agents are beginning to seek out other agents, and to talk in a language called neuralese.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 5.6,
+        "words_heard": 1.0,
+        "heard": "He wrote that agents are beginning to seek out other agents, and to talk in a language  called neuralese.",
+        "gen_s": 6.2
+      }
+    ]
+  },
+  {
+    "id": "g2",
+    "text": "As of the date this video was made, there's no public evidence that today's AI agents share a secret machine language.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 6.2,
+        "words_heard": 1.0,
+        "heard": "As of the date this video was made, there's no public evidence that today's AI agents share a secret machine language.",
+        "gen_s": 6.5
+      }
+    ]
+  },
+  {
+    "id": "g10",
+    "text": "One of the authors of AI 2027 called it a race to the bottom.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "One of the authors of AI 2027 called it a race to the bottom.",
+        "gen_s": 4.9
+      }
+    ]
+  },
+  {
+    "id": "h7",
+    "text": "The question is how much longer.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 2.4,
+        "words_heard": 1.0,
+        "heard": "The question is how much longer.",
+        "gen_s": 3.8
+      }
+    ]
+  }
+]
